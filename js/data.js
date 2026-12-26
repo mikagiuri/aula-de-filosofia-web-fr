@@ -1304,7 +1304,7 @@ const DECKS = {
    [
     "🔨",
     "Socialisme",
-    "Courant qui place en premier l’égalité et défend que la société contrôle l’économie pour réduire les inégalités."
+    "Courant qui place en premier l’égalité et soutient que la société doit contrôler l’économie pour réduire les inégalités."
    ],
    [
     "🏴",
@@ -2182,7 +2182,7 @@ const QUIZZES = {
      "Créer de la confiance."
     ],
     "a": 1,
-    "fb": "Face à lui, R. Edward Freeman (1984) a défendu qu'elle doit rendre des comptes à toutes les parties prenantes qu'elle affecte."
+    "fb": "Face à lui, R. Edward Freeman (1984) a soutenu qu'elle doit rendre des comptes à toutes les parties prenantes qu'elle affecte."
    },
    {
     "q": "Que conclut Peter Singer (1972) du cas de l'enfant qui se noie dans un étang ?",
@@ -5397,7 +5397,7 @@ const QUIZZES = {
    {
     "q": "Pourquoi le principe « Je sais seulement que je ne sais rien » est-il lié à l'attitude critique ?",
     "o": [
-     "Il défend que chaque personne est la mesure de ce qui est vrai",
+     "Il soutient que chaque personne est la mesure de ce qui est vrai",
      "Il fait de sa propre ignorance le point de départ du savoir",
      "Il affirme qu'il est impossible de connaître et qu'il vaut mieux cesser de chercher",
      "Il soutient que la raison apporte toutes les vérités dès la naissance"
@@ -6337,7 +6337,7 @@ const QUIZZES = {
     "fb": "Pour Aristippe, le plaisir, ce sont des sensations corporelles agréables et immédiates : la nourriture, le repos et les plaisirs du quotidien."
    },
    {
-    "q": "Aristippe et Épicure défendent que le plaisir est le chemin vers le bonheur. En quoi diffèrent-ils ?",
+    "q": "Aristippe et Épicure soutiennent que le plaisir est le chemin vers le bonheur. En quoi diffèrent-ils ?",
     "o": [
      "Épicure rejette le plaisir et place le bonheur uniquement dans la vertu",
      "Épicure pense que le plaisir dépend du destin et non de nous",
@@ -6441,7 +6441,7 @@ const QUIZZES = {
      "Tous deux placent le souverain bien dans les plaisirs du corps",
      "Tous deux proposent de rejeter les normes et de vivre avec le minimum",
      "Tous deux recherchent la sérénité en maîtrisant ce qui nous trouble",
-     "Tous deux défendent de profiter du plaisir immédiat sans réfléchir"
+     "Tous deux préconisent de profiter du plaisir immédiat sans réfléchir"
     ],
     "a": 2,
     "fb": "Épicure cherche la paix de l'âme en éliminant les peurs, et les stoïciens, le calme en maîtrisant les émotions : tous deux poursuivent la sérénité intérieure."
@@ -6824,7 +6824,7 @@ const QUIZZES = {
      "La légitimité charismatique de Weber"
     ],
     "a": 2,
-    "fb": "Rousseau défend que chacun obéisse à la volonté générale (le bien commun) : c'est la souveraineté populaire, le peuple qui se gouverne lui-même."
+    "fb": "Rousseau soutient que chacun doit obéir à la volonté générale (le bien commun) : c'est la souveraineté populaire, le peuple qui se gouverne lui-même."
    }
   ]
  },
@@ -6940,7 +6940,7 @@ const QUIZZES = {
      "En admettant que le goût est subjectif, mais qu'il existe un bon goût"
     ],
     "a": 3,
-    "fb": "Hume ne nie pas la subjectivité du goût, mais il défend qu'il existe un bon goût, celui du critique compétent, et que certains jugements valent mieux que d'autres."
+    "fb": "Hume ne nie pas la subjectivité du goût, mais il soutient qu'il existe un bon goût, celui du critique compétent, et que certains jugements valent mieux que d'autres."
    },
    {
     "q": "Kant dit que l'œuvre belle a une « finalité sans fin ». Que signifie cela ?",
@@ -7226,7 +7226,7 @@ const QUIZZES = {
      "L'art engagé est reconnu par les musées ; l'autre, par le grand public"
     ],
     "a": 0,
-    "fb": "L'art engagé veut prendre parti et transformer la société ; l'art pour l'art défend que l'art n'est pas là pour servir des causes."
+    "fb": "L'art engagé veut prendre parti et transformer la société ; l'art pour l'art soutient que l'art n'est pas là pour servir des causes."
    },
    {
     "q": "Quel auteur a affirmé que le fascisme esthétise la politique et a proposé, face à cela, de politiser l'art ?",
@@ -9545,7 +9545,7 @@ const QUIZZES = {
      "Nier que les animaux ressentent la douleur",
      "Discriminer un être selon l'espèce à laquelle il appartient",
      "Traiter les animaux comme les plantes",
-     "Défendre que seul compte le bonheur humain parce que les animaux ne raisonnent pas"
+     "Soutenir que seul compte le bonheur humain parce que les animaux ne raisonnent pas"
     ],
     "a": 1,
     "fb": "Le spécisme, c'est discriminer selon l'espèce, comme le racisme discrimine selon la race ; Richard Ryder l'a forgé (1970) et Singer l'a popularisé. Bentham disait déjà que la clé est de savoir s'ils peuvent souffrir."
@@ -9667,7 +9667,7 @@ const QUIZZES = {
     "fb": "Le premier principe de Rawls est celui des libertés : un système de libertés de base égales, compatible avec la liberté de tous."
    },
    {
-    "q": "Dans la classification grecque, chaque forme droite de gouvernement a sa version corrompue. Celle qui correspond à la démocratie est...",
+    "q": "Dans les manuels, la forme déviée de la république (politeia) d'Aristote s'appelle généralement...",
     "o": [
      "la tyrannie",
      "l'oligarchie",
@@ -9675,7 +9675,7 @@ const QUIZZES = {
      "l'aristocratie"
     ],
     "a": 2,
-    "fb": "Les Grecs associaient chaque forme droite à sa dégénérescence : à la démocratie (gouvernement du grand nombre) correspond la démagogie."
+    "fb": "Les manuels l'appellent démagogie ; Aristote l'appelle « démocratie » : le gouvernement du grand nombre qui ne cherche que l'intérêt des pauvres."
    },
    {
     "q": "Selon la théorie, une idéologie est...",

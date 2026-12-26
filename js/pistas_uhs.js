@@ -6077,7 +6077,7 @@ const PISTAS = [
       "definicion": [
        "<strong>Mouvements sociaux</strong> : le suffragisme, les droits civiques, le mouvement ouvrier, le féminisme, l'écologisme ; une pression soutenue pour changer les lois et les mœurs.",
        "<strong>Désobéissance civile</strong> : enfreindre de façon publique, non violente et délibérée une loi jugée injuste, en acceptant la sanction. Thoreau, Gandhi, Martin Luther King.",
-       "Le débat reste ouvert : certains défendent d'obéir toujours à la loi et d'autres de lui désobéir dans les cas graves d'injustice."
+       "Le débat reste ouvert : certains soutiennent qu'il faut toujours obéir à la loi et d'autres qu'il faut lui désobéir dans les cas graves d'injustice."
       ],
       "comprobacion": {
        "boton": "Terminer par une vérification",
@@ -6195,7 +6195,7 @@ const PISTAS = [
          "Ce n'est pas un fait historique, mais une expérience de pensée."
         ],
         [
-         "Pour défendre que nous vivions sans lois.",
+         "Pour soutenir que nous devrions vivre sans lois.",
          false,
          "Au contraire : il sert à montrer pourquoi nous avons besoin d'un pouvoir politique."
         ],

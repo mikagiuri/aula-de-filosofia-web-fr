@@ -104,7 +104,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Philosophie 1re année de Bachillerato"
+  "foot": "SALLE DE PHILOSOPHIE · Philosophie 1re année de Bachillerato"
  },
  "fil-t2": {
   "subject": "fil",
@@ -205,7 +205,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Philosophie 1re année de Bachillerato"
+  "foot": "SALLE DE PHILOSOPHIE · Philosophie 1re année de Bachillerato"
  },
  "fil-t3": {
   "subject": "fil",
@@ -306,7 +306,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Philosophie 1re année de Bachillerato"
+  "foot": "SALLE DE PHILOSOPHIE · Philosophie 1re année de Bachillerato"
  },
  "fil-posverdad": {
   "subject": "fil",
@@ -391,7 +391,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Philosophie 1re année de Bachillerato"
+  "foot": "SALLE DE PHILOSOPHIE · Philosophie 1re année de Bachillerato"
  },
  "fil-ramas": {
   "subject": "fil",
@@ -479,7 +479,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Philosophie 1re année de Bachillerato"
+  "foot": "SALLE DE PHILOSOPHIE · Philosophie 1re année de Bachillerato"
  },
  "fil-mito-logos": {
   "subject": "fil",
@@ -566,7 +566,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Philosophie 1re année de Bachillerato"
+  "foot": "SALLE DE PHILOSOPHIE · Philosophie 1re année de Bachillerato"
  },
  "fil-natur-cultura": {
   "subject": "fil",
@@ -645,7 +645,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Philosophie 1re année de Bachillerato"
+  "foot": "SALLE DE PHILOSOPHIE · Philosophie 1re année de Bachillerato"
  },
  "fil-cuerpo-mente": {
   "subject": "fil",
@@ -736,7 +736,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Philosophie 1re année de Bachillerato"
+  "foot": "SALLE DE PHILOSOPHIE · Philosophie 1re année de Bachillerato"
  },
  "fil-t4": {
   "subject": "fil",
@@ -864,7 +864,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Philosophie 1re année de Bachillerato"
+  "foot": "SALLE DE PHILOSOPHIE · Philosophie 1re année de Bachillerato"
  },
  "fil-t5": {
   "subject": "fil",
@@ -997,7 +997,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Philosophie 1re année de Bachillerato"
+  "foot": "SALLE DE PHILOSOPHIE · Philosophie 1re année de Bachillerato"
  },
  "fil-t6": {
   "subject": "fil",
@@ -1125,7 +1125,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Philosophie 1re année de Bachillerato"
+  "foot": "SALLE DE PHILOSOPHIE · Philosophie 1re année de Bachillerato"
  },
  "fil-t7": {
   "subject": "fil",
@@ -1266,7 +1266,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Philosophie 1re année de Bachillerato"
+  "foot": "SALLE DE PHILOSOPHIE · Philosophie 1re année de Bachillerato"
  },
  "fil-metafisica": {
   "subject": "fil",
@@ -1394,7 +1394,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Philosophie 1re année de Bachillerato"
+  "foot": "SALLE DE PHILOSOPHIE · Philosophie 1re année de Bachillerato"
  },
  "fil-conocer": {
   "subject": "fil",
@@ -1478,9 +1478,9 @@ const INFOGRAFIAS = {
     "type": "quote",
     "label": "La synthèse de Kant",
     "big": "Sans les sens, vide ; sans la raison, aveugle",
-    "text": "Kant a uni les deux sources : la connaissance a besoin des <b>données des sens</b> et des <b>formes de la raison</b>. « Les concepts sans intuitions sont vides ; les intuitions sans concepts sont aveugles. »"
+    "text": "Kant a uni les deux sources : la connaissance a besoin des <b>données des sens</b> et des <b>formes de la raison</b>. « Les pensées sans contenu sont vides ; les intuitions sans concepts, aveugles. »"
    }
   ],
-  "foot": "SALLE DE PHILOSOPHIE · IES MARTÍN DE BERTENDONA · Philosophie 1re année de Bachillerato"
+  "foot": "SALLE DE PHILOSOPHIE · Philosophie 1re année de Bachillerato"
  }
 };

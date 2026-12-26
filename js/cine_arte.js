@@ -283,7 +283,7 @@ const CINE = [
   "esc": "Joe obtient le concert de sa vie et, à la fin, se sent vide ; ensuite, la graine d'érable qui tombe.",
   "pregs": [
    "Pourquoi ce que Joe désirait le plus ne lui apporte-t-il pas le bonheur ?",
-   "Le film défend-il une vie sans buts, ou seulement de leur donner une autre place ? Argumente à partir de scènes.",
+   "Le film défend-il une vie sans buts, ou seulement l'idée de leur donner une autre place ? Argumente à partir de scènes.",
    "Classe les désirs de Joe selon Épicure (naturels et nécessaires, naturels et non nécessaires, ni naturels ni nécessaires). Que dirait un stoïcien du concert ?"
   ],
   "trampa": "Confondre l'épicurisme avec « profite de l'instant » : Épicure demande de calculer les plaisirs et préfère la sérénité (ataraxie) à l'intensité."

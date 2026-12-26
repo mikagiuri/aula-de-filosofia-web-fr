@@ -681,7 +681,7 @@ const ILUSTRACIONES = [
  {
   "f": "media/galeria_museo/extra3/habermas.jpg",
   "t": "Jürgen Habermas en 1969",
-  "pie": "Philosophe de l'École de Francfort. Il défend qu'une norme est juste si tous les concernés pouvaient l'accepter dans un dialogue libre et sans contrainte.",
+  "pie": "Philosophe de l'École de Francfort. Il soutient qu'une norme est juste si tous les concernés pouvaient l'accepter dans un dialogue libre et sans contrainte.",
   "tema": "fil-t1",
   "license": "Domaine public",
   "artist": ""
@@ -1409,7 +1409,7 @@ const ILUSTRACIONES = [
  {
   "f": "media/galeria_museo/temas2/contrato_social_Title_page_of_John_Locke_Two_Treatises_of_Government_London_1690_LCCN2002710224.jpg",
   "t": "Deux traités du gouvernement civil (Locke, 1690)",
-  "pie": "Page de titre de la première édition. Locke défend que le pouvoir naît du consentement et doit protéger la vie, la liberté et la propriété ; s'il ne le fait pas, le peuple peut résister.",
+  "pie": "Page de titre de la première édition. Locke soutient que le pouvoir naît du consentement et doit protéger la vie, la liberté et la propriété ; s'il ne le fait pas, le peuple peut résister.",
   "tema": "fil-t6",
   "license": "Domaine public",
   "artist": ""
