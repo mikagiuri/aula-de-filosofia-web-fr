@@ -1159,7 +1159,7 @@ const PISTAS = [
    "titulo": "Tu sais maintenant ce qu'est une émotion",
    "parrafos": [
     "Une émotion unit le corps, le vécu, l'évaluation et la tendance à agir. James la place dans le corps ; les stoïciens et Nussbaum, dans un jugement. Si elle contient un jugement, on peut l'éduquer, comme le pensait Aristote.",
-    "Tu l'as développé dans la section <a href=\"#teoria/fil-t2/4\">« Le corps et l'esprit »</a> du thème 2, dans « Les émotions : le corps qui évalue ». Pour continuer : « Sommes-nous nature ou culture ? »."
+    "Tu l'as développé dans la section <a href=\"#teoria/fil-t2/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas\">« Le corps et l'esprit »</a> du thème 2, dans « Les émotions : le corps qui évalue ». Pour continuer : « Sommes-nous nature ou culture ? »."
    ],
    "siguiente": "fil-naturaleza-cultura"
   }
@@ -1457,7 +1457,7 @@ const PISTAS = [
    "parrafos": [
     "La nature nous donne des capacités et la culture les développe : sans relation avec les autres, comme ce fut le cas pour Victor de l'Aveyron, ces capacités ne parviennent pas à se réaliser.",
     "Et comme l'instinct ne nous fixe pas une seule manière de vivre, nous nous faisons peu à peu : Pic l'a appelé dignité, et Ortega, histoire. Pour continuer : « Sommes-nous libres ou tout est-il déterminé ? ».",
-    "Les cinq modèles de coexistence, tu les as dans la section <a href=\"#teoria/fil-t2/3\">« Culture, identité et diversité »</a> du thème 2."
+    "Les cinq modèles de coexistence, tu les as dans la section <a href=\"#teoria/fil-t2/cultura-identidad-y-diversidad\">« Culture, identité et diversité »</a> du thème 2."
    ],
    "siguiente": "fil-libertad"
   }

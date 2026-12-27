@@ -38,7 +38,10 @@ const DICCIONARIO = [
   "et": "Du grec λόγος (*lógos*), « parole, raison, discours » et aussi « compte, calcul », de λέγειν (*légein*), « dire, rassembler ». De là *logique* et tous les mots en *-logie*.",
   "area": "Méthode",
   "tema": "Philosophie · Thème 1",
-  "def": "En grec, « parole » et « raison ». Il désigne l'explication rationnelle, appuyée sur des causes naturelles et des arguments, et ouverte à la critique."
+  "def": "En grec, « parole » et « raison ». Il désigne l'explication rationnelle, appuyée sur des causes naturelles et des arguments, et ouverte à la critique.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -443,6 +446,558 @@ const DICCIONARIO = [
  },
  {
   "subject": "fil",
+  "t": "Aliénation",
+  "id": "g-fil-alienacion",
+  "et": "Du latin *alienatio*, de *alienus*, « étranger, d'un autre ». Traduit l'allemand *Entfremdung*, de *fremd*, « étranger ».",
+  "area": "Société",
+  "tema": "Philosophie · Thème 2",
+  "def": "Selon Marx, ce qui arrive quand ce que nous faisons cesse d'être à nous : l'ouvrier ne se reconnaît pas dans son travail et finit traité comme une marchandise.",
+  "biografia": [
+   "marx"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Bourgeoisie",
+  "id": "g-fil-burguesia",
+  "et": "De *bourg*, du latin tardif *burgus*, « lieu fortifié, localité » : le bourgeois était l'habitant de la ville.",
+  "area": "Société",
+  "tema": "Philosophie · Thème 2",
+  "def": "Selon Marx, la classe sociale de ceux qui possèdent les usines et les machines et qui paient un salaire à ceux qui travaillent pour eux.",
+  "biografia": [
+   "marx"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Devoir",
+  "id": "g-fil-deber",
+  "et": "Du latin *debere* (*de-* + *habere*, « avoir ») : avoir reçu quelque chose d'un autre et être obligé de le rendre.",
+  "area": "Éthique",
+  "tema": "Philosophie · Thème 2",
+  "def": "Ce que nous sommes obligés de faire parce que c'est juste, même si nous n'en avons pas envie. Pour Kant, l'ordre ne vient pas de quelqu'un d'autre, mais de notre propre raison.",
+  "biografia": [
+   "kant"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Doute méthodique",
+  "id": "g-fil-duda-metodica",
+  "et": "*Doute*, du latin *dubitare*, « douter, hésiter ». *Méthodique*, du grec μέθοδος (*méthodos*), « chemin pour arriver à quelque chose », de ὁδός (*hodós*), « chemin ».",
+  "area": "Méthode",
+  "tema": "Philosophie · Thème 2",
+  "def": "Méthode de Descartes : mettre en doute, exprès, tout ce que l'on peut, jusqu'à trouver quelque chose dont on ne puisse plus douter. Il cherche une vérité sûre.",
+  "biografia": [
+   "descartes"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Existentialisme",
+  "id": "g-fil-existencialismo",
+  "et": "De *existence*, du latin *exsistere* (*ex-* « hors de » + *sistere* « se placer ») : « sortir, surgir ».",
+  "area": "Anthropologie",
+  "tema": "Philosophie · Thème 2",
+  "def": "Courant philosophique du XXe siècle. Pour Sartre et Beauvoir, personne ne naît avec une façon d'être déjà fixée : chacun décide de ce qu'il est en choisissant.",
+  "biografia": [
+   "sartre",
+   "beauvoir"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Homo viator",
+  "id": "g-fil-homo-viator",
+  "et": "Du latin *homo*, « être humain », et *viator*, « marcheur, voyageur », de *via*, « chemin ».",
+  "area": "Religion",
+  "tema": "Philosophie · Thème 2",
+  "def": "Idée chrétienne de l'être humain comme voyageur : cette vie est un chemin et une épreuve, et le but est dans l'autre vie, auprès de Dieu."
+ },
+ {
+  "subject": "fil",
+  "t": "Inconscient",
+  "id": "g-fil-inconsciente",
+  "et": "Du latin *in-*, « non », et *conscius*, « qui sait, qui se rend compte ». Traduit l'allemand *das Unbewusste*, terme de Freud.",
+  "area": "Psychologie",
+  "tema": "Philosophie · Thème 2",
+  "def": "Selon Freud, la plus grande partie de l'esprit : des désirs et des souvenirs que nous avons sans le savoir, mais qui influencent ce que nous pensons, ressentons et faisons.",
+  "biografia": [
+   "freud"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Nihilisme",
+  "id": "g-fil-nihilismo",
+  "et": "Du latin *nihil*, « rien ».",
+  "area": "Éthique",
+  "tema": "Philosophie · Thème 2",
+  "def": "Penser que rien n'a de sens ni de valeur. Selon Nietzsche, il peut arriver quand on cesse de croire en Dieu et que les valeurs de toujours s'effondrent.",
+  "biografia": [
+   "nietzsche"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Prolétariat",
+  "id": "g-fil-proletariado",
+  "et": "Du latin *proletarius*, de *proles*, « descendance » : à Rome, le citoyen pauvre qui n'apportait à l'État que ses enfants.",
+  "area": "Société",
+  "tema": "Philosophie · Thème 2",
+  "def": "Selon Marx, la classe sociale de ceux qui ne possèdent ni usines ni machines : pour vivre, ils doivent vendre leur travail en échange d'un salaire.",
+  "biografia": [
+   "marx"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Révélation",
+  "id": "g-fil-revelacion",
+  "et": "Du latin *revelatio*, de *revelare*, « enlever le voile » (*velum*, « voile »). En grec, ἀποκάλυψις (*apokálypsis*), « dévoilement ».",
+  "area": "Religion",
+  "tema": "Philosophie · Thème 2",
+  "def": "Selon les croyants des religions qui ont un Dieu créateur, ce que Dieu a fait connaître aux êtres humains. On l'accepte par la foi."
+ },
+ {
+  "subject": "fil",
+  "t": "Sociologie",
+  "id": "g-fil-sociologia",
+  "et": "Du latin *socius*, « compagnon », et du grec λόγος (*lógos*), « étude ».",
+  "area": "Société",
+  "tema": "Philosophie · Thème 2",
+  "def": "Science qui étudie la société : comment elle s'organise et comment elle change. Comte, son fondateur, voulait qu'elle cherche des lois, comme le font les sciences de la nature.",
+  "biografia": [
+   "comte"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Substance",
+  "id": "g-fil-sustancia",
+  "et": "Du latin *substantia*, de *sub* « dessous » + *stare* « se tenir » : « ce qui se tient dessous ». Par sa forme, il copie le grec ὑπόστασις (*hypóstasis*) ; on l'a aussi employé pour traduire οὐσία (*ousía*), le mot qu'emploie Aristote.",
+  "area": "Métaphysique",
+  "tema": "Philosophie · Thème 2",
+  "def": "Ce qui existe par soi-même, sans s'appuyer sur autre chose. Pour Descartes, l'esprit et le corps sont deux substances : chacune peut exister sans l'autre."
+ },
+ {
+  "subject": "fil",
+  "t": "Variation",
+  "id": "g-fil-variacion",
+  "et": "Du latin *variatio*, de *varius*, « varié, divers ».",
+  "area": "Science",
+  "tema": "Philosophie · Thème 2",
+  "def": "Différences qui existent entre les individus d'une même espèce. Selon Darwin, certaines aident à survivre et peuvent passer aux petits.",
+  "biografia": [
+   "darwin"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Âme",
+  "id": "g-fil-alma",
+  "et": "Du latin *anima*, « souffle, souffle de vie ». Traduit le grec ψυχή (*psykhé*), « âme, esprit ».",
+  "area": "Anthropologie",
+  "tema": "Philosophie · Thème 2",
+  "def": "Pour Aristote, ce qui donne vie au corps, et qui n'existe pas sans lui. Pour Platon et le christianisme, la partie de nous qui ne meurt pas. Pour Descartes, l'esprit."
+ },
+ {
+  "subject": "fil",
+  "t": "Anthropocentrisme",
+  "id": "g-fil-antropocentrismo",
+  "et": "Du grec ἄνθρωπος (*ánthropos*), « être humain », et κέντρον (*kéntron*), « centre ».",
+  "area": "Anthropologie",
+  "tema": "Philosophie · Thème 2",
+  "def": "Façon de penser qui met l'être humain au centre. À la Renaissance, le centre n'est plus Dieu, même si l'on continue à croire en lui."
+ },
+ {
+  "subject": "fil",
+  "t": "Athéisme",
+  "id": "g-fil-ateismo",
+  "et": "Du grec ἄθεος (*átheos*), « sans dieu » : ἀ- (*a-*), « sans », et θεός (*theós*), « dieu ».",
+  "area": "Religion",
+  "tema": "Philosophie · Thème 2",
+  "def": "Position qui soutient que Dieu n'existe pas. Celui qui laisse la question sans réponse, parce qu'il pense qu'on ne peut pas la vérifier, n'est pas athée."
+ },
+ {
+  "subject": "fil",
+  "t": "Capitalisme",
+  "id": "g-fil-capitalismo",
+  "et": "*Capital*, du latin *capitalis*, de *caput*, « tête » : la partie principale d'une dette ou de biens.",
+  "area": "Société",
+  "tema": "Philosophie · Thème 2",
+  "def": "Système économique où les usines et les machines ont des propriétaires privés, qui cherchent à faire des bénéfices, et où d'autres personnes travaillent pour eux en échange d'un salaire."
+ },
+ {
+  "subject": "fil",
+  "t": "Création",
+  "id": "g-fil-creacion",
+  "et": "Du latin *creatio*, de *creare*, « créer, engendrer ».",
+  "area": "Religion",
+  "tema": "Philosophie · Thème 2",
+  "def": "Dans les religions qui ont un Dieu créateur, l'action de Dieu par laquelle existent le monde et l'être humain. Tous les croyants ne la comprennent pas de la même façon."
+ },
+ {
+  "subject": "fil",
+  "t": "Stoïcisme",
+  "id": "g-fil-estoicismo",
+  "et": "Du grec στοά (*stoá*), « portique » : celui d'Athènes où enseignait Zénon de Kition.",
+  "area": "Éthique",
+  "tema": "Philosophie · Thème 2",
+  "def": "École philosophique née à Athènes vers 300 av. J.-C. et poursuivie à Rome. Elle apprend à vivre selon la raison et à ne se soucier que de ce qui dépend de nous.",
+  "biografia": [
+   "seneca",
+   "epicteto",
+   "marco_aurelio"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Expérimentation",
+  "id": "g-fil-experimento",
+  "et": "Du latin *experimentum*, « épreuve, essai », de *experiri*, « éprouver, essayer ».",
+  "area": "Science",
+  "tema": "Philosophie · Thème 2",
+  "def": "Test que l'on prépare pour vérifier si une explication est juste : on provoque un fait, on contrôle ce qui peut l'influencer et on observe ce qui se passe."
+ },
+ {
+  "subject": "fil",
+  "t": "Humanisme",
+  "id": "g-fil-humanismo",
+  "et": "Du latin *humanus*, « humain ».",
+  "area": "Histoire",
+  "tema": "Philosophie · Thème 2",
+  "def": "Mouvement de la Renaissance qui relit les auteurs grecs et romains et met l'être humain au centre : sa valeur, sa liberté et ce qu'il peut créer."
+ },
+ {
+  "subject": "fil",
+  "t": "Loi des trois états",
+  "id": "g-fil-ley-de-los-tres-estadios",
+  "et": "*État*, du latin *status*, « position, situation », est le mot de Comte : ici, chaque étape d'un parcours. En espagnol, on dit aussi *estadio*, du latin *stadium*, lui-même du grec στάδιον (*stádion*), « piste de course ».",
+  "area": "Épistémologie",
+  "tema": "Philosophie · Thème 2",
+  "def": "Selon Comte, les trois étapes successives dans lesquelles l'humanité explique le monde : l'état théologique (par des dieux), l'état métaphysique (par des idées abstraites) et l'état positif (par des faits et des lois).",
+  "biografia": [
+   "comte"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Matérialisme historique",
+  "id": "g-fil-materialismo-historico",
+  "et": "*Matérialisme*, du latin *materia*, « matière, bois ». *Historique*, du grec ἱστορία (*historía*), « enquête, recherche ».",
+  "area": "Histoire",
+  "tema": "Philosophie · Thème 2",
+  "def": "Théorie de Marx : il y a d'abord la façon dont les gens vivent et travaillent, et c'est de là que viennent leurs idées, leurs lois et les changements de l'histoire.",
+  "biografia": [
+   "marx"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Nature humaine",
+  "id": "g-fil-naturaleza-humana",
+  "et": "*Nature*, du latin *natura*, de *nasci*, « naître ». Traduit le grec φύσις (*phýsis*).",
+  "area": "Anthropologie",
+  "tema": "Philosophie · Thème 2",
+  "def": "Ce que nous, les êtres humains, avons tous en commun et qui nous fait être comme nous sommes. Hume l'explique sans Dieu ; Marx et Sartre nient qu'elle soit déjà fixée.",
+  "biografia": [
+   "hume",
+   "marx",
+   "sartre"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Passion",
+  "id": "g-fil-pasion",
+  "et": "Du latin *passio*, de *pati*, « subir, souffrir ». Traduit le grec πάθος (*páthos*).",
+  "area": "Psychologie",
+  "tema": "Philosophie · Thème 2",
+  "def": "Désir ou sentiment qui nous pousse à agir. Pour les stoïciens, elle naît d'un mauvais jugement sur les choses ; pour Hume, c'est la passion, et non la raison, qui décide de ce que nous voulons.",
+  "biografia": [
+   "hume"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Positivisme",
+  "id": "g-fil-positivismo",
+  "et": "*Positif*, du latin *positivus*, de *ponere*, « poser » : ce qui est posé, le fait donné.",
+  "area": "Épistémologie",
+  "tema": "Philosophie · Thème 2",
+  "def": "Courant fondé par Comte. Il soutient que seule la science donne des connaissances : elle observe des faits et cherche les lois qui les relient. Il laisse de côté ce qu'on ne peut pas vérifier.",
+  "biografia": [
+   "comte"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Psychanalyse",
+  "id": "g-fil-psicoanalisis",
+  "et": "Du grec ψυχή (*psykhé*), « âme, esprit », et ἀνάλυσις (*análysis*), « décomposition ».",
+  "area": "Psychologie",
+  "tema": "Philosophie · Thème 2",
+  "def": "Théorie et traitement de l'esprit créés par Freud. Elle étudie ce que nous disons et rêvons pour trouver les désirs et les souvenirs qui nous font agir sans que nous nous en rendions compte.",
+  "biografia": [
+   "freud"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Rédemption",
+  "id": "g-fil-redencion",
+  "et": "Du latin *redemptio*, de *redimere*, « racheter ».",
+  "area": "Religion",
+  "tema": "Philosophie · Thème 2",
+  "def": "Dans le christianisme, le salut que le Christ apporte par sa mort et sa résurrection : il libère l'être humain du péché, dont celui-ci ne peut pas sortir seul."
+ },
+ {
+  "subject": "fil",
+  "t": "Sola fide",
+  "id": "g-fil-sola-fide",
+  "et": "Du latin : « par la foi seule ».",
+  "area": "Religion",
+  "tema": "Philosophie · Thème 2",
+  "def": "« La foi seule » : idée de Luther selon laquelle ce qui sauve chaque personne est sa foi, pas les bonnes œuvres ni l'Église.",
+  "biografia": [
+   "lutero"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Théocentrisme",
+  "id": "g-fil-teocentrismo",
+  "et": "Du grec θεός (*theós*), « dieu », et κέντρον (*kéntron*), « centre ».",
+  "area": "Religion",
+  "tema": "Philosophie · Thème 2",
+  "def": "Façon de comprendre le monde qui met Dieu au centre : tout, y compris l'être humain, s'explique à partir de Dieu. Elle est propre au Moyen Âge chrétien."
+ },
+ {
+  "subject": "fil",
+  "t": "Apatheia",
+  "id": "g-fil-apatheia",
+  "et": "Du grec ἀπάθεια (*apátheia*) : ἀ- (*a-*) « sans » + πάθος (*páthos*) « passion, ce que l'on subit ».",
+  "area": "Éthique",
+  "tema": "Philosophie · Thème 2",
+  "def": "Pour les stoïciens, la sérénité de celui qui juge les choses avec calme et ne se laisse pas emporter par les émotions fortes. Ce n'est ni un manque d'intérêt ni le fait de ne plus rien ressentir.",
+  "biografia": [
+   "seneca",
+   "epicteto",
+   "marco_aurelio"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Caritas",
+  "id": "g-fil-caritas",
+  "et": "Du latin *caritas*, « estime, amour », de *carus*, « cher » : d'où *charité*. Traduit le grec ἀγάπη (*agápe*).",
+  "area": "Religion",
+  "tema": "Philosophie · Thème 2",
+  "def": "Dans le christianisme, l'amour pour Dieu et pour toutes les personnes, même pour l'ennemi. C'est le plus important dans la vie du chrétien."
+ },
+ {
+  "subject": "fil",
+  "t": "Créature",
+  "id": "g-fil-criatura",
+  "et": "Du latin *creatura*, de *creare*, « créer ».",
+  "area": "Religion",
+  "tema": "Philosophie · Thème 2",
+  "def": "Dans les religions qui ont un Dieu créateur, tout être qui existe parce que Dieu l'a créé. Pour le christianisme, l'être humain est la créature faite « à l'image de Dieu »."
+ },
+ {
+  "subject": "fil",
+  "t": "Grâce divine",
+  "id": "g-fil-gracia",
+  "et": "Du latin *gratia*, « faveur », de *gratus*, « agréable, reconnaissant ». Traduit le grec χάρις (*kháris*).",
+  "area": "Religion",
+  "tema": "Philosophie · Thème 2",
+  "def": "Dans le christianisme, aide que Dieu donne gratuitement à l'être humain, sans que celui-ci l'ait gagnée, pour sortir du péché et être sauvé."
+ },
+ {
+  "subject": "fil",
+  "t": "Illusion",
+  "id": "g-fil-ilusion",
+  "et": "Du latin *illusio*, « moquerie, tromperie », de *illudere* (*in-* + *ludere* « jouer »).",
+  "area": "Psychologie",
+  "tema": "Philosophie · Thème 2",
+  "def": "Pour Freud, croyance qui naît d'un désir. Ce n'est pas la même chose qu'une erreur : le mot dit d'où vient la croyance, pas si elle est vraie ou fausse.",
+  "biografia": [
+   "freud"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Mécanisme",
+  "id": "g-fil-mecanicismo",
+  "et": "Du grec μηχανή (*mekhané*), « machine », par le latin *mechanicus*.",
+  "area": "Métaphysique",
+  "tema": "Philosophie · Thème 2",
+  "def": "Idée que les corps fonctionnent comme des machines : tout en eux s'explique par des parties de matière qui bougent et se poussent. Descartes l'applique aussi au corps humain.",
+  "biografia": [
+   "descartes"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Néoplatonisme",
+  "id": "g-fil-neoplatonismo",
+  "et": "Du grec νέος (*néos*), « nouveau », et du nom de Platon : « nouveau platonisme ».",
+  "area": "Histoire",
+  "tema": "Philosophie · Thème 2",
+  "def": "Courant qui reprend et renouvelle les idées de Platon. Il naît au IIIe siècle, avec Plotin, et revient dans la Florence du XVe siècle, avec Ficin et Pic de la Mirandole.",
+  "biografia": [
+   "pico"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Péché originel",
+  "id": "g-fil-pecado-original",
+  "et": "*Péché*, du latin *peccatum*, « faute, erreur » ; *originel*, du latin *origo*, « origine ».",
+  "area": "Religion",
+  "tema": "Philosophie · Thème 2",
+  "def": "Dans le christianisme, le premier péché : Adam et Ève désobéissent à Dieu. Depuis, tous naissent marqués par lui et ont besoin que Dieu les sauve."
+ },
+ {
+  "subject": "fil",
+  "t": "Postulat",
+  "id": "g-fil-postulado",
+  "et": "Du latin *postulatum*, « ce que l'on demande », de *postulare*, « demander, exiger ».",
+  "area": "Éthique",
+  "tema": "Philosophie · Thème 2",
+  "def": "Pour Kant, ce qu'on ne peut pas démontrer, mais que la morale nous oblige à supposer. Il y en a trois : que nous sommes libres, que l'âme ne meurt pas et que Dieu existe.",
+  "biografia": [
+   "kant"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Pulsion",
+  "id": "g-fil-pulsion",
+  "et": "Du latin *pellere*, « pousser » (participe *pulsus*). Traduit l'allemand *Trieb*, « poussée », le mot de Freud.",
+  "area": "Psychologie",
+  "tema": "Philosophie · Thème 2",
+  "def": "Pour Freud, force qui naît du corps et nous pousse à chercher quelque chose qui la calme. Ce n'est pas un instinct : elle peut se calmer de différentes façons.",
+  "biografia": [
+   "freud"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Réforme protestante",
+  "id": "g-fil-reforma",
+  "et": "Du latin *reformare*, « redonner forme » : *re-* « de nouveau » + *formare* « donner forme ».",
+  "area": "Religion",
+  "tema": "Philosophie · Thème 2",
+  "def": "Mouvement religieux du XVIe siècle, lancé par Luther, qui rompt avec l'Église de Rome. De lui naissent de nouvelles Églises chrétiennes, appelées protestantes.",
+  "biografia": [
+   "lutero"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Surhomme",
+  "id": "g-fil-superhombre",
+  "et": "Traduit l'allemand *Übermensch* : *über* « au-dessus de, au-delà de » + *Mensch* « être humain ».",
+  "area": "Anthropologie",
+  "tema": "Philosophie · Thème 2",
+  "def": "Pour Nietzsche, celui qui va au-delà de ce que nous sommes aujourd'hui : il se dépasse, dit oui à la vie et crée ses propres valeurs au lieu d'obéir à celles dont il a hérité.",
+  "biografia": [
+   "nietzsche"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Volonté de puissance",
+  "id": "g-fil-voluntad-de-poder",
+  "et": "Traduit l'allemand *Wille zur Macht* : *Wille* « volonté » + *Macht* « puissance ».",
+  "area": "Anthropologie",
+  "tema": "Philosophie · Thème 2",
+  "def": "Pour Nietzsche, impulsion de tout ce qui vit à grandir, à devenir plus fort et à se dépasser. Ce n'est pas seulement le désir de commander aux autres.",
+  "biografia": [
+   "nietzsche"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Mode de production",
+  "id": "g-fil-modo-de-produccion",
+  "area": "Politique",
+  "tema": "Philosophie · Thème 2",
+  "def": "Chez Marx, la façon dont une société organise le travail et partage ce qu'elle produit : qui travaille, avec quels moyens et qui garde le résultat.",
+  "biografia": [
+   "marx"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Exploitation",
+  "id": "g-fil-explotacion",
+  "area": "Politique",
+  "tema": "Philosophie · Thème 2",
+  "def": "Chez Marx, situation où quelques-uns vivent du travail de la majorité et gardent une partie de ce que celle-ci produit.",
+  "biografia": [
+   "marx"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Idéologie",
+  "id": "g-fil-ideologia",
+  "area": "Politique",
+  "tema": "Philosophie · Thème 2",
+  "def": "Chez Marx, ensemble d'idées qui présente comme naturel et inévitable une répartition injuste dans la société, de sorte qu'on l'accepte sans le discuter.",
+  "biografia": [
+   "marx"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Éternel retour",
+  "id": "g-fil-eterno-retorno",
+  "area": "Métaphysique",
+  "tema": "Philosophie · Thème 2",
+  "def": "Chez Nietzsche, l'idée que tout ce qui a été vécu se répétera à l'identique, encore et encore. Il s'en sert comme d'une épreuve : celui qui aime sa vie voudrait la revivre.",
+  "biografia": [
+   "nietzsche"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Conatus",
+  "id": "g-fil-conatus",
+  "et": "Du latin *conatus*, « effort, tentative ».",
+  "area": "Métaphysique",
+  "tema": "Philosophie · Thème 2",
+  "def": "Chez Spinoza, l'effort de chaque chose pour continuer à exister. Chez l'être humain, il se vit comme désir, et de lui naissent les passions.",
+  "biografia": [
+   "spinoza"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Panthéisme",
+  "id": "g-fil-panteismo",
+  "et": "Du grec πᾶν (*pan*), « tout », et θεός (*theós*), « dieu ».",
+  "area": "Religion",
+  "tema": "Philosophie · Thème 2",
+  "def": "Position qui soutient que Dieu et la nature sont la même chose : Dieu n'est pas quelqu'un d'extérieur au monde, qui le crée et le gouverne.",
+  "biografia": [
+   "spinoza"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Libre arbitre",
+  "id": "g-fil-libre-albedrio",
+  "et": "Du latin *liberum arbitrium*, « jugement libre ».",
+  "area": "Métaphysique",
+  "tema": "Philosophie · Thème 2",
+  "def": "Capacité de choisir par soi-même entre faire une chose ou ne pas la faire, sans que le choix soit fixé d'avance par des causes antérieures."
+ },
+ {
+  "subject": "fil",
   "t": "Connaissance",
   "id": "g-fil-conocimiento",
   "et": "Du latin *cognoscere*, « parvenir à savoir », apparenté au grec γνῶσις (*gnôsis*), « connaissance ».",
@@ -506,6 +1061,9 @@ const DICCIONARIO = [
   "biografia": [
    "locke",
    "hume"
+  ],
+  "tambien": [
+   2
   ]
  },
  {
@@ -518,6 +1076,9 @@ const DICCIONARIO = [
   "def": "Courant qui fait avant tout confiance à la raison comme source de connaissance (Descartes).",
   "biografia": [
    "descartes"
+  ],
+  "tambien": [
+   2
   ]
  },
  {
@@ -560,7 +1121,10 @@ const DICCIONARIO = [
   "et": "Du grec σκέψις (*sképsis*), « examen, enquête », de σκέπτεσθαι (*sképtesthai*), « regarder attentivement ».",
   "area": "Épistémologie",
   "tema": "Philosophie · Thème 3",
-  "def": "Position qui nie ou met en doute la possibilité d'atteindre une connaissance sûre."
+  "def": "Position qui nie ou met en doute la possibilité d'atteindre une connaissance sûre.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -578,7 +1142,10 @@ const DICCIONARIO = [
   "et": "Du latin *perceptio*, de *percipere* (*per-* + *capere* « prendre ») : « saisir ». Son antécédent grec est l'αἴσθησις (*aísthesis*), « sensation, perception » : d'où *esthétique*.",
   "area": "Épistémologie",
   "tema": "Philosophie · Thème 3",
-  "def": "La connaissance immédiate que nous donnent les sens."
+  "def": "La connaissance immédiate que nous donnent les sens.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -653,7 +1220,10 @@ const DICCIONARIO = [
   "et": "Du latin *mos, moris*, « coutume ». Cicéron a formé *moralis* pour traduire le grec ἠθικός (*ethikós*), de ἦθος (*êthos*), « caractère, coutume ».",
   "area": "Éthique",
   "tema": "Philosophie · Thème 5",
-  "def": "L'ensemble des normes, valeurs et coutumes qu'une personne ou une société considère comme correctes."
+  "def": "L'ensemble des normes, valeurs et coutumes qu'une personne ou une société considère comme correctes.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -662,7 +1232,10 @@ const DICCIONARIO = [
   "et": "Du grec αὐτός (*autós*) « soi-même » + νόμος (*nómos*) « loi » : « se donner à soi-même la loi ».",
   "area": "Éthique",
   "tema": "Philosophie · Thème 5",
-  "def": "Agir selon la loi que l'on se donne soi-même rationnellement, sans imposition extérieure."
+  "def": "Agir selon la loi que l'on se donne soi-même rationnellement, sans imposition extérieure.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -732,7 +1305,10 @@ const DICCIONARIO = [
   "et": "Du latin *libertas*, de *liber*, « libre ». Elle traduit le grec ἐλευθερία (*eleuthería*) ; pour la liberté de choisir, les Grecs parlaient de τὸ ἐφ᾽ ἡμῖν (*tò eph’ hemîn*), « ce qui dépend de nous ».",
   "area": "Éthique",
   "tema": "Philosophie · Thème 5",
-  "def": "La capacité de choisir et d'agir par soi-même ; condition de la responsabilité morale."
+  "def": "La capacité de choisir et d'agir par soi-même ; condition de la responsabilité morale.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -741,7 +1317,10 @@ const DICCIONARIO = [
   "et": "Du latin *respondere*, « répondre » : avoir à rendre compte de ce qu'on fait. Son antécédent grec est τὸ ἐφ᾽ ἡμῖν (*tò eph’ hemîn*), « ce qui dépend de nous » : Aristote ne loue ou ne blâme que ce qui est fait volontairement.",
   "area": "Éthique",
   "tema": "Philosophie · Thème 5",
-  "def": "Répondre des conséquences de ses propres actes."
+  "def": "Répondre des conséquences de ses propres actes.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -774,6 +1353,9 @@ const DICCIONARIO = [
   "def": "Chez Aristote, l'habitude de choisir le juste milieu entre deux extrêmes ; l'excellence du caractère.",
   "biografia": [
    "aristoteles"
+  ],
+  "tambien": [
+   2
   ]
  },
  {
@@ -935,7 +1517,10 @@ const DICCIONARIO = [
   "et": "Du latin *argumentum*, de *arguere*, « éclaircir, démontrer ». En grec, λόγος (*lógos*) ; l'argument dialectique s'appelait ἐπιχείρημα (*epikheírema*).",
   "area": "Logique",
   "tema": "Philosophie · Thème 4",
-  "def": "Un ensemble de raisons (prémisses) avancées pour appuyer une conclusion."
+  "def": "Un ensemble de raisons (prémisses) avancées pour appuyer une conclusion.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -1313,7 +1898,10 @@ const DICCIONARIO = [
   "et": "Du latin *essentia*, de *esse*, « être » : ce qu'une chose est. Il fut forgé pour traduire le grec οὐσία (*ousía*) ; Aristote dit aussi τὸ τί ἦν εἶναι (*tò tí ên eînai*), « ce que c'était qu'être » pour chaque chose.",
   "area": "Métaphysique",
   "tema": "Philosophie · M",
-  "def": "Ce qu'une chose est, ce qui répond à la question « qu'est-ce que c'est ? » : ce qu'elle ne peut perdre sans cesser d'être ce qu'elle est."
+  "def": "Ce qu'une chose est, ce qui répond à la question « qu'est-ce que c'est ? » : ce qu'elle ne peut perdre sans cesser d'être ce qu'elle est.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -1371,7 +1959,10 @@ const DICCIONARIO = [
   "et": "Du latin *determinare*, « fixer les limites », de *terminus*, « borne, limite ». Son antécédent grec est l'εἱμαρμένη (*heimarméne*) des stoïciens : la chaîne nécessaire des causes.",
   "area": "Métaphysique",
   "tema": "Philosophie · M",
-  "def": "Thèse selon laquelle tout ce qui arrive est le résultat nécessaire de ce qui précède et des lois de la nature : étant donné l'état du monde à un moment, un seul avenir est possible."
+  "def": "Thèse selon laquelle tout ce qui arrive est le résultat nécessaire de ce qui précède et des lois de la nature : étant donné l'état du monde à un moment, un seul avenir est possible.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
