@@ -594,7 +594,7 @@ const INFOGRAFIAS = {
      {
       "emoji": "🚶",
       "t": "Hominisation",
-      "p": "Le processus qui a mené des premiers primates à l'<i>Homo sapiens</i> : la <b>marche bipède</b> a libéré les mains."
+      "p": "Le processus qui a mené jusqu'à l'<i>Homo sapiens</i> depuis que notre branche s'est séparée de celle des chimpanzés : la <b>marche bipède</b> a libéré les mains."
      },
      {
       "emoji": "🧭",

@@ -211,7 +211,7 @@ const DICCIONARIO = [
   "et": "*Sélection*, du latin *seligere* (*se-* « à part » + *legere* « choisir »).",
   "area": "Anthropologie",
   "tema": "Philosophie · Thème 2",
-  "def": "Mécanisme de l'évolution : survivent et se reproduisent davantage les individus les mieux adaptés au milieu."
+  "def": "Mécanisme de l'évolution : les individus les mieux ajustés à leur milieu laissent plus de petits, et ceux-ci héritent de leurs traits."
  },
  {
   "subject": "fil",
@@ -220,7 +220,7 @@ const DICCIONARIO = [
   "et": "Du latin *homo, hominis*, « être humain ».",
   "area": "Anthropologie",
   "tema": "Philosophie · Thème 2",
-  "def": "Processus biologique qui, sur des millions d'années, a conduit des premiers primates à l'Homo sapiens."
+  "def": "Changements du corps qui, sur des millions d'années, mènent jusqu'à notre espèce depuis que notre branche s'est séparée de celle des chimpanzés."
  },
  {
   "subject": "fil",
@@ -229,7 +229,7 @@ const DICCIONARIO = [
   "et": "Du latin *humanus*. *Homo*, « être humain », est apparenté à *humus*, « terre ».",
   "area": "Anthropologie",
   "tema": "Philosophie · Thème 2",
-  "def": "Processus culturel par lequel l'hominidé devient pleinement humain grâce à la culture."
+  "def": "Changement qu'apporte la culture : ce qui s'apprend et se transmet dans le groupe. Elle ne commence pas quand finit l'hominisation : les deux s'influencent."
  },
  {
   "subject": "fil",

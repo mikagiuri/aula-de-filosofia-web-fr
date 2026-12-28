@@ -351,7 +351,7 @@ const ESQUEMAS_FIL = {
        "rel": "nous rend humains : l'",
        "t": "Humanisation",
        "k": true,
-       "d": "Devenir pleinement humain grâce au feu, aux outils, à l'agriculture et à l'organisation sociale."
+       "d": "Le changement qu'apporte la culture : le feu, les outils, l'agriculture et l'organisation sociale."
       },
       {
        "rel": "se transmet par la",

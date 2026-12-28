@@ -400,7 +400,7 @@ const RESUMENES_FIL = [
      },
      {
       "t": "Humanisation",
-      "d": "devenir pleinement humains par la culture : feu, outils, agriculture et élevage, organisation sociale ; le langage unit les deux processus"
+      "d": "le changement qu'apporte la culture : feu, outils, agriculture et élevage, organisation sociale ; le langage unit les deux processus"
      },
      {
       "t": "Être de manque",
