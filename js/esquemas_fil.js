@@ -306,7 +306,7 @@ const ESQUEMAS_FIL = {
      "a": "Éthique"
     }
    ],
-   "idea": "Chaque branche naît d'une grande question. Dans le cours : anthropologie (Thème 2), connaissance (3), logique (4), éthique (5), politique (6) et esthétique (7)."
+   "idea": "Chaque branche naît d'une grande question. Sur ce site : anthropologie (Thème 2), connaissance (3), métaphysique (M), logique (4), éthique (5), politique (6) et esthétique (7)."
   }
  },
  "FIL-T2-01": {

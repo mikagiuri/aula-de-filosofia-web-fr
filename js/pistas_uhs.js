@@ -5016,7 +5016,7 @@ const PISTAS = [
      "Pour y voir clair : si seules les conséquences comptaient, le compte des vies semblerait favoriser la condamnation. Mais presque tous nous sentons que le juge ne peut pas le faire. Le cas a été posé par H. J. McCloskey en 1957.",
      "La raison se trouve dans la structure des éthiques du devoir : leurs normes ne sont pas des <em>objectifs</em> à atteindre le plus souvent possible, mais des <em>limites</em> à ce que chacun peut faire. « Ne punis pas un innocent » ne se respecte pas davantage en en punissant un pour éviter d'autres punitions.",
      "De là sortent trois traits. La différence entre <em>faire</em> un mal et <em>ne pas l'empêcher</em> compte. Il existe des <em>permissions</em> de s'occuper de sa propre vie sans devoir maximiser le bien de tous.",
-     "Et certains admettent un <strong>seuil</strong> : face à une catastrophe, la limite pourrait céder. Ainsi, l'éthique du devoir n'est pas aveugle aux conséquences : elle dit qu'elles ne sont pas tout. En 2e, tu le verras développé face à l'utilitarisme."
+     "Et certains admettent un <strong>seuil</strong> : face à une catastrophe, la limite pourrait céder. Ainsi, l'éthique du devoir n'est pas aveugle aux conséquences : elle dit qu'elles ne sont pas tout. Sur le site de 2e année, cela est développé face à l'utilitarisme."
     ],
     "comprobacion": {
      "pregunta": "Pour une éthique du devoir, qu'est-ce que la norme « ne punis pas un innocent » ?",
