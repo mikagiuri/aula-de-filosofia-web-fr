@@ -1131,7 +1131,6 @@ const BIOGRAFIAS = {
    "fil-montaigne-ensayos"
   ],
   "primeros": [
-   "fil-t2",
    "fil-montaigne-ensayos"
   ]
  },
@@ -1503,7 +1502,7 @@ const BIOGRAFIAS = {
   "place": "Cordoue (al-Andalus)",
   "role": "philosophe, juriste et médecin andalou",
   "idea": "La vérité ne peut contredire la vérité : la démonstration philosophique et la révélation coïncident, même si chacune s'adresse à un type de personnes différent.",
-  "bio": "<p>Abu-l-Walid Muhammad ibn Rushd, connu en Occident sous le nom d'Averroès, naquit à Cordoue en 1126. Il fut cadi (juge) de Séville et de Cordoue et médecin de la cour almohade. À la demande du calife, il commenta les œuvres d'Aristote, ce qui lui valut le surnom de <strong>le Commentateur</strong>. Vers 1195, il tomba en disgrâce et fut exilé à Lucena ; bien qu'il ait été réhabilité par la suite, il mourut à Marrakech en 1198.</p>\n<p>Averroès voulut retrouver l'Aristote authentique et défendit la philosophie face à ceux qui l'accusaient d'être contraire à l'islam, comme al-Ghazali. Dans son <em>Discours décisif</em>, il soutint que la raison et la révélation ne peuvent se contredire, car la vérité ne s'oppose pas à la vérité. Quand un texte sacré semble heurter une démonstration, il doit être interprété de façon allégorique. Il distinguait en outre ceux qui se laissent convaincre par des démonstrations (les philosophes) et ceux qui le sont par des arguments rhétoriques ou dialectiques. De là naquit la théorie de la <strong>double vérité</strong>, l'une pour la foi et l'autre pour la raison. Pourtant, cette formulation est due surtout à ses disciples latins, les <strong>averroïstes</strong>, plus qu'à Averroès lui-même.</p>\n<p>Ses commentaires, traduits en latin, furent décisifs pour que l'Occident chrétien connaisse Aristote au XIIIe siècle. Thomas d'Aquin le lut avec attention, tout en rejetant certaines de ses thèses, comme celle d'un intellect unique pour toute l'humanité.</p>",
+  "bio": "<p>Abu-l-Walid Muhammad ibn Rushd, connu en Occident sous le nom d'Averroès, naquit à Cordoue en 1126. Il fut cadi (juge) de Séville et de Cordoue et médecin de la cour almohade. À la demande du calife, il commenta les œuvres d'Aristote, ce qui lui valut le surnom de <strong>le Commentateur</strong>. Vers 1195, il tomba en disgrâce et fut exilé à Lucena ; bien qu'il ait été réhabilité par la suite, il mourut à Marrakech en 1198.</p>\n<p>Averroès voulut retrouver l'Aristote authentique et défendit la philosophie face à ceux qui l'accusaient d'être contraire à l'islam, comme al-Ghazali. Dans son <em>Discours décisif</em> (traduit aussi sous le titre <em>Traité décisif</em>), il soutint que la raison et la révélation ne peuvent se contredire, car la vérité ne s'oppose pas à la vérité. Quand un texte sacré semble heurter une démonstration, il doit être interprété de façon allégorique. Il distinguait en outre ceux qui se laissent convaincre par des démonstrations (les philosophes) et ceux qui le sont par des arguments rhétoriques ou dialectiques. Plus tard, on lui attribua la théorie de la <strong>double vérité</strong>, l'une pour la foi et l'autre pour la raison, mais il soutenait le contraire. Quant à ses disciples latins, les <strong>averroïstes</strong>, l'évêque de Paris la leur reprocha en 1277, et rien n'indique non plus qu'ils l'aient défendue ainsi.</p>\n<p>Ses commentaires, traduits en latin, furent décisifs pour que l'Occident chrétien connaisse Aristote au XIIIe siècle. Thomas d'Aquin le lut avec attention, tout en rejetant certaines de ses thèses, comme celle d'un intellect unique pour toute l'humanité.</p>",
   "obras": [
    "Discours décisif",
    "L'incohérence de l'incohérence",
@@ -2776,6 +2775,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t1",
    "fil-t2-ampliacion",
    "fil-t6",
    "fil-grandes-preguntas",
@@ -2996,9 +2996,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t7"
   ],
-  "primeros": [
-   "fil-t7"
-  ]
+  "primeros": []
  },
  "hamann": {
   "name": "Johann Georg Hamann",
@@ -3052,6 +3050,33 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t6"
   ]
+ },
+ "jacobi": {
+  "name": "Friedrich Heinrich Jacobi",
+  "dates": "1743 – 1819",
+  "born": 1743,
+  "died": 1819,
+  "place": "Düsseldorf (Allemagne)",
+  "role": "philosophe et romancier, critique des Lumières",
+  "idea": "La raison, poussée jusqu'au bout, aboutit à Spinoza et à la négation de la liberté ; seul un saut de la foi nous donne Dieu et la personne libre.",
+  "bio": "<p>Friedrich Heinrich Jacobi naquit à Düsseldorf en 1743, fils d'un riche négociant. Il se forma au commerce à Francfort et à Genève, où il découvrit Rousseau, puis fut fonctionnaire des finances du duché de Juliers-Berg. Sa maison de campagne de Pempelfort, près de Düsseldorf, fut un lieu de rencontre d'écrivains. Il écrivit deux romans philosophiques, <em>Allwill</em> et <em>Woldemar</em>. Fuyant les armées de la Révolution française, il s'installa dans le nord de l'Allemagne puis, à partir de 1805, à Munich, où il présida l'Académie des sciences de Bavière. Il y mourut en 1819.</p>\n<p>Jacobi fut le grand critique philosophique des Lumières. Dans <em>Sur la doctrine de Spinoza</em> (1785), écrit sous forme de lettres à Mendelssohn, il raconta sa conversation avec Lessing et soutint que toute philosophie rationnelle, si elle est cohérente, aboutit au système de Spinoza : un Dieu impersonnel et un monde sans liberté. L'issue est un <strong>saut périlleux</strong> vers la <strong>foi</strong>, une certitude immédiate qui ne se démontre pas. Il critiqua aussi Kant : il lui reprocha d'avoir besoin de la « chose en soi » pour entrer dans son système, sans pouvoir la maintenir à l'intérieur. Et dans sa lettre ouverte à Fichte (1799), il appela <strong>nihilisme</strong> une philosophie qui réduit tout au moi.</p>",
+  "obras": [
+   "Woldemar (1779)",
+   "Sur la doctrine de Spinoza, en lettres à M. Moses Mendelssohn (1785)",
+   "David Hume et la croyance, ou idéalisme et réalisme (1787)",
+   "Lettre à Fichte (1799)"
+  ],
+  "anecdota": "<p>En juillet 1774, Goethe, qui venait de publier <em>Werther</em>, voyageait le long du Rhin et passa quelques jours avec Jacobi. Ils s'entendirent aussitôt. À Cologne, ils visitèrent la vieille maison de la famille Jabach, et Goethe récita à ses compagnons ses ballades les plus récentes, parmi lesquelles « Le Roi de Thulé ». Cette nuit-là, alors qu'ils s'étaient déjà retirés pour dormir, Goethe alla chercher Jacobi pour continuer à parler. Selon son propre récit, la lumière de la lune tremblait sur le large Rhin tandis qu'ils conversaient près de la fenêtre. Goethe reconnut que Jacobi était bien plus avancé que lui dans l'étude de Spinoza. Onze ans plus tard, Spinoza serait au centre de la querelle que Jacobi déclencha.</p>",
+  "fuente": "Goethe, Poésie et vérité, livre XIV",
+  "tradicion": false,
+  "block": "ilu",
+  "subjects": [
+   "fil"
+  ],
+  "temas": [
+   "fil-t3"
+  ],
+  "primeros": []
  },
  "paley": {
   "name": "William Paley",
@@ -4126,6 +4151,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t1",
    "fil-t3"
   ]
  },
@@ -4203,6 +4229,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-t2-ampliacion",
    "fil-t3",
    "fil-metafisica",
@@ -4380,7 +4407,8 @@ const BIOGRAFIAS = {
    "fil-t1",
    "fil-t2-ciencias",
    "fil-t2-ampliacion",
-   "fil-t3"
+   "fil-t3",
+   "fil-t5"
   ],
   "primeros": [
    "fil-t2-ampliacion"
@@ -4512,7 +4540,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
-   "fil-t2-ampliacion"
+   "fil-t2-ampliacion",
+   "fil-metafisica"
   ]
  },
  "sapir": {
@@ -4630,10 +4659,7 @@ const BIOGRAFIAS = {
    "fil-metafisica",
    "fil-t7"
   ],
-  "primeros": [
-   "fil-metafisica",
-   "fil-t7"
-  ]
+  "primeros": []
  },
  "carnap": {
   "name": "Rudolf Carnap",
@@ -4897,6 +4923,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
+   "fil-t2",
    "fil-t3",
    "fil-metafisica",
    "fil-t4",
@@ -4906,6 +4933,7 @@ const BIOGRAFIAS = {
    "fil-grandes-preguntas"
   ],
   "primeros": [
+   "fil-t2",
    "fil-t3",
    "fil-t4",
    "fil-t6"
@@ -5000,6 +5028,7 @@ const BIOGRAFIAS = {
    "fil-t2-ciencias",
    "fil-t2-ampliacion",
    "fil-metafisica",
+   "fil-t5",
    "fil-t2-explicar-beauvoir",
    "fil-grandes-preguntas",
    "fil-marxismos"
@@ -5376,6 +5405,9 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t7",
    "fil-grandes-preguntas"
+  ],
+  "primeros": [
+   "fil-t7"
   ]
  },
  "feyerabend": {
@@ -5507,6 +5539,9 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t7",
    "fil-grandes-preguntas"
+  ],
+  "primeros": [
+   "fil-t7"
   ]
  },
  "habermas": {
@@ -5973,6 +6008,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t2-ampliacion",
+   "fil-metafisica"
+  ],
+  "primeros": [
    "fil-metafisica"
   ]
  }

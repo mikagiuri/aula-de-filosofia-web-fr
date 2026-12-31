@@ -581,7 +581,7 @@ const ESQUEMAS_FIL = {
   "block": "F1",
   "tema": "Philosophie · Thème 3",
   "title": "La science et sa méthode",
-  "mermaid": "flowchart TD\n  ci[\"LA SCIENCE\"]:::axis\n  met[\"méthode hypothético-déductive\"]:::key\n  h[\"problème, hypothèse, mise à l'épreuve, loi\"]\n  pop[\"Popper : falsificationnisme\"]:::key\n  p1[\"une théorie est scientifique si elle peut être réfutée\"]\n  kuhn[\"Kuhn : paradigmes\"]:::key\n  ku[\"science normale, crise, révolution, nouveau paradigme\"]\n  ci --> met --> h\n  ci --> pop --> p1\n  ci --> kuhn --> ku\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "mermaid": "flowchart TD\n  ci[\"LA SCIENCE\"]:::axis\n  met[\"méthode hypothético-déductive\"]:::key\n  h[\"problème, hypothèse, mise à l'épreuve, hypothèse confirmée pour l'instant\"]\n  pop[\"Popper : falsificationnisme\"]:::key\n  p1[\"une théorie est scientifique si elle peut être réfutée\"]\n  kuhn[\"Kuhn : paradigmes\"]:::key\n  ku[\"science normale, crise, révolution, nouveau paradigme\"]\n  ci --> met --> h\n  ci --> pop --> p1\n  ci --> kuhn --> ku\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
   "v2": {
    "pregunta": "Comment la science travaille-t-elle et comment progresse-t-elle ?",
    "raiz": "LE SAVOIR SCIENTIFIQUE",
@@ -617,7 +617,7 @@ const ESQUEMAS_FIL = {
        "t": "Méthode hypothético-déductive",
        "k": true,
        "a": "Galilée",
-       "d": "Problème, hypothèse, conséquences déduites et vérification expérimentale ; si elles se confirment, loi."
+       "d": "Problème, hypothèse, conséquences déduites et vérification expérimentale ; si elles se vérifient, hypothèse confirmée, pour le moment."
       }
      ]
     },

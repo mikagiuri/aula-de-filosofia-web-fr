@@ -5448,7 +5448,7 @@ const QUIZZES = {
      "On l'accepte comme loi tant que personne ne l'a réfutée"
     ],
     "a": 0,
-    "fb": "Après avoir formulé l'hypothèse, on en déduit les conséquences et on les confronte à des expériences ; si elles sont confirmées, elle devient loi, sinon on en cherche une autre."
+    "fb": "Après avoir formulé l'hypothèse, on en déduit les conséquences et on les confronte à des expériences ; si elles se vérifient, l'hypothèse est confirmée, pour le moment, et sinon on la corrige ou on en cherche une autre."
    },
    {
     "q": "Selon Popper, que se passe-t-il pour une théorie qui a surmonté de nombreuses tentatives de réfutation ?",
@@ -7991,7 +7991,7 @@ const QUIZZES = {
     "fb": "Les infox ou fake news sont des informations inventées qui se propagent à grande vitesse, surtout sur les réseaux sociaux."
    },
    {
-    "q": "Selon les sceptiques, que peut atteindre la raison ?",
+    "q": "Selon le sceptique Carnéade, que peut atteindre la raison ?",
     "o": [
      "Des vérités absolues et immuables",
      "Des opinions plus ou moins probables",
@@ -7999,7 +7999,7 @@ const QUIZZES = {
      "L'accord de tous après le dialogue"
     ],
     "a": 1,
-    "fb": "Pour les sceptiques, la raison n'atteint que des opinions plus ou moins probables, jamais des certitudes absolues ; c'est pourquoi ils proposent de suspendre le jugement."
+    "fb": "Pour Carnéade, la raison n'atteint que des opinions plus ou moins probables, jamais des certitudes absolues ; mais le probable suffit pour vivre et agir."
    },
    {
     "q": "De tous les types de connaissance, lequel a acquis un prestige particulier, selon le texte ?",

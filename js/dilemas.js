@@ -131,7 +131,7 @@ const DILEMAS = [
    "Que fais-tu quand deux experts se contredisent ? Y a-t-il un critère autre que choisir celui qui te plaît le plus ?"
   ],
   "ysi": "Et si l'étude disait ce que tu voulais déjà croire ? Hume a averti que la raison est « esclave des passions » : fais-tu confiance à la preuve ou à la preuve qui t'arrange ?",
-  "dato": "En 1847, Ignaz Semmelweis démontra, données à l'appui, que se laver les mains réduisait la mortalité des accouchées de 18 % à 2 %. Les médecins de renom le rejetèrent pendant des décennies : la preuve contredisait leur expérience."
+  "dato": "En 1847, Ignaz Semmelweis ordonna aux médecins de sa salle de se laver les mains au chlorure de chaux. En 1844, 8,2 % des mères étaient mortes de fièvre puerpérale ; en 1848, 1,27 %. Les médecins de renom le rejetèrent pendant des décennies : la preuve contredisait leur expérience."
  },
  {
   "subject": "fil",
@@ -176,7 +176,7 @@ const DILEMAS = [
    "unidad": "fil-t2"
   },
   "preguntas": [
-   "Tes cellules se renouvellent presque entièrement tous les quelques ans. As-tu déjà traversé le dilemme sans t'en rendre compte ?",
+   "Beaucoup de cellules de ton corps se renouvellent en quelques années, mais presque tous tes neurones durent toute la vie. As-tu déjà traversé le dilemme, en partie, sans t'en rendre compte ?",
    "Si l'on copiait ton cerveau entier dans un ordinateur pendant que tu restes en vie, lequel des deux serait toi ? Pourquoi pas les deux ?",
    "Qu'est-ce qui t'importe le plus de conserver : tes souvenirs ou ton corps ? Et que te dit cela de ce que tu crois être ?"
   ],
