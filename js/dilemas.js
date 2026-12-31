@@ -70,7 +70,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo XVII",
+   "epoca": "XVIIe siècle",
    "texto": "« Je supposerai donc qu'il y a, non point un vrai Dieu, qui est la souveraine source de vérité, mais un certain mauvais génie, non moins rusé et trompeur que puissant, qui a employé toute son industrie à me tromper. »",
    "fuente": "Descartes, Méditations métaphysiques, I (1641). Le cas moderne du « cerveau dans une cuve » a été formulé par Hilary Putnam en 1981.",
    "unidad": "fil-t3"
@@ -120,7 +120,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo XVII",
+   "epoca": "XVIIe siècle",
    "texto": "« L'entendement humain, par sa propre nature, est enclin à supposer dans les choses plus d'ordre et de régularité qu'il n'en trouve. »",
    "fuente": "Francis Bacon, Novum Organum, aphorisme 45 (1620).",
    "unidad": "fil-t3"
@@ -170,7 +170,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Antigüedad y siglo XVII",
+   "epoca": "Antiquité et XVIIe siècle",
    "texto": "« Plutarque raconte que les Athéniens conservèrent le bateau de Thésée en remplaçant les planches pourries par des neuves, de sorte que le bateau devint un exemple pour les philosophes : les uns disaient qu'il restait le même, les autres que non. »",
    "fuente": "Plutarque, Vie de Thésée, 23. Locke reformule le problème dans l'Essai sur l'entendement humain, II, 27 (1690).",
    "unidad": "fil-t2"
@@ -221,7 +221,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo XVIII (Ilustración)",
+   "epoca": "XVIIIe siècle (les Lumières)",
    "texto": "« L'homme ne peut devenir homme que par l'éducation. Il n'est que ce que l'éducation fait de lui. »",
    "fuente": "Kant, Traité de pédagogie (1803). Le cas réel est celui de Victor de l'Aveyron, éduqué par le docteur Itard à partir de 1800 ; Truffaut l'a porté à l'écran dans L'Enfant sauvage (1970).",
    "unidad": "fil-t2"
@@ -273,7 +273,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo XX",
+   "epoca": "XXe siècle",
    "texto": "« Qu'est-ce qui peut d'autre nous importer, en dehors de la manière dont nos vies se sentent de l'intérieur ? » La réponse de Nozick : nous tenons à faire certaines choses, à être d'une certaine manière et à être en contact avec une réalité plus profonde que celle que nous fabriquons.",
    "fuente": "Robert Nozick, Anarchie, État et utopie (1974), contre l'hédonisme et l'utilitarisme.",
    "unidad": "fil-t5"
@@ -331,7 +331,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo XX",
+   "epoca": "XXe siècle",
    "texto": "« Agis de telle sorte que tu traites l'humanité, aussi bien dans ta personne que dans la personne de tout autre, toujours en même temps comme une fin, et jamais simplement comme un moyen. »",
    "fuente": "Kant, Fondements de la métaphysique des mœurs (1785). Le dilemme a été formulé par Philippa Foot en 1967 ; la variante du pont a été proposée par Judith Jarvis Thomson en 1976, et en 1985 elle a donné son nom au « problème du tramway ».",
    "unidad": "fil-t5"
@@ -383,7 +383,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglos IV-V y XVIII",
+   "epoca": "IVe-Ve et XVIIIe siècles",
    "texto": "« Le mensonge est un dire faux avec la volonté de tromper. […] Celui qui pense qu'il existe un mensonge qui n'est pas un péché se trompe lui-même de la pire manière. »",
    "fuente": "Augustin d'Hippone, Sur le mensonge (395). Kant reprend cette thèse dans « D'un prétendu droit de mentir par humanité » (1797).",
    "unidad": "fil-t5"
@@ -434,7 +434,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo IV a. C.",
+   "epoca": "IVe siècle av. J.-C.",
    "texto": "« S'il y avait deux anneaux comme celui-là et que le juste en mît un et l'injuste l'autre, personne ne serait assez de fer pour persévérer dans la justice. […] Nul n'est juste volontairement, mais par contrainte. »",
    "fuente": "Platon, La République, II, 359d-360d.",
    "unidad": "fil-t5"
@@ -484,7 +484,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo XX",
+   "epoca": "XXe siècle",
    "texto": "« Les principes de la justice sont choisis derrière un voile d'ignorance. Cela garantit que personne n'est avantagé ou désavantagé dans le choix des principes par le hasard naturel ou par les contingences sociales. »",
    "fuente": "John Rawls, Théorie de la justice (1971), §3. Nozick lui répond dans Anarchie, État et utopie (1974).",
    "unidad": "fil-t6"
@@ -536,7 +536,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo IV a. C.",
+   "epoca": "IVe siècle av. J.-C.",
    "texto": "« Imagine un navire dont le propriétaire est plus grand et plus fort que tout l'équipage, mais un peu sourd, un peu myope et de connaissances nautiques assez courtes, et des matelots qui se disputent le gouvernail sans avoir jamais appris l'art de naviguer. »",
    "fuente": "Platon, La République, VI, 488a-489a (l'allégorie du navire). Aristote répond dans la Politique, III, 11.",
    "unidad": "fil-t6"
@@ -586,7 +586,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo XX",
+   "epoca": "XXe siècle",
    "texto": "« Même dans la reproduction la plus parfaite, un élément fait défaut : l'ici et maintenant de l'œuvre d'art, son existence unique au lieu où elle se trouve. »",
    "fuente": "Walter Benjamin, L'œuvre d'art à l'époque de sa reproductibilité technique (1936). Le cas réel le plus célèbre est celui de Han van Meegeren, qui vendit de faux « Vermeer » entre 1937 et 1945.",
    "unidad": "fil-t7"
@@ -636,7 +636,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglos XVII y XX",
+   "epoca": "XVIIe et XXe siècles",
    "texto": "« [Une personne est] un être pensant et intelligent, doué de raison et de réflexion, capable de se considérer soi-même comme soi-même, la même chose pensante, en différents temps et lieux. »",
    "fuente": "Locke, au livre II (chapitre 27, § 9) de son Essai sur l'entendement humain, 2e édition (1694). Le télétransporteur qui laisse une copie a été imaginé par Derek Parfit dans Reasons and Persons (1984), chapitre 10.",
    "unidad": "fil-t2"
@@ -686,7 +686,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglos XVIII y XIX",
+   "epoca": "XVIIIe et XIXe siècles",
    "texto": "« Il est mal, toujours, partout et pour quiconque, de croire quoi que ce soit sur la base de preuves insuffisantes. »",
    "fuente": "William K. Clifford, « L'éthique de la croyance » (1877). L'invitation à se servir de son propre entendement vient de Kant, Réponse à la question : Qu'est-ce que les Lumières ? (1784).",
    "unidad": "fil-t3"
@@ -737,7 +737,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo IV a. C. y siglo XVIII",
+   "epoca": "IVe siècle av. J.-C. et XVIIIe siècle",
    "texto": "« “Être” n'est évidemment pas un prédicat réel, c'est-à-dire le concept de quelque chose qui puisse s'ajouter au concept d'une chose. »",
    "fuente": "Kant, Critique de la raison pure (1781), A 598 / B 626, où il donne l'exemple des cent thalers. Que l'être se dit de multiples façons, Aristote l'avait soutenu dans la Métaphysique (IV, 2).",
    "unidad": "fil-metafisica"
@@ -788,7 +788,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo XVIII y siglo XX",
+   "epoca": "XVIIIe et XXe siècles",
    "texto": "« Agis seulement d'après la maxime grâce à laquelle tu peux vouloir en même temps qu'elle devienne une loi universelle. »",
    "fuente": "Kant, Fondements de la métaphysique des mœurs (1785). Lawrence Kohlberg a utilisé un cas comme celui-ci, le dilemme de Heinz, depuis sa thèse de doctorat (1958) pour étudier la façon dont nous raisonnons ; Carol Gilligan lui a répondu dans Une si grande différence (In a Different Voice, 1982).",
    "unidad": "fil-t5"

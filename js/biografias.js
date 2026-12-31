@@ -486,6 +486,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
+   "fil-t2",
    "fil-t3",
    "fil-metafisica",
    "fil-t4",
@@ -733,6 +734,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-t4",
@@ -987,6 +989,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-helenismo",
    "fil-montaigne-ensayos"
   ]
@@ -1014,6 +1017,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-utilidad",
+   "fil-t2",
    "fil-t5"
   ]
  },
@@ -1039,6 +1043,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-utilidad",
+   "fil-t2",
    "fil-t5",
    "fil-helenismo"
   ]
@@ -1699,6 +1704,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-grandes-preguntas"
   ]
  },
@@ -1853,7 +1859,7 @@ const BIOGRAFIAS = {
   "place": "Pise (Italie)",
   "role": "physicien et astronome",
   "idea": "La nature est écrite en langage mathématique, et seules l'expérimentation contrôlée et la mesure permettent d'en connaître les lois, et non l'autorité d'Aristote.",
-  "bio": "<p>Galilée naquit à Pise et fut professeur de mathématiques à Pise et à Padoue. En 1609, il perfectionna la lunette astronomique et la dirigea vers le ciel : il observa les montagnes de la Lune, les satellites de Jupiter et les phases de Vénus. Ces observations appuyaient le système de Copernic. En 1633, l'Inquisition le condamna, l'obligea à se rétracter et il passa ses dernières années en résidence surveillée près de Florence.</p>\n<p>Galilée figure sur ce site comme une figure clé de la <strong>révolution scientifique</strong>. Il fit de l'<strong>expérimentation</strong> et de la <strong>mathématisation</strong> le fondement de la science, et c'est à partir de son travail que fut systématisée la <strong>méthode hypothético-déductive</strong> : formuler des hypothèses, en déduire des conséquences et les vérifier. Sa physique mécanique et quantitative renversa celle d'Aristote et posa la nécessité d'une philosophie nouvelle, comme celle de Descartes.</p>",
+  "bio": "<p>Galilée naquit à Pise et fut professeur de mathématiques à Pise et à Padoue. En 1609, il perfectionna la lunette astronomique et la dirigea vers le ciel : il observa les montagnes de la Lune, les satellites de Jupiter et, à la fin de 1610, les phases de Vénus. Ces observations appuyaient le système de Copernic. En 1633, l'Inquisition le condamna, l'obligea à se rétracter et il passa ses dernières années en résidence surveillée près de Florence.</p>\n<p>Galilée figure sur ce site comme une figure clé de la <strong>révolution scientifique</strong>. Il fit de l'<strong>expérimentation</strong> et de la <strong>mathématisation</strong> le fondement de la science, et c'est à partir de son travail que fut systématisée la <strong>méthode hypothético-déductive</strong> : formuler des hypothèses, en déduire des conséquences et les vérifier. Sa physique mécanique et quantitative renversa celle d'Aristote et posa la nécessité d'une philosophie nouvelle, comme celle de Descartes.</p>",
   "obras": [
    "Le Messager des étoiles (1610)",
    "Dialogue sur les deux grands systèmes du monde (1632)",
@@ -2043,6 +2049,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-spinoza-sistema",
@@ -2128,6 +2135,8 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-spinoza-sistema",
@@ -2392,6 +2401,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-t4",
@@ -2574,6 +2584,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-t5",
@@ -2735,7 +2746,8 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2"
+   "fil-t2",
+   "fil-t2-ciencias"
   ]
  },
  "herder": {
@@ -3128,6 +3140,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-t3"
   ]
  },
@@ -3153,6 +3166,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-t6"
   ]
  },
@@ -3229,6 +3243,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-metafisica",
    "fil-t4"
   ]
@@ -3308,6 +3323,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t5",
    "fil-t6",
    "fil-grandes-preguntas",
@@ -3335,6 +3351,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-marxismos"
   ]
  },
@@ -3384,7 +3401,8 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2"
+   "fil-t2",
+   "fil-t2-ciencias"
   ]
  },
  "venn": {
@@ -3851,6 +3869,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
+   "fil-t2-ciencias",
    "fil-t3"
   ]
  },
@@ -4410,6 +4429,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-metafisica",
    "fil-grandes-preguntas",
    "fil-marxismos"

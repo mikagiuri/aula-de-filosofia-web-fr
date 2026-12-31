@@ -29,17 +29,17 @@ const SUBJECTS = {
     "fil-t3"
    ],
    [
-    "Cartes : caractéristiques de la philosophie",
+    "Cartes mémo : caractéristiques de la philosophie",
     "tarjetas",
     "fil-caracteristicas"
    ],
    [
-    "Cartes : conceptions de l'être humain",
+    "Cartes mémo : conceptions de l'être humain",
     "tarjetas",
     "fil-concepciones"
    ],
    [
-    "Cartes : théories de la vérité",
+    "Cartes mémo : théories de la vérité",
     "tarjetas",
     "fil-verdad"
    ],

@@ -1401,7 +1401,7 @@ const INFOGRAFIAS = {
   "label": "Sens et raison",
   "accent": "#35c0c9",
   "burstInk": "#04232a",
-  "title": "¿CÓMO<br><em>CONOCEMOS?</em>",
+  "title": "COMMENT<br><em>CONNAISSONS-NOUS ?</em>",
   "kicker": "Philosophie · 1re Bach. · Thème 3",
   "subtitle": "Les sources de la connaissance",
   "tagline": "Les sens ou la raison ?",
