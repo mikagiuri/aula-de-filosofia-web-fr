@@ -2904,10 +2904,10 @@ const QUIZZES = {
    {
     "q": "Qu'affirme l'idée selon laquelle nous sommes « nature et culture » ?",
     "o": [
-     "Que seuls les gènes nous déterminent.",
-     "Que seul l'environnement nous détermine.",
-     "Que le biologique et l'appris s'entremêlent et que les deux nous constituent.",
-     "Que la culture n'influence pas l'être humain."
+     "Que seuls les gènes nous déterminent, où que nous vivions.",
+     "Que seul le milieu où nous grandissons nous détermine.",
+     "Que le biologique et l'appris s'entremêlent en nous.",
+     "Que la culture n'influence pas l'être humain, elle ne fait que l'orner."
     ],
     "a": 2,
     "fb": "Ni « seulement les gènes » ni « seulement l'environnement » : nature et culture s'entremêlent."
@@ -2915,10 +2915,10 @@ const QUIZZES = {
    {
     "q": "« Les humains descendent du singe. » Est-ce correct ?",
     "o": [
-     "Oui, nous venons directement du chimpanzé actuel.",
-     "Non : humains et chimpanzés partagent un ancêtre commun dont nous avons tous deux évolué.",
-     "Oui, mais seulement en Europe.",
-     "Non, car les espèces ne changent pas."
+     "Oui : nous venons du chimpanzé actuel, qui a cessé de changer.",
+     "Non : humains et chimpanzés ont un ancêtre commun.",
+     "Oui, mais seulement les premiers humains, pas ceux d'aujourd'hui.",
+     "Non : les espèces ne changent pas, elles ont toujours été pareilles."
     ],
     "a": 1,
     "fb": "Nous ne descendons pas des singes actuels ; nous partageons avec eux un ancêtre commun."
@@ -2926,10 +2926,10 @@ const QUIZZES = {
    {
     "q": "Qui a expliqué l'évolution par la sélection naturelle ?",
     "o": [
-     "Platon.",
+     "Aristote, avec Platon.",
      "Lamarck, seul.",
      "Darwin, avec Wallace.",
-     "Descartes."
+     "Descartes, avec Galilée."
     ],
     "a": 2,
     "fb": "Darwin et Wallace ont formulé l'évolution par sélection naturelle."
@@ -2937,10 +2937,10 @@ const QUIZZES = {
    {
     "q": "Le dualisme sur l'être humain soutient que…",
     "o": [
-     "seul le corps existe.",
-     "l'être humain est composé de deux réalités : le corps (matériel) et l'esprit ou l'âme (immatériel).",
-     "l'âme n'existe pas.",
-     "le corps et l'esprit sont la même chose que le cerveau."
+     "seul le corps existe, et l'âme est une invention.",
+     "nous sommes deux réalités : un corps et un esprit ou une âme.",
+     "l'âme est la forme du corps et meurt avec lui.",
+     "le corps et l'esprit sont la même chose, vue de deux manières."
     ],
     "a": 1,
     "fb": "Dualisme (Platon, Descartes) : corps matériel + esprit ou âme immatériel."
@@ -2948,10 +2948,10 @@ const QUIZZES = {
    {
     "q": "Que défend le monisme matérialiste ?",
     "o": [
-     "Qu'il existe une âme immortelle séparée du corps.",
+     "Qu'il y a une âme immortelle qui reste vivante sans le corps.",
      "Que seul le corps existe et que l'esprit est une activité du cerveau.",
-     "Que la réalité est uniquement spirituelle.",
-     "Que le corps est une prison de l'âme."
+     "Que la réalité est seulement spirituelle et le corps, une apparence.",
+     "Que le corps est une prison dont l'âme veut sortir."
     ],
     "a": 1,
     "fb": "Pour le monisme matérialiste, il n'y a que le corps : l'esprit est une activité cérébrale."
@@ -2959,10 +2959,10 @@ const QUIZZES = {
    {
     "q": "Qu'est-ce que l'ethnocentrisme ?",
     "o": [
-     "Comprendre chaque culture dans son contexte.",
-     "Juger les autres cultures à partir de la sienne, comme si elle était la seule valable.",
-     "Rejeter sa propre culture.",
-     "Étudier l'évolution humaine."
+     "Comprendre chaque culture dans son contexte, sans la juger.",
+     "Juger les autres cultures à la mesure de la sienne.",
+     "Rejeter sa propre culture parce qu'on la croit inférieure.",
+     "Étudier comment une ethnie a changé au fil du temps."
     ],
     "a": 1,
     "fb": "Ethnocentrisme : prendre sa propre culture comme mesure de toutes les autres."
@@ -2970,10 +2970,10 @@ const QUIZZES = {
    {
     "q": "Le relativisme culturel propose de…",
     "o": [
-     "hiérarchiser les cultures, de la meilleure à la pire.",
-     "comprendre chaque culture dans son contexte, sans la considérer comme supérieure ni inférieure.",
-     "imposer une culture universelle.",
-     "nier l'existence des cultures."
+     "classer les cultures de la meilleure à la pire, selon leur technique.",
+     "comprendre chaque culture dans son contexte, sans hiérarchies.",
+     "étendre à tous les peuples une seule culture universelle.",
+     "nier qu'il y ait des différences entre les cultures."
     ],
     "a": 1,
     "fb": "Relativisme culturel : comprendre chaque culture dans son contexte (même s'il pose la limite du « tout se vaut ? »)."
@@ -2981,10 +2981,10 @@ const QUIZZES = {
    {
     "q": "Le « bateau de Thésée », dont on change toutes les planches, illustre le problème de…",
     "o": [
-     "l'évolution des espèces.",
-     "l'identité personnelle : qu'est-ce qui fait que je reste « moi » malgré les changements ?",
-     "la différence entre mythe et logos.",
-     "l'existence de Dieu."
+     "l'évolution : comment des espèces naissent d'autres espèces.",
+     "l'identité : ce qui fait que je reste moi si tout change.",
+     "la différence entre le mythe, qui raconte, et le logos, qui donne des raisons.",
+     "l'existence de Dieu comme constructeur du monde."
     ],
     "a": 1,
     "fb": "C'est le problème classique de l'identité personnelle à travers le changement."
@@ -2993,12 +2993,144 @@ const QUIZZES = {
     "q": "Quelle différence y a-t-il entre hominisation et humanisation ?",
     "o": [
      "L'hominisation est le processus biologique ; l'humanisation, le processus culturel.",
-     "C'est la même chose.",
-     "L'humanisation est biologique.",
-     "Il n'y a aucune différence."
+     "Aucune : ce sont deux noms du même processus biologique.",
+     "L'hominisation est le processus culturel ; l'humanisation, le processus biologique.",
+     "L'hominisation arrive à chaque personne ; l'humanisation, à l'espèce."
     ],
     "a": 0,
     "fb": "L'hominisation est biologique et l'humanisation culturelle."
+   },
+   {
+    "q": "Trois personnes expliquent d'où elles tirent ce qu'elles disent de l'être humain. L'une : « Dieu l'a révélé ». Une autre : « Cet argument le soutient ». Une autre : « On l'a vérifié en observant ». Quelles visions sont-ce, dans l'ordre ?",
+    "o": [
+     "Religieuse, scientifique et philosophique.",
+     "Religieuse, philosophique et scientifique.",
+     "Philosophique, religieuse et scientifique.",
+     "Scientifique, philosophique et religieuse."
+    ],
+    "a": 1,
+    "fb": "La vision religieuse s'appuie sur la foi et sur une révélation ; la philosophique, sur la raison et les arguments ; la scientifique, sur l'observation et l'expérimentation."
+   },
+   {
+    "q": "Tu rates un examen et tu penses : « La note ne dépend plus de moi ; ma réaction, si ». De quelle idée des stoïciens s'agit-il ?",
+    "o": [
+     "L'éternel retour.",
+     "La grâce divine.",
+     "La volonté de puissance.",
+     "La liberté intérieure."
+    ],
+    "a": 3,
+    "fb": "Pour les stoïciens, seul compte ce qui dépend de nous : ce que nous pensons et comment nous réagissons. Cela, personne ne peut nous l'enlever."
+   },
+   {
+    "q": "Que défend Luther avec l'expression sola fide ?",
+    "o": [
+     "Que c'est la foi qui nous sauve, pas les bonnes œuvres ni l'Église.",
+     "Que la foi et la raison arrivent toujours à la même vérité.",
+     "Que seule l'Église peut lire et expliquer la Bible.",
+     "Que l'être humain se sauve tout seul, sans l'aide de Dieu."
+    ],
+    "a": 0,
+    "fb": "Sola fide signifie « la foi seule ». Pour Luther, chaque croyant est seul devant Dieu et lit la Bible par lui-même."
+   },
+   {
+    "q": "Pour Pic de la Mirandole, les êtres humains sont « au milieu ». Que veut-il dire ?",
+    "o": [
+     "Que nous vivons au centre de l'univers et que tout tourne autour.",
+     "Qu'il faut éviter les extrêmes, comme l'enseigne Aristote.",
+     "Que nous pouvons monter vers le divin ou descendre vers l'animal.",
+     "Que nous sommes moitié corps et moitié âme, à parts égales."
+    ],
+    "a": 2,
+    "fb": "Pour Pic, nous ne naissons pas déjà faits : nous choisissons ce que nous devenons. C'est là que l'humanisme voit la dignité de l'être humain."
+   },
+   {
+    "q": "Selon Spinoza, pourquoi croyons-nous choisir librement ce que nous voulons ?",
+    "o": [
+     "Parce que notre âme échappe aux lois de la nature.",
+     "Parce que nous connaissons nos désirs, mais pas leurs causes.",
+     "Parce que le devoir exige que nous nous supposions libres.",
+     "Parce que Dieu nous a créés libres pour pouvoir nous juger ensuite."
+    ],
+    "a": 1,
+    "fb": "C'est le déterminisme de Spinoza : nous savons ce que nous voulons, mais pas pourquoi nous le voulons, et c'est pourquoi nous nous croyons libres."
+   },
+   {
+    "q": "Quand une personne est-elle libre, selon Spinoza ?",
+    "o": [
+     "Quand elle comprend par la raison les causes de ce qu'elle ressent.",
+     "Quand elle fait à chaque instant ce dont elle a le plus envie.",
+     "Quand elle choisit sans qu'aucune cause influe sur sa décision.",
+     "Quand elle rompt avec les valeurs qu'elle a reçues des autres."
+    ],
+    "a": 0,
+    "fb": "Qui comprend pourquoi il ressent ce qu'il ressent cesse de le subir et commence à agir par lui-même. Pour Spinoza, choisir sans causes est impossible."
+   },
+   {
+    "q": "Pourquoi le positivisme de Comte n'est-il pas la même chose que l'athéisme ?",
+    "o": [
+     "Parce qu'il accepte la révélation là où la science n'arrive pas.",
+     "Parce qu'il démontre par des expérimentations que Dieu existe.",
+     "Parce qu'il n'étudie que la société, pas la nature.",
+     "Parce qu'il laisse de côté la question de Dieu, sans y répondre."
+    ],
+    "a": 3,
+    "fb": "Pour le positiviste, cette question ne peut pas être vérifiée. L'athée, lui, y répond : il dit que Dieu n'existe pas."
+   },
+   {
+    "q": "Quelqu'un dit : « Il y a toujours eu des riches et des pauvres ; c'est naturel et on ne peut pas le changer ». Comment Marx appellerait-il cette idée ?",
+    "o": [
+     "Aliénation.",
+     "Idéologie.",
+     "Nihilisme.",
+     "Panthéisme."
+    ],
+    "a": 1,
+    "fb": "L'idéologie fait voir l'oppression comme quelque chose de naturel qu'on ne peut pas changer. Pour Marx, elle vient de la manière dont la société est organisée."
+   },
+   {
+    "q": "Que signifie, pour Freud, que le moi n'est pas maître dans sa propre maison ?",
+    "o": [
+     "Que la société décide pour nous où et comment nous vivons.",
+     "Que le corps est une machine que l'esprit ne peut pas mouvoir.",
+     "Que nous sommes mus par des désirs dont nous n'avons pas conscience.",
+     "Que Dieu connaît nos pensées mieux que nous."
+    ],
+    "a": 2,
+    "fb": "Pour Freud, la plus grande partie de l'esprit est l'inconscient. Ni la conscience ni la raison ne sont plus le centre, comme elles l'étaient pour Descartes."
+   },
+   {
+    "q": "Freud appelle la religion une « illusion ». Que veut-il dire par ce mot ?",
+    "o": [
+     "Que c'est une erreur que la science a déjà réfutée.",
+     "Que les puissants l'ont inventée pour mieux commander.",
+     "Que c'est un rêve qui se répète chez tous les peuples.",
+     "Qu'elle naît du désir de nous sentir protégés."
+    ],
+    "a": 3,
+    "fb": "Illusion n'est pas la même chose qu'erreur : le mot dit d'où vient la croyance, pas si elle est fausse."
+   },
+   {
+    "q": "Qu'est-ce qui ne va pas dans la phrase « l'espèce a muté parce qu'elle en avait besoin » ?",
+    "o": [
+     "Les mutations se produisent au hasard, pas par besoin.",
+     "Les espèces ne changent pas : elles ont toujours été pareilles.",
+     "Les mutations font toujours du mal, elles n'aident jamais.",
+     "Les traits ne s'héritent pas : ils s'acquièrent par l'usage."
+    ],
+    "a": 0,
+    "fb": "La mutation est due au hasard. Ce qui n'est pas dû au hasard, c'est la sélection naturelle : les changements qui aident à vivre et à avoir des petits se répandent davantage."
+   },
+   {
+    "q": "« Dans la nature, c'est le plus fort qui gagne ; il est donc juste que le plus fort commande. » Quelle erreur y a-t-il ici ?",
+    "o": [
+     "On confond ce qui s'hérite avec ce qui s'apprend.",
+     "On juge les autres cultures à partir de la sienne.",
+     "On passe de ce qui est à ce qui doit être.",
+     "On croit que les animaux peuvent décider comme nous."
+    ],
+    "a": 2,
+    "fb": "Qu'une chose soit naturelle ne suffit pas pour qu'elle soit bonne. On appelle souvent cela le sophisme naturaliste, et le darwinisme social y tombe."
    }
   ]
  },
@@ -3009,10 +3141,10 @@ const QUIZZES = {
    {
     "q": "Le rationalisme soutient que la source principale de la connaissance est…",
     "o": [
-     "l'expérience sensible.",
-     "la raison, et il existe même des idées innées.",
-     "la tradition.",
-     "la révélation religieuse."
+     "l'expérience que nous donnent les sens.",
+     "la raison, qui possède en plus des idées innées.",
+     "la tradition que nous recevons des anciens.",
+     "la révélation que recueillent les textes sacrés."
     ],
     "a": 1,
     "fb": "Rationalisme (Descartes) : la raison est la source principale et il existe des idées innées."
@@ -3021,9 +3153,9 @@ const QUIZZES = {
     "q": "Selon l'empirisme, l'esprit à la naissance est…",
     "o": [
      "une « tabula rasa » que l'expérience remplit peu à peu.",
-     "un entrepôt d'idées innées.",
-     "incapable de connaître quoi que ce soit.",
-     "identique à celui des animaux."
+     "un dépôt d'idées innées dont il faut se souvenir peu à peu.",
+     "incapable de connaître quoi que ce soit avant d'apprendre à raisonner.",
+     "identique à celui des animaux, qui n'ont que des instincts."
     ],
     "a": 0,
     "fb": "Empirisme (Locke, Hume) : tabula rasa ; toute connaissance provient de l'expérience."
@@ -3031,10 +3163,10 @@ const QUIZZES = {
    {
     "q": "Que Kant (criticisme) a-t-il proposé face au rationalisme et à l'empirisme ?",
     "o": [
-     "Les rejeter tous les deux complètement.",
-     "Que seule l'expérience compte.",
-     "Une synthèse : nous connaissons avec les données de l'expérience et les structures de la raison.",
-     "Que seule la raison pure compte."
+     "Les rejeter complètement tous les deux et revenir à la foi.",
+     "Que seule l'expérience vaut : la raison n'apporte rien de propre.",
+     "Une synthèse : l'expérience donne les données et la raison les ordonne.",
+     "Que seule la raison pure vaut, parce que les sens nous trompent toujours."
     ],
     "a": 2,
     "fb": "Kant : la matière de la connaissance vient de l'expérience ; la forme est apportée par le sujet."
@@ -3042,10 +3174,10 @@ const QUIZZES = {
    {
     "q": "Que sont les « idées innées » ?",
     "o": [
-     "Des idées apprises à l'école.",
-     "Des idées que la raison posséderait dès la naissance ; l'empirisme les nie.",
-     "Des idées toujours fausses.",
-     "Des idées qui viennent des sens."
+     "Des idées apprises pendant les premières années d'école.",
+     "Des idées que la raison aurait déjà à la naissance.",
+     "Des idées fausses que l'expérience finit par corriger.",
+     "Des idées qui nous arrivent par les sens."
     ],
     "a": 1,
     "fb": "Idées innées : défendues par le rationalisme, niées par l'empirisme."
@@ -3053,10 +3185,10 @@ const QUIZZES = {
    {
     "q": "Qu'est-ce qui caractérise la « post-vérité » ?",
     "o": [
-     "Que les faits pèsent plus que les émotions.",
-     "Que les émotions et les croyances personnelles pèsent plus que les faits dans la formation de l'opinion.",
-     "Que le mensonge n'existe plus.",
-     "Que la science a toujours raison."
+     "Que les faits pèsent plus que les émotions et les croyances.",
+     "Que les émotions et les croyances pèsent plus que les faits.",
+     "Que le mensonge n'existe plus, parce que tout peut se vérifier.",
+     "Que la science a toujours raison et que personne n'ose la discuter."
     ],
     "a": 1,
     "fb": "Post-vérité : les émotions et les croyances pèsent plus que les faits objectifs."
@@ -3064,10 +3196,10 @@ const QUIZZES = {
    {
     "q": "La vérité comme « correspondance » dit qu'est vrai…",
     "o": [
-     "ce qui s'accorde avec ce que je sais déjà.",
-     "ce qui correspond à la réalité, aux faits.",
-     "ce que croit la majorité.",
-     "ce qui me fait me sentir bien."
+     "ce qui s'accorde avec ce que je savais déjà.",
+     "ce qui correspond aux faits.",
+     "ce que croit la plupart des gens.",
+     "ce qui se révèle utile quand on le met en pratique."
     ],
     "a": 1,
     "fb": "Vérité comme correspondance : coïncidence entre ce que l'on affirme et la réalité."
@@ -3075,10 +3207,10 @@ const QUIZZES = {
    {
     "q": "En science, une hypothèse est…",
     "o": [
-     "une loi déjà démontrée.",
-     "une réponse provisoire à un problème, qui doit pouvoir être vérifiée.",
-     "une opinion sans importance.",
-     "une vérité révélée."
+     "une loi déjà démontrée que personne ne peut discuter.",
+     "une réponse provisoire qui doit pouvoir être vérifiée.",
+     "une opinion personnelle qu'il n'est pas nécessaire de vérifier.",
+     "une vérité que l'on accepte parce qu'une autorité la dit."
     ],
     "a": 1,
     "fb": "Hypothèse : réponse provisoire que l'on met à l'épreuve de l'expérience."
@@ -3086,10 +3218,10 @@ const QUIZZES = {
    {
     "q": "Selon Popper, une théorie est scientifique si…",
     "o": [
-     "personne ne peut la discuter.",
-     "elle peut être mise à l'épreuve et, en principe, réfutée (falsifiée).",
-     "beaucoup de scientifiques y croient.",
-     "elle est très ancienne."
+     "elle est si bien démontrée que personne ne peut la discuter.",
+     "elle peut être mise à l'épreuve et pourrait être réfutée.",
+     "presque tous les scientifiques de son époque l'acceptent.",
+     "elle explique tout ce qui peut arriver."
     ],
     "a": 1,
     "fb": "Critère de falsifiabilité (Popper) : ce qui est scientifique doit pouvoir être soumis à l'épreuve et, en principe, réfuté."
@@ -3098,9 +3230,9 @@ const QUIZZES = {
     "q": "Qu'est-ce que le biais de confirmation ?",
     "o": [
      "La tendance à chercher et à croire ce qui confirme nos idées.",
-     "Accepter n'importe quelle donnée.",
-     "Douter de tout.",
-     "Changer souvent d'opinion."
+     "Accepter n'importe quelle donnée, d'où qu'elle vienne.",
+     "Douter de tout, même de ce qui est bien prouvé.",
+     "Changer d'avis chaque fois qu'apparaît une nouvelle donnée contraire."
     ],
     "a": 0,
     "fb": "Le biais de confirmation renforce ce que nous croyons déjà."
@@ -3230,10 +3362,10 @@ const QUIZZES = {
    {
     "q": "Le « problème corps-esprit » porte sur…",
     "o": [
-     "la façon de prendre soin du corps.",
+     "la manière de prendre soin du corps pour que l'esprit fonctionne mieux.",
      "la relation entre le physique (cerveau) et le mental (conscience).",
-     "l'origine de l'univers.",
-     "l'existence de Dieu."
+     "la partie du cerveau qui se charge de chaque mouvement du corps.",
+     "la question de savoir si le corps humain vient de celui d'autres animaux."
     ],
     "a": 1,
     "fb": "C'est la question de savoir comment le matériel et le mental sont reliés."
@@ -3241,10 +3373,10 @@ const QUIZZES = {
    {
     "q": "Le dualisme soutient que l'être humain est…",
     "o": [
-     "uniquement corps.",
-     "deux réalités distinctes : le corps (matériel) et l'esprit/âme (immatériel).",
-     "uniquement esprit.",
-     "une machine."
+     "seulement un corps : ce que nous appelons esprit est une activité du cerveau.",
+     "deux réalités distinctes : le corps et l'esprit ou l'âme.",
+     "seulement un esprit : le corps est une apparence qu'il produit.",
+     "une machine, sans rien à l'intérieur qui pense ni qui sente."
     ],
     "a": 1,
     "fb": "Dualisme (Platon, Descartes) : le corps et l'âme/esprit sont des réalités distinctes."
@@ -3252,10 +3384,10 @@ const QUIZZES = {
    {
     "q": "Pour Descartes, l'esprit est…",
     "o": [
-     "une partie du corps.",
-     "« res cogitans », chose qui pense, distincte du corps (res extensa).",
-     "une illusion.",
-     "le cerveau, tout simplement."
+     "une partie du corps comme une autre, comme le cœur ou les poumons.",
+     "une chose qui pense (res cogitans), distincte du corps.",
+     "une illusion : quand on la cherche, on ne trouve que des perceptions éparses.",
+     "la forme du corps, qui meurt quand le corps meurt."
     ],
     "a": 1,
     "fb": "Descartes distingue la res cogitans (esprit) de la res extensa (corps)."
@@ -3263,10 +3395,10 @@ const QUIZZES = {
    {
     "q": "Le monisme matérialiste affirme que…",
     "o": [
-     "seule l'âme existe.",
+     "seule l'âme existe ; le corps n'est qu'une de ses apparences.",
      "seule la matière existe ; l'esprit est une activité du cerveau.",
-     "l'esprit et le corps sont des mondes séparés.",
-     "rien n'existe."
+     "l'esprit et le corps sont deux mondes séparés qui ne se touchent pas.",
+     "la matière existe, mais l'esprit peut continuer à vivre sans elle."
     ],
     "a": 1,
     "fb": "Pour le matérialisme, il n'y a pas d'âme séparée : le mental est une activité cérébrale."
@@ -3274,10 +3406,10 @@ const QUIZZES = {
    {
     "q": "L'expression « le fantôme dans la machine » (Ryle) critique…",
     "o": [
-     "le matérialisme.",
+     "le matérialisme moderne.",
      "le dualisme corps-esprit.",
-     "la science.",
-     "l'empirisme."
+     "la confiance dans la science.",
+     "l'empirisme de Locke."
     ],
     "a": 1,
     "fb": "Ryle tourne le dualisme en ridicule : il n'y a pas de « moi » immatériel qui pilote le corps."
@@ -3286,9 +3418,9 @@ const QUIZZES = {
     "q": "Pour Aristote, l'être humain est…",
     "o": [
      "un animal rationnel et politique (zôon politikon).",
-     "une âme tombée dans le corps.",
-     "une machine pensante.",
-     "pure volonté."
+     "une âme tombée dans un corps qui est sa prison.",
+     "une machine qui pense et qui obéit à ses instincts.",
+     "une volonté qui crée ses propres valeurs."
     ],
     "a": 0,
     "fb": "Aristote : animal rationnel qui ne s'accomplit qu'en communauté (animal politique)."
@@ -3296,10 +3428,10 @@ const QUIZZES = {
    {
     "q": "« L'existence précède l'essence » est la thèse de…",
     "o": [
-     "Platon.",
+     "l'idéalisme de Platon.",
      "l'existentialisme de Sartre.",
-     "Descartes.",
-     "le christianisme."
+     "le rationalisme de Descartes.",
+     "le christianisme de saint Augustin."
     ],
     "a": 1,
     "fb": "Sartre : il n'y a pas de nature humaine fixe ; nous nous faisons par nos choix."
@@ -3307,10 +3439,10 @@ const QUIZZES = {
    {
     "q": "Pour Marx, ce qui définit l'être humain, c'est…",
     "o": [
-     "l'âme immortelle.",
-     "le travail et les relations sociales (être social).",
-     "la raison pure.",
-     "les instincts."
+     "l'âme immortelle que Dieu lui a donnée.",
+     "le travail et les relations sociales.",
+     "la raison pure, la même à toutes les époques.",
+     "les instincts qu'il ne peut pas contrôler."
     ],
     "a": 1,
     "fb": "Marx : nous sommes des êtres sociaux définis par le travail et les rapports de production."
@@ -3318,7 +3450,7 @@ const QUIZZES = {
    {
     "q": "« On ne naît pas femme, on le devient » est une phrase de…",
     "o": [
-     "Nietzsche.",
+     "Friedrich Nietzsche.",
      "Simone de Beauvoir.",
      "Kant.",
      "Aristote."
@@ -3329,10 +3461,10 @@ const QUIZZES = {
    {
     "q": "Le « bateau de Thésée » illustre le problème de…",
     "o": [
-     "l'existence de Dieu.",
+     "l'existence de Dieu et sa relation avec le monde.",
      "l'identité personnelle à travers le changement.",
-     "l'origine du langage.",
-     "la liberté."
+     "l'origine du langage dans l'espèce humaine.",
+     "la liberté face à des lois que nous n'avons pas choisies."
     ],
     "a": 1,
     "fb": "Si toutes les pièces changent, est-ce encore le même ? C'est le problème de l'identité."
@@ -9664,6 +9796,61 @@ const QUIZZES = {
     ],
     "a": 3,
     "fb": "Le courage est le milieu entre la lâcheté (défaut) et la témérité (excès)."
+   },
+   {
+    "q": "Quelle question Nietzsche pose-t-il sur la morale ?",
+    "o": [
+     "Quelle norme tout le monde pourrait vouloir comme loi universelle.",
+     "Quelle action donne le plus de bonheur au plus de personnes.",
+     "D'où viennent les valeurs et à qui elles profitent.",
+     "Quel est le juste milieu entre deux extrêmes dans chaque cas."
+    ],
+    "a": 2,
+    "fb": "Il ne propose pas une autre norme : il soupçonne la morale reçue et enquête sur son origine. C'est pourquoi on l'appelle « maître du soupçon »."
+   },
+   {
+    "q": "Dans la morale des maîtres que décrit Nietzsche, que signifie « mauvais » ?",
+    "o": [
+     "Ce qui désobéit à un commandement divin.",
+     "Le bas, le faible, ce qui n'est pas comme eux.",
+     "Ce qui fait du mal à une personne innocente.",
+     "Ce que personne ne pourrait vouloir comme loi universelle."
+    ],
+    "a": 1,
+    "fb": "Les maîtres appellent « bon » ce qu'ils sont. « Mauvais » n'est que le contraire, et vient après, presque en passant."
+   },
+   {
+    "q": "Quelqu'un n'arrive pas à entrer dans une équipe et dit : « Tant mieux. Ceux qui font de la compétition sont de mauvaises gens ». Quelle idée de Nietzsche illustre-t-il ?",
+    "o": [
+     "Le surhomme, qui crée par lui-même de nouvelles valeurs.",
+     "La transvaluation, qui dit oui à la vie.",
+     "La morale des maîtres, qui s'affirme sans regarder personne.",
+     "Le ressentiment, qui devient un jugement moral."
+    ],
+    "a": 3,
+    "fb": "Il ne dit pas seulement que les raisins sont trop verts, comme le renard d'Ésope : il appelle méchants ceux qui ont ce qu'il ne peut pas avoir."
+   },
+   {
+    "q": "Que veut dire Nietzsche par « Dieu est mort » ?",
+    "o": [
+     "Que la foi qui soutenait les valeurs a perdu sa force.",
+     "Qu'il a démontré par des arguments que Dieu n'existe pas.",
+     "Que l'Église de son époque n'a plus de prêtres.",
+     "Que nous pouvons désormais faire n'importe quoi sans penser à personne."
+    ],
+    "a": 0,
+    "fb": "Ce n'est pas une preuve sur l'existence de Dieu. Il parle de ce qui arrive à des valeurs quand disparaît la foi qui les soutenait."
+   },
+   {
+    "q": "Qu'est-ce que le nihilisme pour Nietzsche ?",
+    "o": [
+     "Le but auquel doit arriver toute personne libre.",
+     "La morale des maîtres de l'Antiquité.",
+     "Une crise qu'il faut traverser pour créer des valeurs.",
+     "Une erreur de logique qui se corrige avec de bons arguments."
+    ],
+    "a": 2,
+    "fb": "Dans le nihilisme, rien ne semble avoir de valeur. Pour Nietzsche, c'est une crise, pas un destin : l'issue est de créer des valeurs qui disent « oui » à la vie."
    }
   ]
  },
