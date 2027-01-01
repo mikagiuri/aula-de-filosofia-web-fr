@@ -59,52 +59,62 @@ const DECKS = {
    [
     "😮",
     "L'étonnement",
-    "L'origine de la philosophie : la capacité de s'étonner devant ce qui semble évident et de se demander « pourquoi ? »."
+    "L'origine de la philosophie : la capacité de s'étonner devant ce qui semble évident et de se demander « pourquoi ? ».",
+    "#yk8l"
    ],
    [
     "🌩️",
     "Du mythe au logos",
-    "Le passage de l'explication du monde par la volonté des dieux (mythe) à son explication par des causes naturelles et des raisons (logos)."
+    "Le passage de l'explication du monde par la volonté des dieux (mythe) à son explication par des causes naturelles et des raisons (logos).",
+    "#ny76"
    ],
    [
     "🌱",
     "Physis",
-    "La nature comprise comme une totalité ordonnée (un cosmos). Le premier grand objet de la philosophie."
+    "La nature comprise comme une totalité ordonnée (un cosmos). Le premier grand objet de la philosophie.",
+    "#1iut"
    ],
    [
     "🔑",
     "Arkhé",
-    "Le principe ou l'origine dont procèdent toutes choses ; ce que cherchaient les premiers philosophes."
+    "Le principe ou l'origine dont procèdent toutes choses ; ce que cherchaient les premiers philosophes.",
+    "#l3wg"
    ],
    [
     "❤️",
     "Philosophie",
-    "« Amour de la sagesse » (philía + sophía) : la recherche du savoir pour lui-même, et non pour son utilité immédiate."
+    "« Amour de la sagesse » (philía + sophía) : la recherche du savoir pour lui-même, et non pour son utilité immédiate.",
+    "#9ej1"
    ],
    [
     "❓",
     "Question radicale",
-    "La philosophie va à la racine : elle remet en question les fondements que les autres savoirs tiennent pour acquis."
+    "La philosophie va à la racine : elle remet en question les fondements que les autres savoirs tiennent pour acquis.",
+    "#rgex"
    ],
    [
     "🧭",
     "Attitude philosophique",
-    "Admiration, doute et esprit critique : ne rien accepter sans raisons."
+    "Admiration, doute et esprit critique : ne rien accepter sans raisons.",
+    "#3zje"
    ],
    [
     "🧩",
     "Savoir rationnel et critique",
-    "La philosophie argumente, se discute et se met à l'épreuve ; le mythe s'accepte sans discussion."
+    "La philosophie argumente, se discute et se met à l'épreuve ; le mythe s'accepte sans discussion.",
+    "#aort"
    ],
    [
     "🔬",
     "Philosophie et science",
-    "La science étudie des domaines précis avec une méthode expérimentale ; la philosophie s'interroge sur l'ensemble et sur ses présupposés."
+    "La science étudie des domaines précis avec une méthode expérimentale ; la philosophie s'interroge sur l'ensemble et sur ses présupposés.",
+    "#jc8s"
    ],
    [
     "🙏",
     "Philosophie et religion",
-    "La religion s'appuie sur la foi et la révélation ; la philosophie, uniquement sur la raison."
+    "La religion s'appuie sur la foi et la révélation ; la philosophie, uniquement sur la raison.",
+    "#t8nx"
    ]
   ]
  },
@@ -115,37 +125,44 @@ const DECKS = {
    [
     "🌌",
     "Métaphysique (ontologie)",
-    "Elle s'interroge sur ce qui est réel et sur l'être des choses."
+    "Elle s'interroge sur ce qui est réel et sur l'être des choses.",
+    "#gbhi"
    ],
    [
     "🧠",
     "Épistémologie (gnoséologie)",
-    "Elle étudie la connaissance : que pouvons-nous connaître et comment ?"
+    "Elle étudie la connaissance : que pouvons-nous connaître et comment ?",
+    "#gohh"
    ],
    [
     "⚖️",
     "Éthique",
-    "Elle réfléchit sur le bien, le devoir et la façon dont nous devons agir."
+    "Elle réfléchit sur le bien, le devoir et la façon dont nous devons agir.",
+    "#g2sr"
    ],
    [
     "🏛️",
     "Philosophie politique",
-    "Elle pense la justice, le pouvoir et l'organisation de la société."
+    "Elle pense la justice, le pouvoir et l'organisation de la société.",
+    "#5u7a"
    ],
    [
     "🎨",
     "Esthétique",
-    "Elle étudie la beauté et l'art."
+    "Elle étudie la beauté et l'art.",
+    "#txvx"
    ],
    [
     "🔗",
     "Logique",
-    "Elle étudie la correction des raisonnements."
+    "Elle étudie la correction des raisonnements.",
+    "#uu84"
    ],
    [
     "🧍",
     "Anthropologie philosophique",
-    "Elle se demande ce qu'est l'être humain."
+    "Elle se demande ce qu'est l'être humain.",
+    "#fujn"
    ]
   ]
  },
@@ -156,57 +173,68 @@ const DECKS = {
    [
     "🧬",
     "Nature",
-    "Nous sommes des êtres vivants, fruit de l'évolution : nous partageons notre biologie avec les autres animaux."
+    "Nous sommes des êtres vivants, fruit de l'évolution : nous partageons notre biologie avec les autres animaux.",
+    "#yx20"
    ],
    [
     "🎭",
     "Culture",
-    "Tout ce qui est appris et transmis socialement : langage, normes, technique, art. Elle nous rend humains autant que les gènes."
+    "Tout ce qui est appris et transmis socialement : langage, normes, technique, art. Elle nous rend humains autant que les gènes.",
+    "#olh9"
    ],
    [
     "🐒",
     "Évolution",
-    "Les espèces changent au fil du temps par sélection naturelle (Darwin et Wallace)."
+    "Les espèces changent au fil du temps par sélection naturelle (Darwin et Wallace).",
+    "#e1uh"
    ],
    [
     "🌳",
     "Ancêtre commun",
-    "Nous ne « descendons pas du singe » : les humains et les chimpanzés partagent un ancêtre commun dont tous deux ont évolué."
+    "Nous ne « descendons pas du singe » : les humains et les chimpanzés partagent un ancêtre commun dont tous deux ont évolué.",
+    "#kzjq"
    ],
    [
     "🚶",
     "Hominisation",
-    "Le processus évolutif qui a conduit à l'être humain actuel : bipédie, main, cerveau, langage."
+    "Le processus évolutif qui a conduit à l'être humain actuel : bipédie, main, cerveau, langage.",
+    "#q7d7"
    ],
    [
     "🔄",
     "Nature et culture",
-    "Nous ne sommes ni « que des gènes » ni « que du milieu » : le biologique et le culturel s'entremêlent."
+    "Nous ne sommes ni « que des gènes » ni « que du milieu » : le biologique et le culturel s'entremêlent.",
+    "#fs55"
    ],
    [
     "🌍",
     "Ethnocentrisme",
-    "Juger les autres cultures à partir de la sienne, en la prenant pour la seule valable."
+    "Juger les autres cultures à partir de la sienne, en la prenant pour la seule valable.",
+    "#b8y5"
    ],
    [
     "🤝",
     "Relativisme culturel",
-    "Comprendre chaque culture dans son contexte, sans les hiérarchiser (même si cela pose une limite : tout se vaut-il ?)."
+    "Comprendre chaque culture dans son contexte, sans les hiérarchiser (même si cela pose une limite : tout se vaut-il ?).",
+    "#7h84"
    ],
    [
     "⚖️",
     "Dualisme",
-    "L'être humain est fait de deux réalités distinctes : le corps (matériel) et l'esprit ou l'âme (immatériel). Platon et Descartes."
+    "L'être humain est fait de deux réalités distinctes : le corps (matériel) et l'esprit ou l'âme (immatériel). Platon et Descartes.",
+    "#0plr"
    ],
    [
     "🧠",
     "Monisme matérialiste",
-    "Seul le corps existe : l'esprit est une activité du cerveau. Il n'y a pas d'« âme » séparée (Démocrite, Hobbes, La Mettrie)."
+    "Seul le corps existe : l'esprit est une activité du cerveau. Il n'y a pas d'« âme » séparée (Démocrite, Hobbes, La Mettrie).",
+    "#4ybx"
    ],
    [
     "🪞",
     "Identité personnelle",
-    "Ce qui fait que je suis « moi » et que je le reste malgré les changements (le bateau de Thésée)."
+    "Ce qui fait que je suis « moi » et que je le reste malgré les changements (le bateau de Thésée).",
+    "#8pe7"
    ]
   ]
  },
@@ -217,122 +245,146 @@ const DECKS = {
    [
     "🌌",
     "Métaphysique",
-    "Partie de la philosophie qui demande ce qui existe réellement et comment c'est en dernière instance ; Aristote l'a appelée « philosophie première », l'étude de l'être en tant qu'être."
+    "Partie de la philosophie qui demande ce qui existe réellement et comment c'est en dernière instance ; Aristote l'a appelée « philosophie première », l'étude de l'être en tant qu'être.",
+    "#l2p1"
    ],
    [
     "🎭",
     "Apparence et réalité",
-    "Distinction entre ce que les choses semblent être et ce qu'elles sont réellement. Pour Parménide, le changement est une apparence ; pour Platon, les Idées sont plus réelles que les choses sensibles."
+    "Distinction entre ce que les choses semblent être et ce qu'elles sont réellement. Pour Parménide, le changement est une apparence ; pour Platon, les Idées sont plus réelles que les choses sensibles.",
+    "#tzot"
    ],
    [
     "🔢",
     "Monisme, dualisme et pluralisme",
-    "Ils répondent à la question du nombre de réalités fondamentales : une (Spinoza : une seule substance, « Dieu ou la Nature »), deux (Descartes : la substance pensante et la substance étendue) ou plusieurs (Empédocle, Leibniz)."
+    "Ils répondent à la question du nombre de réalités fondamentales : une (Spinoza : une seule substance, « Dieu ou la Nature »), deux (Descartes : la substance pensante et la substance étendue) ou plusieurs (Empédocle, Leibniz).",
+    "#c3g2"
    ],
    [
     "⚛️",
     "Idéalisme et matérialisme",
-    "Ils répondent à la question du type de réalité fondamentale : la matière (Démocrite, Hobbes et aujourd'hui le physicalisme) ou l'esprit (Berkeley : « être, c'est être perçu »)."
+    "Ils répondent à la question du type de réalité fondamentale : la matière (Démocrite, Hobbes et aujourd'hui le physicalisme) ou l'esprit (Berkeley : « être, c'est être perçu »).",
+    "#cjou"
    ],
    [
     "🐴",
     "Substance et accident",
-    "Substance : ce qui existe par soi-même et soutient ses qualités (ce cheval). Accident : qualité qui n'existe que dans une substance et peut changer (sa couleur)."
+    "Substance : ce qui existe par soi-même et soutient ses qualités (ce cheval). Accident : qualité qui n'existe que dans une substance et peut changer (sa couleur).",
+    "#fs4v"
    ],
    [
     "🌳",
     "Acte et puissance",
-    "Acte : ce que quelque chose est déjà ; puissance : ce qu'il peut devenir (le gland est un chêne en puissance). Pour Aristote, changer, c'est rendre réelle une puissance."
+    "Acte : ce que quelque chose est déjà ; puissance : ce qu'il peut devenir (le gland est un chêne en puissance). Pour Aristote, changer, c'est rendre réelle une puissance.",
+    "#vgf6"
    ],
    [
     "🐉",
     "Essence et existence",
-    "Essence : ce qu'est une chose ; existence : le fait qu'elle soit. Tu peux savoir ce qu'est un dragon même s'il n'en existe aucun (Avicenne, Thomas d'Aquin)."
+    "Essence : ce qu'est une chose ; existence : le fait qu'elle soit. Tu peux savoir ce qu'est un dragon même s'il n'en existe aucun (Avicenne, Thomas d'Aquin).",
+    "#n911"
    ],
    [
     "🧩",
     "Dualisme des substances",
-    "Pour Descartes, l'esprit est une réalité non physique, distincte du corps. Sa grande difficulté est l'interaction : comment quelque chose qui n'occupe pas d'espace peut-il bouger le bras ?"
+    "Pour Descartes, l'esprit est une réalité non physique, distincte du corps. Sa grande difficulté est l'interaction : comment quelque chose qui n'occupe pas d'espace peut-il bouger le bras ?",
+    "#pkma"
    ],
    [
     "🧠",
     "Théorie de l'identité",
-    "Les états mentaux sont des états du cerveau, comme l'éclair est une décharge électrique (Place, Smart). Problème : une pieuvre, avec un autre système nerveux, semble elle aussi ressentir la douleur."
+    "Les états mentaux sont des états du cerveau, comme l'éclair est une décharge électrique (Place, Smart). Problème : une pieuvre, avec un autre système nerveux, semble elle aussi ressentir la douleur.",
+    "#7x15"
    ],
    [
     "⚙️",
     "Fonctionnalisme",
-    "Un état mental se définit par ce qu'il fait, par sa fonction, et non par sa matière : un esprit pourrait fonctionner avec des neurones ou, en principe, avec du silicium (Putnam)."
+    "Un état mental se définit par ce qu'il fait, par sa fonction, et non par sa matière : un esprit pourrait fonctionner avec des neurones ou, en principe, avec du silicium (Putnam).",
+    "#awyu"
    ],
    [
     "💬",
     "Test de Turing",
-    "Turing (1950) : si, en conversant par écrit, nous ne distinguons pas une machine d'une personne, nous n'aurions aucune raison de lui refuser l'intelligence."
+    "Turing (1950) : si, en conversant par écrit, nous ne distinguons pas une machine d'une personne, nous n'aurions aucune raison de lui refuser l'intelligence.",
+    "#lphd"
    ],
    [
     "🀄",
     "Chambre chinoise",
-    "Objection de Searle (1980) au test de Turing : manipuler des symboles selon des règles (syntaxe) ne suffit pas pour comprendre leur signification (sémantique)."
+    "Objection de Searle (1980) au test de Turing : manipuler des symboles selon des règles (syntaxe) ne suffit pas pour comprendre leur signification (sémantique).",
+    "#tqs2"
    ],
    [
     "🔴",
     "Problème difficile de la conscience",
-    "Chalmers (1995) : expliquer pourquoi l'expérience subjective existe, ce que l'on ressent en voyant le rouge."
+    "Chalmers (1995) : expliquer pourquoi l'expérience subjective existe, ce que l'on ressent en voyant le rouge.",
+    "#kq0n"
    ],
    [
     "🌊",
     "Héraclite et Parménide",
-    "Héraclite : le changement est la clé du réel (l'image du fleuve). Parménide : l'être est un, éternel et immobile, et le changement est une apparence."
+    "Héraclite : le changement est la clé du réel (l'image du fleuve). Parménide : l'être est un, éternel et immobile, et le changement est une apparence.",
+    "#4syn"
    ],
    [
     "🐢",
     "Paradoxes de Zénon",
-    "Zénon d'Élée a défendu Parménide par des paradoxes comme celui d'Achille et la tortue : le coureur n'atteint jamais la tortue qui part avec de l'avance."
+    "Zénon d'Élée a défendu Parménide par des paradoxes comme celui d'Achille et la tortue : le coureur n'atteint jamais la tortue qui part avec de l'avance.",
+    "#twlj"
    ],
    [
     "🎲",
     "Déterminisme",
-    "Tout ce qui arrive est le résultat nécessaire de ce qui précède et des lois de la nature : il n'y a qu'un seul futur possible (le « démon de Laplace »)."
+    "Tout ce qui arrive est le résultat nécessaire de ce qui précède et des lois de la nature : il n'y a qu'un seul futur possible (le « démon de Laplace »).",
+    "#2nef"
    ],
    [
     "🕊️",
     "Libertarisme",
-    "Nous sommes réellement libres : le déterminisme est faux, au moins pour nos décisions (Sartre). Il ne faut pas le confondre avec l'idéologie politique du même nom."
+    "Nous sommes réellement libres : le déterminisme est faux, au moins pour nos décisions (Sartre). Il ne faut pas le confondre avec l'idéologie politique du même nom.",
+    "#vxey"
    ],
    [
     "🤝",
     "Compatibilisme",
-    "Être libre, ce n'est pas agir sans causes, mais agir selon tes propres désirs et raisons, sans que personne ne t'y oblige (Hobbes, Hume)."
+    "Être libre, ce n'est pas agir sans causes, mais agir selon tes propres désirs et raisons, sans que personne ne t'y oblige (Hobbes, Hume).",
+    "#v26d"
    ],
    [
     "💭",
     "Argument ontologique",
-    "Anselme : Dieu est ce dont rien de plus grand ne peut être pensé, donc il doit exister aussi dans la réalité. Kant : l'existence n'est pas une propriété du concept."
+    "Anselme : Dieu est ce dont rien de plus grand ne peut être pensé, donc il doit exister aussi dans la réalité. Kant : l'existence n'est pas une propriété du concept.",
+    "#00h2"
    ],
    [
     "🔗",
     "Argument cosmologique",
-    "Il part du monde : la chaîne des causes ne peut se prolonger à l'infini et exige un premier moteur, une cause première, un être nécessaire (les cinq voies de Thomas d'Aquin)."
+    "Il part du monde : la chaîne des causes ne peut se prolonger à l'infini et exige un premier moteur, une cause première, un être nécessaire (les cinq voies de Thomas d'Aquin).",
+    "#xqxb"
    ],
    [
     "⌚",
     "Argument du dessein",
-    "L'ordre de la nature, comme celui d'une horloge, exige un concepteur (Paley). Hume a critiqué l'analogie et Darwin a expliqué l'ordre par la sélection naturelle."
+    "L'ordre de la nature, comme celui d'une horloge, exige un concepteur (Paley). Hume a critiqué l'analogie et Darwin a expliqué l'ordre par la sélection naturelle.",
+    "#8sxh"
    ],
    [
     "⚖️",
     "Problème du mal",
-    "Si Dieu est tout-puissant, sait tout et est entièrement bon, pourquoi la souffrance des innocents existe-t-elle ? Les réponses du croyant s'appellent théodicée."
+    "Si Dieu est tout-puissant, sait tout et est entièrement bon, pourquoi la souffrance des innocents existe-t-elle ? Les réponses du croyant s'appellent théodicée.",
+    "#ciws"
    ],
    [
     "🎰",
     "Pari de Pascal",
-    "Il ne prouve pas que Dieu existe, mais qu'il convient de croire : s'il existe, on gagne un bonheur infini ; s'il n'existe pas, on perd peu."
+    "Il ne prouve pas que Dieu existe, mais qu'il convient de croire : s'il existe, on gagne un bonheur infini ; s'il n'existe pas, on perd peu.",
+    "#lbhp"
    ],
    [
     "❔",
     "Agnosticisme et fidéisme",
-    "Agnosticisme : nous ne pouvons pas savoir si Dieu existe (Huxley). Fidéisme : on arrive à Dieu par la foi et non par la raison (on cite souvent Kierkegaard)."
+    "Agnosticisme : nous ne pouvons pas savoir si Dieu existe (Huxley). Fidéisme : on arrive à Dieu par la foi et non par la raison (on cite souvent Kierkegaard).",
+    "#vs0w"
    ]
   ]
  },
@@ -343,62 +395,74 @@ const DECKS = {
    [
     "🧠",
     "Rationalisme",
-    "La raison est la principale source de la connaissance ; il existe des idées innées (Descartes)."
+    "La raison est la principale source de la connaissance ; il existe des idées innées (Descartes).",
+    "#dz6o"
    ],
    [
     "👐",
     "Empirisme",
-    "Toute connaissance provient de l'expérience ; l'esprit naît comme une « tabula rasa » (Locke, Hume)."
+    "Toute connaissance provient de l'expérience ; l'esprit naît comme une « tabula rasa » (Locke, Hume).",
+    "#m2be"
    ],
    [
     "⚖️",
     "Criticisme (Kant)",
-    "Synthèse : nous connaissons avec les données de l'expérience (empirisme) et les structures de la raison (rationalisme)."
+    "Synthèse : nous connaissons avec les données de l'expérience (empirisme) et les structures de la raison (rationalisme).",
+    "#lczi"
    ],
    [
     "📝",
     "Tabula rasa",
-    "« Table rase » : pour l'empirisme, l'esprit à la naissance ne possède aucune idée ; l'expérience le remplit peu à peu."
+    "« Table rase » : pour l'empirisme, l'esprit à la naissance ne possède aucune idée ; l'expérience le remplit peu à peu.",
+    "#g6jh"
    ],
    [
     "💡",
     "Idées innées",
-    "Idées que la raison posséderait dès la naissance (rationalisme) ; l'empirisme les nie."
+    "Idées que la raison posséderait dès la naissance (rationalisme) ; l'empirisme les nie.",
+    "#y82x"
    ],
    [
     "✅",
     "Vérité comme correspondance",
-    "Est vrai ce qui correspond à la réalité, aux faits."
+    "Est vrai ce qui correspond à la réalité, aux faits.",
+    "#1zdq"
    ],
    [
     "🕸️",
     "Vérité comme cohérence",
-    "Est vrai ce qui s'accorde sans contradiction avec ce que nous savons déjà."
+    "Est vrai ce qui s'accorde sans contradiction avec ce que nous savons déjà.",
+    "#gios"
    ],
    [
     "🗣️",
     "Post-vérité",
-    "Situation dans laquelle les émotions et les croyances personnelles pèsent plus que les faits dans la formation de l'opinion."
+    "Situation dans laquelle les émotions et les croyances personnelles pèsent plus que les faits dans la formation de l'opinion.",
+    "#x1mj"
    ],
    [
     "📰",
     "Infox (fake news)",
-    "Information fausse diffusée comme vraie, souvent pour manipuler."
+    "Information fausse diffusée comme vraie, souvent pour manipuler.",
+    "#l9fe"
    ],
    [
     "🔬",
     "Science",
-    "Connaissance rigoureuse qui formule des hypothèses et les met à l'épreuve de l'expérience."
+    "Connaissance rigoureuse qui formule des hypothèses et les met à l'épreuve de l'expérience.",
+    "#dr89"
    ],
    [
     "🧪",
     "Hypothèse",
-    "Réponse provisoire à un problème, qui doit pouvoir être vérifiée."
+    "Réponse provisoire à un problème, qui doit pouvoir être vérifiée.",
+    "#ag8l"
    ],
    [
     "❌",
     "Falsification (Popper)",
-    "Une théorie est scientifique si elle peut être mise à l'épreuve et, en principe, réfutée."
+    "Une théorie est scientifique si elle peut être mise à l'épreuve et, en principe, réfutée.",
+    "#6l5a"
    ]
   ]
  },
@@ -409,52 +473,62 @@ const DECKS = {
    [
     "🧠",
     "Rationnel",
-    "Il cherche des explications par la raison et les arguments, et non par la foi, la coutume ou l'autorité."
+    "Il cherche des explications par la raison et les arguments, et non par la foi, la coutume ou l'autorité.",
+    "#plbk"
    ],
    [
     "🔍",
     "Critique",
-    "Il n'accepte rien par tradition ou habitude : il examine et exige des raisons pour tout."
+    "Il n'accepte rien par tradition ou habitude : il examine et exige des raisons pour tout.",
+    "#eq7s"
    ],
    [
     "🌳",
     "Radical",
-    "Il va à la racine (radix) : il remet en question les fondements que les autres savoirs tiennent pour acquis."
+    "Il va à la racine (radix) : il remet en question les fondements que les autres savoirs tiennent pour acquis.",
+    "#i4xp"
    ],
    [
     "🌐",
     "Universel",
-    "Il s'interroge sur l'ensemble de la réalité, et non sur un domaine précis comme le font les sciences."
+    "Il s'interroge sur l'ensemble de la réalité, et non sur un domaine précis comme le font les sciences.",
+    "#soay"
    ],
    [
     "🧩",
     "Systématique",
-    "Il aspire à un savoir ordonné et cohérent, où les idées s'articulent sans contradiction."
+    "Il aspire à un savoir ordonné et cohérent, où les idées s'articulent sans contradiction.",
+    "#4s6w"
    ],
    [
     "🧭",
     "Pratique",
-    "Il n'est pas que théorie : il oriente la façon de vivre, d'agir et d'organiser la vie en commun."
+    "Il n'est pas que théorie : il oriente la façon de vivre, d'agir et d'organiser la vie en commun.",
+    "#im3g"
    ],
    [
     "🕊️",
     "Autonome",
-    "Il pense par lui-même, sans se soumettre aux dogmes ni aux autorités (Kant : « ose savoir »)."
+    "Il pense par lui-même, sans se soumettre aux dogmes ni aux autorités (Kant : « ose savoir »).",
+    "#yocn"
    ],
    [
     "♾️",
     "Ouvert",
-    "Ses questions ont rarement une réponse définitive : le dialogue reste toujours ouvert."
+    "Ses questions ont rarement une réponse définitive : le dialogue reste toujours ouvert.",
+    "#y66h"
    ],
    [
     "😮",
     "Attitude philosophique",
-    "Étonnement, doute et désir de savoir : la disposition de celui qui ne tient rien pour évident."
+    "Étonnement, doute et désir de savoir : la disposition de celui qui ne tient rien pour évident.",
+    "#3zje"
    ],
    [
     "🆚",
     "Face au mythe",
-    "Le mythe s'accepte sans discussion ; la philosophie argumente, débat et se met à l'épreuve."
+    "Le mythe s'accepte sans discussion ; la philosophie argumente, débat et se met à l'épreuve.",
+    "#atz9"
    ]
   ]
  },
@@ -465,52 +539,62 @@ const DECKS = {
    [
     "⚖️",
     "Problème corps-esprit",
-    "Quelle relation y a-t-il entre le physique (corps et cerveau) et le mental (pensées, conscience) ?"
+    "Quelle relation y a-t-il entre le physique (corps et cerveau) et le mental (pensées, conscience) ?",
+    "#d31p"
    ],
    [
     "👤",
     "Dualisme",
-    "Corps et esprit sont deux réalités distinctes : l'une matérielle et l'autre immatérielle (Platon, Descartes)."
+    "Corps et esprit sont deux réalités distinctes : l'une matérielle et l'autre immatérielle (Platon, Descartes).",
+    "#0plr"
    ],
    [
     "🧠",
     "Res cogitans / res extensa",
-    "Descartes : l'esprit est une « chose pensante » et le corps une « chose étendue » ; ils s'uniraient dans la glande pinéale."
+    "Descartes : l'esprit est une « chose pensante » et le corps une « chose étendue » ; ils s'uniraient dans la glande pinéale.",
+    "#odfi"
    ],
    [
     "🧬",
     "Monisme matérialiste",
-    "Seule la matière existe : l'esprit est une activité du cerveau, sans âme séparée."
+    "Seule la matière existe : l'esprit est une activité du cerveau, sans âme séparée.",
+    "#4ybx"
    ],
    [
     "💭",
     "Monisme idéaliste",
-    "Seul le mental ou spirituel est réel ; la matière dépendrait de l'esprit."
+    "Seul le mental ou spirituel est réel ; la matière dépendrait de l'esprit.",
+    "#wdqj"
    ],
    [
     "👻",
     "« Fantôme dans la machine »",
-    "Critique de Ryle contre le dualisme : il n'y a pas de « moi » immatériel qui pilote le corps."
+    "Critique de Ryle contre le dualisme : il n'y a pas de « moi » immatériel qui pilote le corps.",
+    "#tmzo"
    ],
    [
     "🤖",
     "Béhaviorisme",
-    "Le mental se réduit à la conduite observable et aux dispositions à se comporter."
+    "Le mental se réduit à la conduite observable et aux dispositions à se comporter.",
+    "#bm27"
    ],
    [
     "💻",
     "Fonctionnalisme",
-    "L'esprit est comme un programme : ce qui compte, c'est la fonction qu'il remplit, et non la matière dont il est fait."
+    "L'esprit est comme un programme : ce qui compte, c'est la fonction qu'il remplit, et non la matière dont il est fait.",
+    "#awyu"
    ],
    [
     "🌊",
     "Émergentisme",
-    "La conscience « émerge » de la complexité du cerveau, sans être une substance à part."
+    "La conscience « émerge » de la complexité du cerveau, sans être une substance à part.",
+    "#jxby"
    ],
    [
     "🪆",
     "Âme (Platon)",
-    "Principe immatériel et immortel ; le corps en serait la « prison » (dualisme anthropologique)."
+    "Principe immatériel et immortel ; le corps en serait la « prison » (dualisme anthropologique).",
+    "#85yh"
    ]
   ]
  },
@@ -521,52 +605,62 @@ const DECKS = {
    [
     "🏛️",
     "Platon",
-    "Dualisme : l'âme immortelle est prisonnière du corps, sa « prison »."
+    "Dualisme : l'âme immortelle est prisonnière du corps, sa « prison ».",
+    "#xwep"
    ],
    [
     "🦉",
     "Aristote",
-    "L'être humain est un « animal rationnel » et un « animal politique » (zoon politikon) : il vit en communauté."
+    "L'être humain est un « animal rationnel » et un « animal politique » (zoon politikon) : il vit en communauté.",
+    "#bjng"
    ],
    [
     "✝️",
     "Christianisme",
-    "Personne créée à l'image de Dieu (imago Dei), dotée d'une âme immortelle et d'une dignité."
+    "Personne créée à l'image de Dieu (imago Dei), dotée d'une âme immortelle et d'une dignité.",
+    "#7uis"
    ],
    [
     "🧠",
     "Descartes",
-    "« Je pense, donc je suis » : l'essentiel de l'être humain est d'être une chose qui pense (la raison)."
+    "« Je pense, donc je suis » : l'essentiel de l'être humain est d'être une chose qui pense (la raison).",
+    "#i5s9"
    ],
    [
     "🔨",
     "Marx",
-    "Ce qui nous définit, c'est le travail et les relations sociales : l'être humain est un « être social »."
+    "Ce qui nous définit, c'est le travail et les relations sociales : l'être humain est un « être social ».",
+    "#svc9"
    ],
    [
     "⚡",
     "Nietzsche",
-    "Il critique l'homme « de troupeau » et propose de créer ses propres valeurs (le surhomme)."
+    "Il critique l'homme « de troupeau » et propose de créer ses propres valeurs (le surhomme).",
+    "#382w"
    ],
    [
     "🎭",
     "Sartre (existentialisme)",
-    "« L'existence précède l'essence » : il n'y a pas de nature fixe ; nous nous faisons en choisissant."
+    "« L'existence précède l'essence » : il n'y a pas de nature fixe ; nous nous faisons en choisissant.",
+    "#iqzm"
    ],
    [
     "🐒",
     "Naturalisme évolutif",
-    "L'être humain est un animal parmi d'autres, produit de l'évolution (Darwin)."
+    "L'être humain est un animal parmi d'autres, produit de l'évolution (Darwin).",
+    "#zxz9"
    ],
    [
     "🔣",
     "Animal symbolique (Cassirer)",
-    "Nous vivons dans un monde de symboles : langage, art, mythe, religion."
+    "Nous vivons dans un monde de symboles : langage, art, mythe, religion.",
+    "#6scl"
    ],
    [
     "♀️",
     "Beauvoir",
-    "« On ne naît pas femme : on le devient » : l'humain aussi se construit culturellement."
+    "« On ne naît pas femme : on le devient » : l'humain aussi se construit culturellement.",
+    "#k412"
    ]
   ]
  },
@@ -577,52 +671,62 @@ const DECKS = {
    [
     "🛑",
     "Dogmatisme",
-    "Il a confiance dans la capacité de la raison à atteindre des vérités certaines et définitives."
+    "Il a confiance dans la capacité de la raison à atteindre des vérités certaines et définitives.",
+    "#kuo9"
    ],
    [
     "🤔",
     "Scepticisme",
-    "Il doute que nous puissions atteindre une connaissance sûre et vraie."
+    "Il doute que nous puissions atteindre une connaissance sûre et vraie.",
+    "#kuqd"
    ],
    [
     "⚖️",
     "Criticisme (Kant)",
-    "Ni certitude totale ni doute total : nous connaissons, mais dans les limites de la raison."
+    "Ni certitude totale ni doute total : nous connaissons, mais dans les limites de la raison.",
+    "#lczi"
    ],
    [
     "🔄",
     "Relativisme",
-    "Il n'y aurait pas de vérités absolues : tout dépendrait du sujet, de la culture ou du contexte."
+    "Il n'y aurait pas de vérités absolues : tout dépendrait du sujet, de la culture ou du contexte.",
+    "#qb2q"
    ],
    [
     "🌀",
     "Doute méthodique (Descartes)",
-    "Douter de tout pour trouver une vérité indubitable : « je pense, donc je suis »."
+    "Douter de tout pour trouver une vérité indubitable : « je pense, donc je suis ».",
+    "#hnaa"
    ],
    [
     "✅",
     "Vérité comme correspondance",
-    "Est vrai ce qui s'accorde avec les faits, avec la réalité."
+    "Est vrai ce qui s'accorde avec les faits, avec la réalité.",
+    "#1zdq"
    ],
    [
     "🕸️",
     "Vérité comme cohérence",
-    "Est vrai ce qui s'accorde sans contradiction avec ce que nous savons déjà."
+    "Est vrai ce qui s'accorde sans contradiction avec ce que nous savons déjà.",
+    "#gios"
    ],
    [
     "🛠️",
     "Vérité pragmatique",
-    "Est vrai ce qui fonctionne et donne de bons résultats dans la pratique (James, Dewey)."
+    "Est vrai ce qui fonctionne et donne de bons résultats dans la pratique (James, Dewey).",
+    "#ejoi"
    ],
    [
     "🤝",
     "Vérité comme consensus",
-    "Est vrai ce sur quoi nous nous accorderions dans un dialogue rationnel (Habermas)."
+    "Est vrai ce sur quoi nous nous accorderions dans un dialogue rationnel (Habermas).",
+    "#d3gx"
    ],
    [
     "🎯",
     "Vérité et certitude",
-    "Vérité : relation avec la réalité. Certitude : conviction subjective. Elles ne coïncident pas toujours."
+    "Vérité : relation avec la réalité. Certitude : conviction subjective. Elles ne coïncident pas toujours.",
+    "#2dw0"
    ]
   ]
  },
@@ -633,52 +737,62 @@ const DECKS = {
    [
     "🧩",
     "Argument",
-    "Ensemble de raisons (prémisses) qui appuient une conclusion."
+    "Ensemble de raisons (prémisses) qui appuient une conclusion.",
+    "#aabf"
    ],
    [
     "🧱",
     "Prémisse",
-    "Chaque affirmation offerte comme raison à l'intérieur d'un argument."
+    "Chaque affirmation offerte comme raison à l'intérieur d'un argument.",
+    "#3erk"
    ],
    [
     "🎯",
     "Conclusion",
-    "L'idée que l'argument prétend justifier à partir des prémisses."
+    "L'idée que l'argument prétend justifier à partir des prémisses.",
+    "#ex3e"
    ],
    [
     "⬇️",
     "Déduction",
-    "Du général au particulier : si les prémisses sont vraies, la conclusion est nécessaire."
+    "Du général au particulier : si les prémisses sont vraies, la conclusion est nécessaire.",
+    "#5qt7"
    ],
    [
     "⬆️",
     "Induction",
-    "De cas particuliers à une règle générale : la conclusion est probable, non certaine."
+    "De cas particuliers à une règle générale : la conclusion est probable, non certaine.",
+    "#jbbr"
    ],
    [
     "⚠️",
     "Sophisme",
-    "Raisonnement qui semble valide mais ne l'est pas : il convainc sans justifier."
+    "Raisonnement qui semble valide mais ne l'est pas : il convainc sans justifier.",
+    "#fmp6"
    ],
    [
     "💬",
     "Dialogue",
-    "Penser ensemble avec des arguments pour se rapprocher de la vérité, et non pour « gagner »."
+    "Penser ensemble avec des arguments pour se rapprocher de la vérité, et non pour « gagner ».",
+    "#y3uq"
    ],
    [
     "🐝",
     "Maïeutique (Socrate)",
-    "« Accoucher » les idées au moyen de questions : que l'autre découvre par lui-même."
+    "« Accoucher » les idées au moyen de questions : que l'autre découvre par lui-même.",
+    "#3r3c"
    ],
    [
     "🎭",
     "Ironie socratique",
-    "Feindre l'ignorance et poser des questions pour révéler les contradictions de l'interlocuteur."
+    "Feindre l'ignorance et poser des questions pour révéler les contradictions de l'interlocuteur.",
+    "#km58"
    ],
    [
     "📖",
     "Commentaire de texte",
-    "Lire, identifier la thèse et les arguments de l'auteur et les évaluer avec tes propres raisons."
+    "Lire, identifier la thèse et les arguments de l'auteur et les évaluer avec tes propres raisons.",
+    "#rrnz"
    ]
   ]
  },
@@ -689,52 +803,62 @@ const DECKS = {
    [
     "🗣️",
     "Savoir quotidien",
-    "Celui du bon sens et de l'expérience de tous les jours : pratique mais peu critique."
+    "Celui du bon sens et de l'expérience de tous les jours : pratique mais peu critique.",
+    "#2dwo"
    ],
    [
     "🌩️",
     "Mythe",
-    "Il explique le monde par la volonté des dieux ; il se transmet et s'accepte sans discussion."
+    "Il explique le monde par la volonté des dieux ; il se transmet et s'accepte sans discussion.",
+    "#gsvi"
    ],
    [
     "🙏",
     "Religion",
-    "Savoir fondé sur la foi et la révélation ; il donne un sens et des normes de vie."
+    "Savoir fondé sur la foi et la révélation ; il donne un sens et des normes de vie.",
+    "#mas2"
    ],
    [
     "🎨",
     "Art",
-    "Connaissance par la beauté et la création ; il exprime ce que le concept ne dit pas."
+    "Connaissance par la beauté et la création ; il exprime ce que le concept ne dit pas.",
+    "#5mjh"
    ],
    [
     "🔧",
     "Technique",
-    "Savoir-faire : transformer la réalité pour résoudre des problèmes pratiques."
+    "Savoir-faire : transformer la réalité pour résoudre des problèmes pratiques.",
+    "#733u"
    ],
    [
     "🔬",
     "Science",
-    "Connaissance rigoureuse de domaines précis au moyen d'hypothèses et d'expérimentation."
+    "Connaissance rigoureuse de domaines précis au moyen d'hypothèses et d'expérimentation.",
+    "#dr89"
    ],
    [
     "🦉",
     "Philosophie",
-    "Savoir rationnel, critique et radical sur l'ensemble de la réalité."
+    "Savoir rationnel, critique et radical sur l'ensemble de la réalité.",
+    "#9ej1"
    ],
    [
     "📏",
     "Théorique vs pratique",
-    "Savoir théorique : comment sont les choses. Savoir pratique : comment agir."
+    "Savoir théorique : comment sont les choses. Savoir pratique : comment agir.",
+    "#kpkq"
    ],
    [
     "🧠",
     "Épistémè et doxa",
-    "Platon : épistémè (savoir fondé) face à la doxa (opinion sans fondement)."
+    "Platon : épistémè (savoir fondé) face à la doxa (opinion sans fondement).",
+    "#bwz4"
    ],
    [
     "🤝",
     "Philosophie et science",
-    "La science étudie des parties avec une méthode expérimentale ; la philosophie s'interroge sur le tout et le sens."
+    "La science étudie des parties avec une méthode expérimentale ; la philosophie s'interroge sur le tout et le sens.",
+    "#jc8s"
    ]
   ]
  },
@@ -745,52 +869,62 @@ const DECKS = {
    [
     "🧠",
     "Conscience",
-    "Se rendre compte de soi-même et du monde : « se rendre compte qu'on se rend compte »."
+    "Se rendre compte de soi-même et du monde : « se rendre compte qu'on se rend compte ».",
+    "#2cun"
    ],
    [
     "🗨️",
     "Langage",
-    "Ce qui permet de penser, de communiquer et de construire une culture ; trait distinctif de l'humain."
+    "Ce qui permet de penser, de communiquer et de construire une culture ; trait distinctif de l'humain.",
+    "#tfja"
    ],
    [
     "👤",
     "Personne",
-    "Être rationnel, libre et doté de dignité ; une fin en soi, et non un moyen (Kant)."
+    "Être rationnel, libre et doté de dignité ; une fin en soi, et non un moyen (Kant).",
+    "#yhg3"
    ],
    [
     "🪞",
     "Identité personnelle",
-    "Ce qui fait que je suis « moi » et que je le reste malgré les changements."
+    "Ce qui fait que je suis « moi » et que je le reste malgré les changements.",
+    "#8pe7"
    ],
    [
     "⛵",
     "Bateau de Thésée",
-    "Si toutes mes « pièces » changent, suis-je encore le même ? Le problème de l'identité."
+    "Si toutes mes « pièces » changent, suis-je encore le même ? Le problème de l'identité.",
+    "#aab3"
    ],
    [
     "🧵",
     "Identité comme mémoire (Locke)",
-    "Je suis le même tant que je me souviens de mon passé comme étant le mien."
+    "Je suis le même tant que je me souviens de mon passé comme étant le mien.",
+    "#1oqa"
    ],
    [
     "📖",
     "Identité narrative",
-    "Nous sommes l'histoire que nous nous racontons sur nous-mêmes."
+    "Nous sommes l'histoire que nous nous racontons sur nous-mêmes.",
+    "#9u6f"
    ],
    [
     "🌌",
     "Sens de l'existence",
-    "La question du « pourquoi » de la vie."
+    "La question du « pourquoi » de la vie.",
+    "#ndp4"
    ],
    [
     "🕳️",
     "Nihilisme",
-    "La position selon laquelle la vie n'a ni sens ni valeur objective."
+    "La position selon laquelle la vie n'a ni sens ni valeur objective.",
+    "#dld1"
    ],
    [
     "🪨",
     "Absurde (Camus)",
-    "Le choc entre notre soif de sens et un monde qui n'en offre pas ; malgré tout, vivre."
+    "Le choc entre notre soif de sens et un monde qui n'en offre pas ; malgré tout, vivre.",
+    "#5jsf"
    ]
   ]
  },
@@ -801,52 +935,62 @@ const DECKS = {
    [
     "🔬",
     "Science",
-    "Connaissance rigoureuse qui formule des hypothèses et les confronte à l'expérience."
+    "Connaissance rigoureuse qui formule des hypothèses et les confronte à l'expérience.",
+    "#dr89"
    ],
    [
     "🧪",
     "Hypothèse",
-    "Réponse provisoire à un problème, qui doit pouvoir être vérifiée."
+    "Réponse provisoire à un problème, qui doit pouvoir être vérifiée.",
+    "#ag8l"
    ],
    [
     "🔁",
     "Méthode scientifique",
-    "Observer, formuler des hypothèses, expérimenter et confronter les résultats."
+    "Observer, formuler des hypothèses, expérimenter et confronter les résultats.",
+    "#m72a"
    ],
    [
     "⬆️",
     "Induction",
-    "Généraliser à partir d'observations ; base de la méthode expérimentale classique."
+    "Généraliser à partir d'observations ; base de la méthode expérimentale classique.",
+    "#jbbr"
    ],
    [
     "📐",
     "Loi scientifique",
-    "Régularité constante entre des phénomènes, souvent exprimée sous forme mathématique."
+    "Régularité constante entre des phénomènes, souvent exprimée sous forme mathématique.",
+    "#6h2q"
    ],
    [
     "🏗️",
     "Théorie",
-    "Ensemble de lois et d'hypothèses qui expliquent un domaine de la réalité."
+    "Ensemble de lois et d'hypothèses qui expliquent un domaine de la réalité.",
+    "#kux1"
    ],
    [
     "❌",
     "Falsification (Popper)",
-    "Une théorie est scientifique si elle peut être mise à l'épreuve et, en principe, réfutée."
+    "Une théorie est scientifique si elle peut être mise à l'épreuve et, en principe, réfutée.",
+    "#6l5a"
    ],
    [
     "🔄",
     "Paradigme (Kuhn)",
-    "Cadre partagé par une communauté scientifique ; il change lors des « révolutions scientifiques »."
+    "Cadre partagé par une communauté scientifique ; il change lors des « révolutions scientifiques ».",
+    "#xsqc"
    ],
    [
     "🔮",
     "Pseudo-science",
-    "Ce qui se présente comme de la science mais n'admet ni preuve ni réfutation (p. ex. l'astrologie)."
+    "Ce qui se présente comme de la science mais n'admet ni preuve ni réfutation (p. ex. l'astrologie).",
+    "#zsqr"
    ],
    [
     "⚖️",
     "Science et éthique",
-    "Pouvoir n'est pas devoir : tout ce qui est techniquement possible n'est pas moralement acceptable."
+    "Pouvoir n'est pas devoir : tout ce qui est techniquement possible n'est pas moralement acceptable.",
+    "#eykm"
    ]
   ]
  },
@@ -857,52 +1001,62 @@ const DECKS = {
    [
     "🗣️",
     "Post-vérité",
-    "Situation dans laquelle les émotions et les croyances pèsent plus que les faits dans la formation de l'opinion."
+    "Situation dans laquelle les émotions et les croyances pèsent plus que les faits dans la formation de l'opinion.",
+    "#x1mj"
    ],
    [
     "📰",
     "Infox (fake news)",
-    "Information fausse diffusée comme vraie, souvent pour manipuler."
+    "Information fausse diffusée comme vraie, souvent pour manipuler.",
+    "#l9fe"
    ],
    [
     "🧲",
     "Biais de confirmation",
-    "Tendance à chercher et à croire uniquement ce qui confirme ce que nous pensons déjà."
+    "Tendance à chercher et à croire uniquement ce qui confirme ce que nous pensons déjà.",
+    "#fu5j"
    ],
    [
     "🫧",
     "Chambre d'écho",
-    "Environnement où nous n'entendons que des opinions identiques à la nôtre, qui se renforcent."
+    "Environnement où nous n'entendons que des opinions identiques à la nôtre, qui se renforcent.",
+    "#0vzo"
    ],
    [
     "🎣",
     "Clickbait",
-    "Titre exagéré qui cherche le clic, non à informer."
+    "Titre exagéré qui cherche le clic, non à informer.",
+    "#otun"
    ],
    [
     "🤖",
     "Bots et désinformation",
-    "Comptes automatiques qui amplifient les infox pour simuler un soutien massif."
+    "Comptes automatiques qui amplifient les infox pour simuler un soutien massif.",
+    "#1vsl"
    ],
    [
     "✅",
     "Vérification (fact-checking)",
-    "Confronter une affirmation à des sources fiables avant de la croire ou de la partager."
+    "Confronter une affirmation à des sources fiables avant de la croire ou de la partager.",
+    "#n7hp"
    ],
    [
     "🔎",
     "Source fiable",
-    "Celle qui est identifiable, experte et vérifiable ; méfie-toi de l'anonyme."
+    "Celle qui est identifiable, experte et vérifiable ; méfie-toi de l'anonyme.",
+    "#gerp"
    ],
    [
     "🧠",
     "Esprit critique",
-    "Examiner l'information avec des raisons avant de l'accepter ou de la diffuser."
+    "Examiner l'information avec des raisons avant de l'accepter ou de la diffuser.",
+    "#6wth"
    ],
    [
     "🛑",
     "Avant de partager",
-    "Demande-toi : qui le dit, avec quelles preuves et avec quelle intention ?"
+    "Demande-toi : qui le dit, avec quelles preuves et avec quelle intention ?",
+    "#1idi"
    ]
   ]
  },
@@ -913,52 +1067,62 @@ const DECKS = {
    [
     "⚖️",
     "Éthique et morale",
-    "La morale, ce sont les normes en vigueur dans une communauté ; l'éthique est la réflexion philosophique sur cette morale."
+    "La morale, ce sont les normes en vigueur dans une communauté ; l'éthique est la réflexion philosophique sur cette morale.",
+    "#6ix7"
    ],
    [
     "🎯",
     "Éthiques matérielles",
-    "Elles disent quel est le bien ou la fin à poursuivre (p. ex. le bonheur)."
+    "Elles disent quel est le bien ou la fin à poursuivre (p. ex. le bonheur).",
+    "#7mct"
    ],
    [
     "📐",
     "Éthiques formelles",
-    "Elles ne fixent pas le contenu, mais la forme que doit avoir le devoir (Kant)."
+    "Elles ne fixent pas le contenu, mais la forme que doit avoir le devoir (Kant).",
+    "#i8rn"
    ],
    [
     "🌿",
     "Eudémonisme",
-    "Aristote : la fin est le bonheur (eudaimonía), atteint par la vertu."
+    "Aristote : la fin est le bonheur (eudaimonía), atteint par la vertu.",
+    "#m3bv"
    ],
    [
     "😊",
     "Hédonisme",
-    "Épicure : le bien est le plaisir, entendu comme absence de douleur et de trouble."
+    "Épicure : le bien est le plaisir, entendu comme absence de douleur et de trouble.",
+    "#y17z"
    ],
    [
     "📊",
     "Utilitarisme",
-    "Mill : est bon ce qui produit le plus grand bonheur pour le plus grand nombre."
+    "Mill : est bon ce qui produit le plus grand bonheur pour le plus grand nombre.",
+    "#1xtb"
    ],
    [
     "🧭",
     "Déontologie",
-    "Kant : agir par devoir selon l'impératif catégorique, et non en fonction des conséquences."
+    "Kant : agir par devoir selon l'impératif catégorique, et non en fonction des conséquences.",
+    "#bcyu"
    ],
    [
     "💬",
     "Émotivisme",
-    "Hume : les jugements moraux expriment des sentiments, non la seule raison."
+    "Hume : les jugements moraux expriment des sentiments, non la seule raison.",
+    "#54pf"
    ],
    [
     "🕊️",
     "Autonomie et hétéronomie",
-    "Autonomie : se donner soi-même la loi morale. Hétéronomie : la recevoir de l'extérieur."
+    "Autonomie : se donner soi-même la loi morale. Hétéronomie : la recevoir de l'extérieur.",
+    "#rhn8"
    ],
    [
     "⭐",
     "Vertu",
-    "Bonne habitude, juste milieu entre deux extrêmes, guidée par la raison (Aristote)."
+    "Bonne habitude, juste milieu entre deux extrêmes, guidée par la raison (Aristote).",
+    "#y5dj"
    ]
   ]
  },
@@ -969,57 +1133,68 @@ const DECKS = {
    [
     "🪜",
     "Kohlberg : trois niveaux",
-    "Le jugement moral mûrit en trois niveaux (préconventionnel, conventionnel et postconventionnel) ; ce qui compte n'est pas le « oui » ou le « non », mais la raison que l'on donne."
+    "Le jugement moral mûrit en trois niveaux (préconventionnel, conventionnel et postconventionnel) ; ce qui compte n'est pas le « oui » ou le « non », mais la raison que l'on donne.",
+    "#qskt"
    ],
    [
     "💊",
     "Dilemme de Heinz",
-    "Doit-il voler le médicament qui sauve sa femme ? Kohlberg ne note pas la réponse, mais le type de raisons qui la justifient."
+    "Doit-il voler le médicament qui sauve sa femme ? Kohlberg ne note pas la réponse, mais le type de raisons qui la justifient.",
+    "#2qis"
    ],
    [
     "🗣️",
     "Gilligan : une autre voix",
-    "Face à Kohlberg, Gilligan décrit une voix morale tout aussi mûre qui raisonne depuis les relations, la responsabilité et le care, non seulement depuis la justice."
+    "Face à Kohlberg, Gilligan décrit une voix morale tout aussi mûre qui raisonne depuis les relations, la responsabilité et le care, non seulement depuis la justice.",
+    "#nb1t"
    ],
    [
     "🤲",
     "Éthique du care",
-    "Nel Noddings et Joan Tronto : nous partons de personnes vulnérables et interdépendantes ; la morale commence par répondre aux besoins de qui dépend de nous."
+    "Nel Noddings et Joan Tronto : nous partons de personnes vulnérables et interdépendantes ; la morale commence par répondre aux besoins de qui dépend de nous.",
+    "#dmj3"
    ],
    [
     "🩺",
     "Bioéthique",
-    "Beauchamp et Childress : quatre principes pour les cas médicaux —autonomie, bienfaisance, non-malfaisance et justice."
+    "Beauchamp et Childress : quatre principes pour les cas médicaux —autonomie, bienfaisance, non-malfaisance et justice.",
+    "#r6vr"
    ],
    [
     "🐄",
     "Éthique animale",
-    "Pour Bentham, la question n'est pas si les animaux raisonnent, mais s'ils peuvent souffrir ; le « spécisme » (terme de Richard Ryder, 1970, que Singer a popularisé) consiste à discriminer selon l'espèce."
+    "Pour Bentham, la question n'est pas si les animaux raisonnent, mais s'ils peuvent souffrir ; le « spécisme » (terme de Richard Ryder, 1970, que Singer a popularisé) consiste à discriminer selon l'espèce.",
+    "#3wap"
    ],
    [
     "🤖",
     "Éthique de l'IA",
-    "Les algorithmes peuvent hériter des biais de leurs données ; le dilemme du tramway réapparaît dans les voitures autonomes, avec la question de qui est responsable."
+    "Les algorithmes peuvent hériter des biais de leurs données ; le dilemme du tramway réapparaît dans les voitures autonomes, avec la question de qui est responsable.",
+    "#fn05"
    ],
    [
     "⚖️",
     "Minima et maxima (Cortina)",
-    "Minima : ce qui est exigible de tous par justice. Maxima : les projets de vie heureuse qui se proposent, mais ne s'imposent pas."
+    "Minima : ce qui est exigible de tous par justice. Maxima : les projets de vie heureuse qui se proposent, mais ne s'imposent pas.",
+    "#5bbz"
    ],
    [
     "🏛️",
     "Éthique civique",
-    "La morale commune d'une société plurielle : des valeurs partagées (liberté, égalité, solidarité, respect, dialogue) et les droits humains, sans obliger à croire la même chose."
+    "La morale commune d'une société plurielle : des valeurs partagées (liberté, égalité, solidarité, respect, dialogue) et les droits humains, sans obliger à croire la même chose.",
+    "#1lks"
    ],
    [
     "💬",
     "Éthique dialogique",
-    "Avec Apel et Habermas : une norme est juste si tous ceux qu'elle affecte pouvaient l'accepter au terme d'un dialogue à égalité, sans tromperie ni contrainte."
+    "Avec Apel et Habermas : une norme est juste si tous ceux qu'elle affecte pouvaient l'accepter au terme d'un dialogue à égalité, sans tromperie ni contrainte.",
+    "#gl14"
    ],
    [
     "🙅",
     "Aporophobie",
-    "Terme que Cortina a forgé dans les années quatre-vingt-dix (ABC Cultural, 1995) et diffusé dans son livre de 2017 : rejet ou peur du pauvre et du démuni ; souvent, ce qui paraît de la xénophobie est, au fond, un rejet de qui « n'apporte rien »."
+    "Terme que Cortina a forgé dans les années quatre-vingt-dix (ABC Cultural, 1995) et diffusé dans son livre de 2017 : rejet ou peur du pauvre et du démuni ; souvent, ce qui paraît de la xénophobie est, au fond, un rejet de qui « n'apporte rien ».",
+    "#bg97"
    ]
   ]
  },
@@ -1030,47 +1205,56 @@ const DECKS = {
    [
     "🌸",
     "Beauté",
-    "Ce qui produit un plaisir esthétique ; on la cherche dans la proportion et l'harmonie ou dans le regard du sujet."
+    "Ce qui produit un plaisir esthétique ; on la cherche dans la proportion et l'harmonie ou dans le regard du sujet.",
+    "#zck2"
    ],
    [
     "👁️",
     "Objectivisme esthétique",
-    "La beauté est dans l'objet : proportion, ordre et harmonie (les classiques)."
+    "La beauté est dans l'objet : proportion, ordre et harmonie (les classiques).",
+    "#i9o6"
    ],
    [
     "💭",
     "Subjectivisme esthétique",
-    "La beauté est dans le sujet : « des goûts et des couleurs, on ne discute pas »."
+    "La beauté est dans le sujet : « des goûts et des couleurs, on ne discute pas ».",
+    "#wbfb"
    ],
    [
     "⚖️",
     "Jugement de goût (Kant)",
-    "Plaisir désintéressé et sans concept, mais avec une prétention à la validité universelle."
+    "Plaisir désintéressé et sans concept, mais avec une prétention à la validité universelle.",
+    "#uzxc"
    ],
    [
     "🪞",
     "Mimésis",
-    "L'art comme imitation de la réalité (Platon, Aristote)."
+    "L'art comme imitation de la réalité (Platon, Aristote).",
+    "#a94i"
    ],
    [
     "❤️",
     "Expression",
-    "L'art communique et exprime des émotions et des états d'âme."
+    "L'art communique et exprime des émotions et des états d'âme.",
+    "#yljg"
    ],
    [
     "🔷",
     "Formalisme",
-    "Ce qui importe, c'est la forme : « l'art pour l'art »."
+    "Ce qui importe, c'est la forme : « l'art pour l'art ».",
+    "#vyci"
    ],
    [
     "🏛️",
     "Théorie institutionnelle",
-    "Est art ce que le « monde de l'art » (musées, critiques) reconnaît comme tel."
+    "Est art ce que le « monde de l'art » (musées, critiques) reconnaît comme tel.",
+    "#wt0l"
    ],
    [
     "🖼️",
     "Fonctions de l'art",
-    "Esthétique, cognitive, sociale et critique."
+    "Esthétique, cognitive, sociale et critique.",
+    "#gjli"
    ]
   ]
  },
@@ -1081,52 +1265,62 @@ const DECKS = {
    [
     "🧩",
     "Argument",
-    "Ensemble d’énoncés dans lequel certains (les prémisses) sont présentés comme des raisons d’en accepter un autre (la conclusion)."
+    "Ensemble d’énoncés dans lequel certains (les prémisses) sont présentés comme des raisons d’en accepter un autre (la conclusion).",
+    "#aabf"
    ],
    [
     "⬇️",
     "Déduction",
-    "Raisonnement dans lequel, si les prémisses sont vraies, la conclusion doit l’être aussi : il va du général au particulier."
+    "Raisonnement dans lequel, si les prémisses sont vraies, la conclusion doit l’être aussi : il va du général au particulier.",
+    "#5qt7"
    ],
    [
     "⬆️",
     "Induction",
-    "Raisonnement qui généralise à partir de cas observés : la conclusion est probable, jamais certaine."
+    "Raisonnement qui généralise à partir de cas observés : la conclusion est probable, jamais certaine.",
+    "#jbbr"
    ],
    [
     "🔎",
     "Abduction",
-    "Raisonnement vers la meilleure explication : à partir de certains faits, on infère l’hypothèse qui les explique le mieux."
+    "Raisonnement vers la meilleure explication : à partir de certains faits, on infère l’hypothèse qui les explique le mieux.",
+    "#xh03"
    ],
    [
     "🧱",
     "Argument solide",
-    "Argument valide et, en plus, aux prémisses vraies : la seule façon de garantir que la conclusion est vraie."
+    "Argument valide et, en plus, aux prémisses vraies : la seule façon de garantir que la conclusion est vraie.",
+    "#c0t5"
    ],
    [
     "⚠️",
     "Sophisme",
-    "Raisonnement incorrect qui a l’air correct et qui, pour cette raison, peut convaincre."
+    "Raisonnement incorrect qui a l’air correct et qui, pour cette raison, peut convaincre.",
+    "#fmp6"
    ],
    [
     "🗣️",
     "Ad hominem",
-    "Sophisme qui attaque la personne qui argumente au lieu de son argument."
+    "Sophisme qui attaque la personne qui argumente au lieu de son argument.",
+    "#6h1l"
    ],
    [
     "🥊",
     "Homme de paille",
-    "Sophisme qui déforme la position de l’autre pour qu’elle soit plus facile à réfuter."
+    "Sophisme qui déforme la position de l’autre pour qu’elle soit plus facile à réfuter.",
+    "#36eh"
    ],
    [
     "🎢",
     "Pente glissante",
-    "Sophisme qui tient pour acquis, sans preuves, qu’un premier pas entraînera une chaîne de conséquences désastreuses."
+    "Sophisme qui tient pour acquis, sans preuves, qu’un premier pas entraînera une chaîne de conséquences désastreuses.",
+    "#zwnl"
    ],
    [
     "🔁",
     "Pétition de principe",
-    "Sophisme dans lequel la conclusion est déjà supposée dans les prémisses : on tient pour prouvé ce qu’il fallait prouver."
+    "Sophisme dans lequel la conclusion est déjà supposée dans les prémisses : on tient pour prouvé ce qu’il fallait prouver.",
+    "#vdok"
    ]
   ]
  },
@@ -1137,52 +1331,62 @@ const DECKS = {
    [
     "🧠",
     "Intellectualisme moral",
-    "Socrate : celui qui sait ce qu’est le bien le fait ; le mal naît de l’ignorance."
+    "Socrate : celui qui sait ce qu’est le bien le fait ; le mal naît de l’ignorance.",
+    "#2aei"
    ],
    [
     "🌍",
     "Relativisme moral",
-    "Les sophistes : le bon et le juste dépendent de chaque personne ou de chaque société ; il n’y a pas de normes valables pour tous."
+    "Les sophistes : le bon et le juste dépendent de chaque personne ou de chaque société ; il n’y a pas de normes valables pour tous.",
+    "#319h"
    ],
    [
     "🤝",
     "Universalisme moral",
-    "Il existe des principes moraux valables pour tout être humain, quelle que soit sa culture."
+    "Il existe des principes moraux valables pour tout être humain, quelle que soit sa culture.",
+    "#jnol"
    ],
    [
     "❓",
     "Impératif hypothétique",
-    "Kant : commandement soumis à une fin (« si tu veux réussir, étudie ») ; il n’oblige pas celui qui ne veut pas cette fin."
+    "Kant : commandement soumis à une fin (« si tu veux réussir, étudie ») ; il n’oblige pas celui qui ne veut pas cette fin.",
+    "#29bj"
    ],
    [
     "📏",
     "Impératif catégorique",
-    "Kant : commandement inconditionné. « Agis uniquement d’après la maxime qui fait que tu peux vouloir en même temps qu’elle devienne une loi universelle »."
+    "Kant : commandement inconditionné. « Agis uniquement d’après la maxime qui fait que tu peux vouloir en même temps qu’elle devienne une loi universelle ».",
+    "#fzwd"
    ],
    [
     "🫶",
     "Éthique du care",
-    "Gilligan : la morale naît aussi des relations, de la responsabilité et de l’attention à qui est vulnérable, et pas seulement de normes abstraites."
+    "Gilligan : la morale naît aussi des relations, de la responsabilité et de l’attention à qui est vulnérable, et pas seulement de normes abstraites.",
+    "#dmj3"
    ],
    [
     "💬",
     "Éthique de la discussion",
-    "Habermas et Cortina : une norme est juste si tous ceux qu’elle concerne pouvaient l’accepter après un dialogue libre."
+    "Habermas et Cortina : une norme est juste si tous ceux qu’elle concerne pouvaient l’accepter après un dialogue libre.",
+    "#l8am"
    ],
    [
     "🏛️",
     "Stoïcisme",
-    "Épictète et Sénèque : distinguer ce qui dépend de nous de ce qui n’en dépend pas, et vivre en accord avec la raison."
+    "Épictète et Sénèque : distinguer ce qui dépend de nous de ce qui n’en dépend pas, et vivre en accord avec la raison.",
+    "#dlps"
    ],
    [
     "🧭",
     "Prudence",
-    "Aristote : la φρόνησις (phrónesis), la sagesse pratique qui permet d’appliquer la vertu à chaque situation concrète."
+    "Aristote : la φρόνησις (phrónesis), la sagesse pratique qui permet d’appliquer la vertu à chaque situation concrète.",
+    "#1d5s"
    ],
    [
     "⚖️",
     "Dilemme moral",
-    "Situation dans laquelle deux devoirs ou deux valeurs s’opposent et ne peuvent pas être respectés en même temps."
+    "Situation dans laquelle deux devoirs ou deux valeurs s’opposent et ne peuvent pas être respectés en même temps.",
+    "#1va8"
    ]
   ]
  },
@@ -1193,52 +1397,62 @@ const DECKS = {
    [
     "💪",
     "Pouvoir",
-    "Capacité d’influer sur la conduite des autres, même contre leur volonté."
+    "Capacité d’influer sur la conduite des autres, même contre leur volonté.",
+    "#6w57"
    ],
    [
     "🎖️",
     "Autorité",
-    "Pouvoir accepté comme légitime : on lui obéit parce qu’on le reconnaît, et pas seulement par la force."
+    "Pouvoir accepté comme légitime : on lui obéit parce qu’on le reconnaît, et pas seulement par la force.",
+    "#3ngs"
    ],
    [
     "✅",
     "Légitimité",
-    "Weber : le pouvoir est accepté par tradition, par le charisme d’un chef ou par des lois rationnelles."
+    "Weber : le pouvoir est accepté par tradition, par le charisme d’un chef ou par des lois rationnelles.",
+    "#jwvw"
    ],
    [
     "👑",
     "Souveraineté",
-    "Pouvoir suprême d’un État, sans autre au-dessus de lui ; en démocratie, il appartient au peuple."
+    "Pouvoir suprême d’un État, sans autre au-dessus de lui ; en démocratie, il appartient au peuple.",
+    "#5qvl"
    ],
    [
     "🪪",
     "Citoyenneté",
-    "Condition de qui appartient à une communauté politique, avec des droits et des devoirs et la possibilité d’y participer."
+    "Condition de qui appartient à une communauté politique, avec des droits et des devoirs et la possibilité d’y participer.",
+    "#db0o"
    ],
    [
     "🏗️",
     "Séparation des pouvoirs",
-    "Montesquieu : séparer le pouvoir législatif, l’exécutif et le judiciaire pour que le pouvoir arrête le pouvoir."
+    "Montesquieu : séparer le pouvoir législatif, l’exécutif et le judiciaire pour que le pouvoir arrête le pouvoir.",
+    "#jfq9"
    ],
    [
     "🗽",
     "Libéralisme politique",
-    "Courant qui place en premier la liberté individuelle et limite le pouvoir de l’État pour la protéger."
+    "Courant qui place en premier la liberté individuelle et limite le pouvoir de l’État pour la protéger.",
+    "#yo8x"
    ],
    [
     "🔨",
     "Socialisme",
-    "Courant qui place en premier l’égalité et soutient que la société doit contrôler l’économie pour réduire les inégalités."
+    "Courant qui place en premier l’égalité et soutient que la société doit contrôler l’économie pour réduire les inégalités.",
+    "#u5ka"
    ],
    [
     "🏴",
     "Anarchisme",
-    "Courant qui juge l’État illégitime et propose une société organisée sans pouvoir coercitif."
+    "Courant qui juge l’État illégitime et propose une société organisée sans pouvoir coercitif.",
+    "#cj7f"
    ],
    [
     "✋",
     "Désobéissance civile",
-    "Thoreau : enfreindre publiquement et pacifiquement une loi injuste, en acceptant la sanction, pour la faire changer."
+    "Thoreau : enfreindre publiquement et pacifiquement une loi injuste, en acceptant la sanction, pour la faire changer.",
+    "#qu67"
    ]
   ]
  },
@@ -1249,52 +1463,62 @@ const DECKS = {
    [
     "🎭",
     "Catharsis",
-    "Aristote : la purification des émotions (pitié et crainte) que la tragédie produit chez le spectateur."
+    "Aristote : la purification des émotions (pitié et crainte) que la tragédie produit chez le spectateur.",
+    "#x52h"
    ],
    [
     "🏔️",
     "Le sublime",
-    "Burke et Kant : l’émotion devant l’immense ou le terrible (une tempête, la mer), qui nous dépasse et nous attire à la fois."
+    "Burke et Kant : l’émotion devant l’immense ou le terrible (une tempête, la mer), qui nous dépasse et nous attire à la fois.",
+    "#3ftj"
    ],
    [
     "✨",
     "Génie",
-    "Kant : le talent qui donne sa règle à l’art ; il crée des œuvres originales qui servent de modèle et ne s’apprennent pas avec une recette."
+    "Kant : le talent qui donne sa règle à l’art ; il crée des œuvres originales qui servent de modèle et ne s’apprennent pas avec une recette.",
+    "#sush"
    ],
    [
     "🎨",
     "Goût",
-    "Capacité de juger du beau ; Hume cherchait une « norme du goût » qui s’éduque par la pratique et la comparaison."
+    "Capacité de juger du beau ; Hume cherchait une « norme du goût » qui s’éduque par la pratique et la comparaison.",
+    "#jplf"
    ],
    [
     "🖨️",
     "Reproductibilité technique",
-    "Benjamin : la photographie et le cinéma permettent de copier l’œuvre à l’infini, et l’œuvre perd son « aura » de pièce unique."
+    "Benjamin : la photographie et le cinéma permettent de copier l’œuvre à l’infini, et l’œuvre perd son « aura » de pièce unique.",
+    "#g2pw"
    ],
    [
     "🏭",
     "Industrie culturelle",
-    "Adorno et Horkheimer : la culture produite en série comme marchandise, qui divertit mais n’invite pas à penser."
+    "Adorno et Horkheimer : la culture produite en série comme marchandise, qui divertit mais n’invite pas à penser.",
+    "#o330"
    ],
    [
     "🚀",
     "Avant-gardes",
-    "Mouvements du début du XXe siècle (cubisme, dadaïsme, surréalisme) qui rompent avec la tradition artistique."
+    "Mouvements du début du XXe siècle (cubisme, dadaïsme, surréalisme) qui rompent avec la tradition artistique.",
+    "#ilj6"
    ],
    [
     "🚽",
     "Ready-made",
-    "Duchamp : un objet courant que l’artiste choisit et expose comme œuvre, comme la Fontaine (1917)."
+    "Duchamp : un objet courant que l’artiste choisit et expose comme œuvre, comme la Fontaine (1917).",
+    "#ehly"
    ],
    [
     "💡",
     "Art conceptuel",
-    "Art dans lequel ce qui compte, c’est l’idée, plus que l’objet ou l’habileté technique."
+    "Art dans lequel ce qui compte, c’est l’idée, plus que l’objet ou l’habileté technique.",
+    "#dbzl"
    ],
    [
     "🍬",
     "Kitsch",
-    "Ce qui imite l’artistique de façon surchargée ou sentimentale, pour plaire sans rien exiger."
+    "Ce qui imite l’artistique de façon surchargée ou sentimentale, pour plaire sans rien exiger.",
+    "#lenj"
    ]
   ]
  },
@@ -1305,52 +1529,62 @@ const DECKS = {
    [
     "¬",
     "Négation (NOT)",
-    "Inverse la valeur de vérité : ¬V = F, ¬F = V. Porte logique NOT."
+    "Inverse la valeur de vérité : ¬V = F, ¬F = V. Porte logique NOT.",
+    "#oo55"
    ],
    [
     "∧",
     "Conjonction (AND)",
-    "« et » : vraie seulement si les deux parties le sont. Porte AND."
+    "« et » : vraie seulement si les deux parties le sont. Porte AND.",
+    "#mmax"
    ],
    [
     "∨",
     "Disjonction (OR)",
-    "« ou » inclusif : vraie si au moins une partie l'est. Porte OR."
+    "« ou » inclusif : vraie si au moins une partie l'est. Porte OR.",
+    "#6ijc"
    ],
    [
     "→",
     "Conditionnel",
-    "« si… alors » : faux seulement si l'antécédent est V et le conséquent F."
+    "« si… alors » : faux seulement si l'antécédent est V et le conséquent F.",
+    "#5w5s"
    ],
    [
     "↔",
     "Biconditionnel",
-    "« si et seulement si » : vrai quand les deux parties ont la même valeur."
+    "« si et seulement si » : vrai quand les deux parties ont la même valeur.",
+    "#uw0v"
    ],
    [
     "📊",
     "Table de vérité",
-    "Elle donne la valeur d'une formule pour chaque combinaison de ses parties."
+    "Elle donne la valeur d'une formule pour chaque combinaison de ses parties.",
+    "#p980"
    ],
    [
     "✅",
     "Argument valide",
-    "Il n'y a aucune ligne avec des prémisses vraies et une conclusion fausse."
+    "Il n'y a aucune ligne avec des prémisses vraies et une conclusion fausse.",
+    "#yd1i"
    ],
    [
     "🧮",
     "Tautologie",
-    "Formule vraie sur toutes les lignes de sa table de vérité."
+    "Formule vraie sur toutes les lignes de sa table de vérité.",
+    "#alqk"
    ],
    [
     "🔢",
     "Algèbre de Boole",
-    "Boole (1854) : la logique comme algèbre avec 1 (vrai) et 0 (faux)."
+    "Boole (1854) : la logique comme algèbre avec 1 (vrai) et 0 (faux).",
+    "#r2bh"
    ],
    [
     "🔌",
     "Portes logiques",
-    "Shannon (1938) : circuits qui réalisent AND, OR et NOT. La base de l'ordinateur."
+    "Shannon (1938) : circuits qui réalisent AND, OR et NOT. La base de l'ordinateur.",
+    "#6fhd"
    ]
   ]
  },
@@ -1361,52 +1595,62 @@ const DECKS = {
    [
     "🏛️",
     "L'animal politique",
-    "Aristote : l'humain est zoon politikón ; nous vivons et devenons des personnes dans la polis (la communauté)."
+    "Aristote : l'humain est zoon politikón ; nous vivons et devenons des personnes dans la polis (la communauté).",
+    "#no4n"
    ],
    [
     "📜",
     "Le contrat social",
-    "Pour les modernes, l'État n'est pas naturel, mais un pacte pour sortir de l'« état de nature »."
+    "Pour les modernes, l'État n'est pas naturel, mais un pacte pour sortir de l'« état de nature ».",
+    "#tk23"
    ],
    [
     "🐉",
     "Hobbes et le Léviathan",
-    "Face à la « guerre de tous contre tous », nous cédons le pouvoir à un souverain absolu qui apporte la paix."
+    "Face à la « guerre de tous contre tous », nous cédons le pouvoir à un souverain absolu qui apporte la paix.",
+    "#loic"
    ],
    [
     "⚖️",
     "Locke et l'État libéral",
-    "Pacte limité : droits naturels (vie, liberté, propriété), séparation des pouvoirs et droit de rébellion."
+    "Pacte limité : droits naturels (vie, liberté, propriété), séparation des pouvoirs et droit de rébellion.",
+    "#y63i"
    ],
    [
     "🙋",
     "Rousseau et la volonté générale",
-    "Le peuple se gouverne lui-même par la volonté générale : souveraineté populaire, racine de la démocratie."
+    "Le peuple se gouverne lui-même par la volonté générale : souveraineté populaire, racine de la démocratie.",
+    "#wky5"
    ],
    [
     "🎯",
     "La justice (Rawls)",
-    "Le « voile d'ignorance » : choisir les règles sans savoir quelle place tu occuperas ; c'est la seule façon qu'elles soient justes pour tous."
+    "Le « voile d'ignorance » : choisir les règles sans savoir quelle place tu occuperas ; c'est la seule façon qu'elles soient justes pour tous.",
+    "#bfa4"
    ],
    [
     "👑",
     "Formes de gouvernement",
-    "Selon qui commande : un seul (monarchie), quelques-uns (aristocratie) ou beaucoup (démocratie), chacune avec sa dégénérescence."
+    "Selon qui commande : un seul (monarchie), quelques-uns (aristocratie) ou beaucoup (démocratie), chacune avec sa dégénérescence.",
+    "#pzm5"
    ],
    [
     "🗳️",
     "La démocratie",
-    "Souveraineté populaire, libertés, égalité devant la loi et séparation des pouvoirs ; ses ennemis : les infox et les inégalités."
+    "Souveraineté populaire, libertés, égalité devant la loi et séparation des pouvoirs ; ses ennemis : les infox et les inégalités.",
+    "#92wm"
    ],
    [
     "🕊️",
     "Droits humains",
-    "Exigences minimales de toute personne (Déclaration de 1948) : une limite qu'aucun pouvoir ne peut franchir."
+    "Exigences minimales de toute personne (Déclaration de 1948) : une limite qu'aucun pouvoir ne peut franchir.",
+    "#ynn9"
    ],
    [
     "🛡️",
     "État de droit",
-    "Le gouvernement aussi est soumis à la loi ; face à lui, le totalitarisme (Arendt) anéantit la liberté."
+    "Le gouvernement aussi est soumis à la loi ; face à lui, le totalitarisme (Arendt) anéantit la liberté.",
+    "#a4w0"
    ]
   ]
  },
@@ -1417,52 +1661,62 @@ const DECKS = {
    [
     "🌅",
     "Du mythe au logos",
-    "Le passage de l'explication du monde par les dieux (mythe) à la recherche de ses causes par la raison (logos) : la philosophie naît."
+    "Le passage de l'explication du monde par les dieux (mythe) à la recherche de ses causes par la raison (logos) : la philosophie naît.",
+    "#ny76"
    ],
    [
     "💧",
     "L'arkhé",
-    "Les premiers philosophes cherchent l'arkhé : le principe ou la réalité première dont tout procède."
+    "Les premiers philosophes cherchent l'arkhé : le principe ou la réalité première dont tout procède.",
+    "#levb"
    ],
    [
     "🌊",
     "Thalès de Milet",
-    "L'eau est le principe de tout. Le premier philosophe : il cherche une cause naturelle, non divine."
+    "L'eau est le principe de tout. Le premier philosophe : il cherche une cause naturelle, non divine.",
+    "#mrt3"
    ],
    [
     "♾️",
     "Anaximandre",
-    "L'arkhé est l'apeiron : l'indéfini et l'illimité, dont surgissent les choses et auquel elles retournent."
+    "L'arkhé est l'apeiron : l'indéfini et l'illimité, dont surgissent les choses et auquel elles retournent.",
+    "#durt"
    ],
    [
     "🌬️",
     "Anaximène",
-    "L'air est le principe : par condensation et raréfaction, il donne lieu à toutes choses."
+    "L'air est le principe : par condensation et raréfaction, il donne lieu à toutes choses.",
+    "#dbee"
    ],
    [
     "🎭",
     "Xénophane de Colophon",
-    "Il critique les dieux anthropomorphes : « si les chevaux avaient des dieux, ils seraient des chevaux ». Vers un dieu unique."
+    "Il critique les dieux anthropomorphes : « si les chevaux avaient des dieux, ils seraient des chevaux ». Vers un dieu unique.",
+    "#bdol"
    ],
    [
     "🔢",
     "Pythagore de Samos",
-    "Le nombre est la clé de la réalité : tout s'ordonne selon des proportions mathématiques."
+    "Le nombre est la clé de la réalité : tout s'ordonne selon des proportions mathématiques.",
+    "#lvuj"
    ],
    [
     "🟢",
     "Parménide d'Élée",
-    "L'être est, le non-être n'est pas : la réalité est une, éternelle et immobile ; le changement est une illusion des sens."
+    "L'être est, le non-être n'est pas : la réalité est une, éternelle et immobile ; le changement est une illusion des sens.",
+    "#nsjv"
    ],
    [
     "🔥",
     "Héraclite d'Éphèse",
-    "Tout coule (panta rhei) : changement permanent régi par le logos. « Tu ne te baignes pas deux fois dans le même fleuve »."
+    "Tout coule (panta rhei) : changement permanent régi par le logos. « Tu ne te baignes pas deux fois dans le même fleuve ».",
+    "#0as5"
    ],
    [
     "🔬",
     "Les « physiciens »",
-    "On les appelle physiciens parce qu'ils étudient la physis (la nature) en cherchant son principe et son ordre."
+    "On les appelle physiciens parce qu'ils étudient la physis (la nature) en cherchant son principe et son ordre.",
+    "#tskt"
    ]
   ]
  },
@@ -1473,47 +1727,56 @@ const DECKS = {
    [
     "🎯",
     "La question hellénistique",
-    "Après Alexandre, dans un monde instable, la philosophie cherche surtout comment atteindre le bonheur et la sérénité."
+    "Après Alexandre, dans un monde instable, la philosophie cherche surtout comment atteindre le bonheur et la sérénité.",
+    "#41ld"
    ],
    [
     "🌿",
     "Épicuriens",
-    "Épicure : le bonheur est le plaisir serein et l'absence de douleur et de trouble (ataraxie) ; ne satisfaire que les désirs naturels et nécessaires."
+    "Épicure : le bonheur est le plaisir serein et l'absence de douleur et de trouble (ataraxie) ; ne satisfaire que les désirs naturels et nécessaires.",
+    "#p559"
    ],
    [
     "💊",
     "Le tétrapharmakon",
-    "Le « quadruple remède » d'Épicure : ne crains ni les dieux ni la mort ; le plaisir est facile à atteindre et la douleur, supportable."
+    "Le « quadruple remède » d'Épicure : ne crains ni les dieux ni la mort ; le plaisir est facile à atteindre et la douleur, supportable.",
+    "#k35d"
    ],
    [
     "🏛️",
     "Stoïciens",
-    "Zénon, Sénèque : vivre selon la nature et la raison ; accepter avec sérénité ce qui ne dépend pas de nous (apatheia)."
+    "Zénon, Sénèque : vivre selon la nature et la raison ; accepter avec sérénité ce qui ne dépend pas de nous (apatheia).",
+    "#2kyy"
    ],
    [
     "🪵",
     "Cyniques",
-    "Diogène : le bonheur est l'autarcie (se suffire à soi-même), en vivant selon la nature et en méprisant le luxe et les conventions."
+    "Diogène : le bonheur est l'autarcie (se suffire à soi-même), en vivant selon la nature et en méprisant le luxe et les conventions.",
+    "#ldyr"
    ],
    [
     "❓",
     "Sceptiques",
-    "Pyrrhon : comme nous ne pouvons être sûrs de rien, il faut suspendre le jugement (épochè) ; ainsi on atteint la tranquillité."
+    "Pyrrhon : comme nous ne pouvons être sûrs de rien, il faut suspendre le jugement (épochè) ; ainsi on atteint la tranquillité.",
+    "#itxn"
    ],
    [
     "😌",
     "Ataraxie",
-    "Le but commun : l'absence de trouble, la sérénité de l'âme. Chaque école propose un chemin différent."
+    "Le but commun : l'absence de trouble, la sérénité de l'âme. Chaque école propose un chemin différent.",
+    "#q3ao"
    ],
    [
     "🌍",
     "Cosmopolitisme",
-    "On n'est plus seulement citoyen d'une polis : le sage se sent « citoyen du monde » (surtout les stoïciens et les cyniques)."
+    "On n'est plus seulement citoyen d'une polis : le sage se sent « citoyen du monde » (surtout les stoïciens et les cyniques).",
+    "#0ibe"
    ],
    [
     "⚖️",
     "Ce qui dépend de moi",
-    "Stoïcisme : distinguer ce qui est en mon pouvoir (mes jugements et mes actes) de ce qui ne l'est pas, pour ne pas souffrir de ce que je ne peux pas changer."
+    "Stoïcisme : distinguer ce qui est en mon pouvoir (mes jugements et mes actes) de ce qui ne l'est pas, pour ne pas souffrir de ce que je ne peux pas changer.",
+    "#yrvv"
    ]
   ]
  }
