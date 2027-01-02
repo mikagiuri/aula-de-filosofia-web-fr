@@ -1823,8 +1823,8 @@ const QUIZZES = {
     "q": "Qu'a demandé Susan Moller Okin en 1999 à propos du multiculturalisme ?",
     "o": [
      "S'il coûtait trop cher aux États.",
-     "S'il était mauvais pour les femmes, car reconnaître un groupe peut protéger des coutumes qui oppriment celles et ceux qui vivent en son sein.",
-     "S'il devait s'appliquer seulement aux immigrés.",
+     "S'il était mauvais pour les femmes des groupes reconnus.",
+     "S'il devait s'appliquer seulement aux immigrés qui viennent d'arriver.",
      "Si les langues minoritaires devaient disparaître."
     ],
     "a": 1,
@@ -1844,9 +1844,9 @@ const QUIZZES = {
    {
     "q": "Qu'est-ce qui distingue une émotion d'une humeur ?",
     "o": [
-     "L'émotion est brève, intense et elle a un objet ; l'humeur dure plus longtemps, elle est diffuse et nous ne savons pas toujours à quoi elle est due.",
+     "L'émotion a un objet ; l'humeur dure plus longtemps et est diffuse.",
      "Il n'y a pas de différence : ce sont des synonymes.",
-     "L'émotion dure des années et l'humeur, des secondes.",
+     "L'émotion dure des années et est diffuse ; l'humeur, seulement quelques secondes.",
      "L'humeur a toujours un objet clair."
     ],
     "a": 0,
@@ -1866,8 +1866,8 @@ const QUIZZES = {
    {
     "q": "Qu'a objecté Walter Cannon à James en 1927 ?",
     "o": [
-     "Que toutes les émotions sont apprises.",
-     "Que des changements corporels très semblables accompagnent des émotions différentes, comme la peur et la colère.",
+     "Que les émotions s'apprennent : chaque culture enseigne les siennes.",
+     "Que des émotions différentes vont avec des changements corporels très semblables.",
      "Que seuls les animaux ont des émotions.",
      "Que les émotions ne peuvent pas s'éduquer."
     ],
@@ -1878,7 +1878,7 @@ const QUIZZES = {
     "q": "Qu'a défendu Paul Ekman après avoir montré des photographies de visages à des personnes de nombreuses cultures ?",
     "o": [
      "Que chaque culture a des émotions complètement différentes.",
-     "Qu'il existe des émotions de base universelles : la joie, la tristesse, la peur, la colère, le dégoût et la surprise.",
+     "Qu'il y a des émotions de base universelles, comme la peur, la colère ou la joie.",
      "Que le cerveau construit les émotions avec les concepts de chaque langue.",
      "Que les visages n'expriment pas d'émotions."
     ],
@@ -1888,7 +1888,7 @@ const QUIZZES = {
    {
     "q": "Si les émotions contiennent des évaluations, comme le soutient Martha Nussbaum, qu'en découle-t-il ?",
     "o": [
-     "Qu'elles ne se trompent jamais.",
+     "Qu'elles ne se trompent jamais, car personne ne peut choisir ce qu'il ressent à chaque instant.",
      "Qu'elles peuvent être justes ou erronées, et qu'on peut les corriger et les éduquer.",
      "Qu'elles ne dépendent pas de ce que nous pensons.",
      "Que seuls les adultes en ont."
@@ -1907,7 +1907,7 @@ const QUIZZES = {
     "o": [
      "Que l'attention est sélective : à peu près la moitié n'a pas vu le gorille.",
      "Que nous voyons tous la même chose quand nous regardons.",
-     "Que les gorilles sont difficiles à reconnaître dans une vidéo.",
+     "Que les gorilles sont très difficiles à reconnaître dans une vidéo.",
      "Que la mémoire est une archive parfaite."
     ],
     "a": 0,
@@ -1916,8 +1916,8 @@ const QUIZZES = {
    {
     "q": "Dans l'expérience de Loftus et Palmer (1974), qu'est-ce qui a changé quand on posait la question avec « se sont fracassées » au lieu de « se sont heurtées » ?",
     "o": [
-     "Rien : tous se sont souvenus de la même chose.",
-     "Ils ont estimé une vitesse plus élevée, et plus de deux fois plus nombreux « se souvenaient » de verre brisé qui n'apparaissait pas dans la vidéo.",
+     "Rien : tous se sont souvenus exactement de la même vitesse et des mêmes dégâts.",
+     "Ils ont estimé une vitesse plus élevée et plus de gens se sont « souvenus » de verre brisé.",
      "Ils ont complètement oublié la vidéo.",
      "Ils ont refusé de répondre."
     ],
@@ -1927,8 +1927,8 @@ const QUIZZES = {
    {
     "q": "Qu'a étudié Frederic Bartlett avec le récit « La guerre des fantômes » ?",
     "o": [
-     "Que nous nous souvenons à travers des schémas : chaque version était plus courte et plus proche de ce qui était familier.",
-     "Que les récits indigènes sont impossibles à retenir.",
+     "Que nous nous souvenons par schémas : nous rapprochons le récit du familier.",
+     "Que les récits d'autres cultures sont impossibles à retenir.",
      "Que la mémoire s'améliore avec le temps.",
      "Que les étudiants anglais ne lisent pas."
     ],
@@ -1939,9 +1939,9 @@ const QUIZZES = {
     "q": "Que soutient le réalisme critique face aux défaillances de la perception et de la mémoire ?",
     "o": [
      "Que nous ne pouvons rien connaître.",
-     "Que notre accès à la réalité est partiel et corrigible, et qu'il faut une vérification externe.",
+     "Que nous connaissons la réalité en partie, et qu'il faut vérifier de l'extérieur.",
      "Qu'il suffit que le témoin soit très sûr de lui.",
-     "Que seule la mémoire est fiable, pas la perception."
+     "Que la perception trompe, mais que la mémoire garde les faits tels qu'ils ont été."
     ],
     "a": 1,
     "fb": "D'autres témoins, des documents, des instruments : l'assurance du souvenir ne garantit pas son exactitude."
@@ -1950,9 +1950,9 @@ const QUIZZES = {
     "q": "Pourquoi l'expression « faits alternatifs » est-elle un oxymore ?",
     "o": [
      "Parce qu'il peut y avoir des interprétations alternatives d'un fait, mais pas des faits alternatifs.",
-     "Parce que les faits n'existent pas.",
-     "Parce que c'est un journaliste qui l'a inventée.",
-     "Parce que tous les faits sont faux."
+     "Parce que les faits n'existent pas : il n'y a que des interprétations, et toutes se valent.",
+     "Parce qu'un fait cesse de l'être quand la majorité des gens n'y croit pas.",
+     "Parce que les faits relèvent de la science et les alternatives, de la politique."
     ],
     "a": 0,
     "fb": "Si chaque groupe a « ses » faits, il manque le terrain commun sur lequel être en désaccord."
@@ -1961,7 +1961,7 @@ const QUIZZES = {
     "q": "De quoi Herbert Simon a-t-il averti en 1971 à propos de l'information ?",
     "o": [
      "Que l'abondance d'information produit une rareté de l'attention.",
-     "Qu'il n'y a jamais assez d'information.",
+     "Qu'il n'y a jamais assez d'information pour prendre de bonnes décisions.",
      "Que l'information est toujours vraie.",
      "Qu'internet en finirait avec la presse."
     ],
@@ -1971,8 +1971,8 @@ const QUIZZES = {
    {
     "q": "Selon Harry Frankfurt, qu'est-ce qui distingue le baratineur du menteur ?",
     "o": [
-     "Que le baratineur dit toujours des choses fausses.",
-     "Que la vérité est indifférente au baratineur ; le menteur en tient encore compte pour la cacher.",
+     "Que le baratineur dit toujours des choses fausses ; le menteur, seulement parfois.",
+     "Que le baratineur se moque de la vérité ; le menteur la cache.",
      "Que le menteur est plus dangereux.",
      "Que le baratineur ne parle pas en public."
     ],
@@ -1983,7 +1983,7 @@ const QUIZZES = {
     "q": "Qu'est-ce qui distingue une bulle de filtres d'une chambre d'écho ?",
     "o": [
      "La bulle, c'est nous qui la construisons ; la chambre d'écho, un algorithme.",
-     "La bulle, c'est un algorithme qui nous la met et nous ne savons pas ce qu'il laisse dehors ; la chambre d'écho, c'est nous et notre groupe qui la dressons.",
+     "La bulle nous est imposée par un algorithme ; la chambre d'écho, par notre groupe.",
      "C'est la même chose.",
      "La chambre d'écho n'existe qu'à la radio."
     ],
@@ -2027,9 +2027,9 @@ const QUIZZES = {
     "q": "Que décrit l'effet Matilda, nommé par Margaret W. Rossiter en 1993 ?",
     "o": [
      "Que les contributions des femmes sont ignorées ou attribuées à des collègues masculins.",
-     "Que les femmes reçoivent plus de prix que les hommes.",
-     "Que les jeunes scientifiques publient davantage.",
-     "Que les femmes préfèrent ne pas faire de recherche."
+     "Que les femmes scientifiques reçoivent moins de prix parce qu'elles publient moins que les hommes.",
+     "Que les jeunes scientifiques citent plus souvent les travaux de leurs maîtres.",
+     "Que les filles choisissent moins les études de sciences faute de modèles."
     ],
     "a": 0,
     "fb": "Il porte le nom de la suffragiste Matilda Joslyn Gage, qui le dénonçait déjà en 1870 à propos des inventions."
@@ -2038,8 +2038,8 @@ const QUIZZES = {
     "q": "Qu'a montré l'expérience de Moss-Racusin (2012) avec le CV de « John » et de « Jennifer » ?",
     "o": [
      "Que les deux ont été évalués de la même façon.",
-     "Que « John » a été jugé plus compétent et s'est vu proposer un salaire plus élevé, alors que le CV était identique.",
-     "Que seuls les professeurs hommes discriminaient.",
+     "Que « John » a été jugé plus compétent, avec le même CV.",
+     "Que seuls les professeurs hommes ont moins bien évalué « Jennifer ».",
      "Que « Jennifer » a reçu plus d'offres."
     ],
     "a": 1,
@@ -2076,8 +2076,8 @@ const QUIZZES = {
    {
     "q": "En quoi l'apprentissage automatique se distingue-t-il de l'IA symbolique ?",
     "o": [
-     "L'apprentissage automatique écrit les règles à la main.",
-     "L'IA symbolique écrit les règles à la main ; l'apprentissage automatique ajuste ses paramètres à partir d'exemples.",
+     "L'automatique utilise des règles écrites à la main ; la symbolique apprend à partir d'exemples.",
+     "La symbolique utilise des règles écrites à la main ; l'automatique apprend à partir d'exemples.",
      "C'est la même chose sous deux noms.",
      "L'IA symbolique ne fait que jouer aux échecs."
     ],
@@ -2087,10 +2087,10 @@ const QUIZZES = {
    {
     "q": "Qu'est-ce qu'une IA faible ou étroite ?",
     "o": [
-     "Une IA qui fonctionne mal.",
-     "Un système qui résout une tâche précise, parfois mieux que n'importe quelle personne.",
-     "Une IA capable de n'importe quelle tâche intellectuelle humaine.",
-     "Un petit robot."
+     "Une IA qui se trompe beaucoup parce qu'on l'a entraînée avec peu de données.",
+     "Un système qui résout une tâche précise, parfois mieux que quiconque.",
+     "Une IA capable de n'importe quelle tâche intellectuelle humaine, mais plus lentement.",
+     "Un programme qui obéit seulement à des ordres et n'apprend jamais des données."
     ],
     "a": 1,
     "fb": "Selon la plupart des spécialistes, toute l'IA qui existe est étroite."
@@ -2098,10 +2098,10 @@ const QUIZZES = {
    {
     "q": "Qu'est-ce que Vernor Vinge a appelé « singularité technologique » (1993) ?",
     "o": [
-     "Le point où, après une explosion d'intelligence, nos prévisions cesseraient de servir.",
-     "Le premier ordinateur personnel.",
-     "Une erreur de programmation unique.",
-     "L'interdiction de l'IA."
+     "Le point où une explosion d'intelligence empêcherait toute prévision.",
+     "Le jour où les ordinateurs sont arrivés dans toutes les maisons du monde.",
+     "L'erreur de programmation qui ferait tomber tous les systèmes à la fois.",
+     "Le moment où tous les pays se mettraient enfin d'accord pour interdire l'IA."
     ],
     "a": 0,
     "fb": "Il partait du raisonnement d'I. J. Good (1965) ; Kurzweil lui a donné une date : vers 2045."
@@ -2109,10 +2109,10 @@ const QUIZZES = {
    {
     "q": "Que veut illustrer l'exemple de Nick Bostrom de l'IA qui fabrique des trombones ?",
     "o": [
-     "Que les machines haïssent les humains.",
-     "Que le danger serait une IA très capable dont les objectifs ne coïncideraient pas avec les nôtres.",
-     "Que les trombones sont dangereux.",
-     "Que l'IA ne pourra jamais rien fabriquer."
+     "Qu'une machine intelligente finirait par haïr les humains qui l'ont créée.",
+     "Que le danger serait une IA très capable aux objectifs étrangers aux nôtres.",
+     "Que les usines du futur produiront des choses dont personne n'a besoin.",
+     "Qu'une IA ne fera jamais bien une tâche manuelle sans aide humaine."
     ],
     "a": 1,
     "fb": "C'est le problème du contrôle ou de l'alignement (Superintelligence, 2014)."
@@ -2126,8 +2126,8 @@ const QUIZZES = {
    {
     "q": "Qu'est-ce qu'un biais cognitif ?",
     "o": [
-     "Une distraction occasionnelle.",
-     "Une déviation systématique du jugement que presque tous nous commettons dans la même direction et dans les mêmes conditions.",
+     "Une étourderie occasionnelle, que chacun commet à sa façon.",
+     "Une déviation systématique du jugement, commune à presque tous.",
      "Un argument mal construit.",
      "Une maladie mentale."
     ],
@@ -2159,10 +2159,10 @@ const QUIZZES = {
    {
     "q": "Quelle est la différence entre un biais et un sophisme ?",
     "o": [
-     "Le sophisme est un défaut d'un argument ; le biais, une tendance de l'esprit qui agit avant qu'il y ait un argument.",
+     "Le sophisme est un défaut de l'argument ; le biais, une tendance mentale.",
      "C'est la même chose.",
      "Le biais est dans le texte et le sophisme chez celui qui le lit.",
-     "Le sophisme est toujours inconscient et le biais, intentionnel."
+     "Le sophisme est toujours inconscient ; le biais, une tromperie intentionnelle."
     ],
     "a": 0,
     "fb": "En bref : le sophisme est dans le texte ; le biais, chez celui qui l'écrit ou qui le lit."
@@ -2170,10 +2170,10 @@ const QUIZZES = {
    {
     "q": "Qu'a montré Peter Wason (1960) avec la série 2-4-6 ?",
     "o": [
-     "Que presque tous essayaient des séries qui confirmaient leur hypothèse et presque personne une série qui pût la démentir.",
+     "Que presque personne ne cherchait une série qui démente son hypothèse.",
      "Que personne ne sait compter de deux en deux.",
      "Que la règle était « des nombres pairs ».",
-     "Que les mathématiques n'ont pas de biais."
+     "Qu'en mathématiques il n'y a pas de biais : tous ont trouvé la règle."
     ],
     "a": 0,
     "fb": "C'est le biais de confirmation. La règle était « n'importe quelle série croissante »."
@@ -2181,10 +2181,10 @@ const QUIZZES = {
    {
     "q": "Que défend Gerd Gigerenzer à propos des heuristiques ?",
     "o": [
-     "Qu'elles sont toujours irrationnelles.",
-     "Que beaucoup sont rationnelles dans leur environnement : des règles rapides et frugales qui tombent juste autant ou plus qu'un calcul compliqué.",
-     "Qu'il faut les éliminer complètement.",
-     "Que seuls les enfants les utilisent."
+     "Qu'elles sont toujours irrationnelles et ne mènent qu'à des erreurs.",
+     "Que beaucoup, utilisées dans leur milieu, sont rationnelles et tombent juste.",
+     "Qu'il faut les éliminer et les remplacer par des calculs exacts.",
+     "Que les enfants les utilisent et qu'on les abandonne à l'âge adulte."
     ],
     "a": 1,
     "fb": "Le problème apparaît quand le raccourci est utilisé hors du terrain où il sert."
@@ -2198,7 +2198,7 @@ const QUIZZES = {
    {
     "q": "Que répond Rosalind Hursthouse à l'objection selon laquelle l'éthique de la vertu ne dit pas quoi faire ?",
     "o": [
-     "Que chaque vertu et chaque vice donnent déjà une règle de conduite, et que les autres théories ont aussi besoin de jugement pour s'appliquer.",
+     "Que chaque vertu donne déjà une règle : sois honnête, ne sois pas cruel.",
      "Que l'éthique de la vertu n'a pas à dire quoi faire.",
      "Qu'il suffit de suivre l'impératif de Kant.",
      "Qu'il faut obéir à la majorité."
@@ -2209,10 +2209,10 @@ const QUIZZES = {
    {
     "q": "Que soutient l'objection situationniste contre l'éthique de la vertu ?",
     "o": [
-     "Que les vertus changent selon la culture.",
-     "Que le caractère stable n'existe peut-être pas et que c'est la situation qui nous fait agir.",
-     "Que la vertu ne donne pas de règles de conduite.",
-     "Que les vertus entrent en conflit entre elles."
+     "Que les vertus changent selon la culture, et qu'aucune ne vaut pour tout le monde.",
+     "Que le caractère stable n'existe peut-être pas et que la situation nous fait agir.",
+     "Que la vertu ne donne pas de règles claires pour décider dans les cas difficiles.",
+     "Que les vertus entrent en conflit et qu'il faut n'en choisir qu'une."
     ],
     "a": 1,
     "fb": "Elle s'appuie sur des expériences comme celle de la pièce d'Isen et Levin (1972) ou celle de Milgram."
@@ -2220,8 +2220,8 @@ const QUIZZES = {
    {
     "q": "Comment Martha Nussbaum répond-elle à l'objection de la relativité culturelle des vertus ?",
     "o": [
-     "Que toutes les cultures ont les mêmes coutumes.",
-     "Que, même si les noms changent, toutes les cultures doivent faire face aux mêmes expériences, et que la vertu est la manière juste d'affronter chacune d'elles.",
+     "Que toutes les cultures ont, au fond, exactement les mêmes coutumes.",
+     "Que les expériences sont communes, et que la vertu est de bien les affronter.",
      "Que seules les vertus grecques sont valables.",
      "Que la vertu n'existe pas."
     ],
@@ -2231,7 +2231,7 @@ const QUIZZES = {
    {
     "q": "Qu'ont constaté Alice Isen et Paula Levin dans une expérience de 1972 ?",
     "o": [
-     "Que ceux qui venaient de trouver une pièce dans une cabine téléphonique aidaient beaucoup plus à ramasser des papiers tombés.",
+     "Que trouver une pièce de monnaie faisait aider beaucoup plus un inconnu.",
      "Que les personnes vertueuses aident toujours, quoi qu'il arrive.",
      "Que personne n'aide un inconnu.",
      "Que l'argent rend les gens plus égoïstes."
@@ -2254,7 +2254,7 @@ const QUIZZES = {
     "q": "Quels sont les quatre visages de la vertu stoïcienne ?",
     "o": [
      "La sagesse pratique, le courage, la justice et la tempérance.",
-     "La foi, l'espérance, la charité et la prudence.",
+     "La foi, l'espérance, la charité et aussi la prudence.",
      "La richesse, la santé, la gloire et le pouvoir.",
      "Le plaisir, l'amitié, la science et l'art."
     ],
@@ -2297,8 +2297,8 @@ const QUIZZES = {
    {
     "q": "Que montre le cas du juge de McCloskey (1957) ?",
     "o": [
-     "Qu'il faut condamner l'innocent pour sauver des vies.",
-     "Que les normes du devoir sont des limites à ce que nous pouvons faire, et non des objectifs à maximiser.",
+     "Qu'un juge doit condamner l'innocent si cela permet de sauver beaucoup plus de vies.",
+     "Que les normes du devoir sont des limites, non des buts à maximiser.",
      "Que les juges doivent obéir à la foule.",
      "Que la justice n'existe pas."
     ],
@@ -2321,7 +2321,7 @@ const QUIZZES = {
     "o": [
      "Dans ses conséquences, qui se voient de l'extérieur.",
      "Dans la maxime selon laquelle on l'accomplit : cela ne se voit pas de l'extérieur.",
-     "Dans l'opinion des autres.",
+     "Dans l'opinion des autres, qui l'approuvent ou la rejettent.",
      "Dans le fait qu'elle réussisse."
     ],
     "a": 1,
@@ -2330,8 +2330,8 @@ const QUIZZES = {
    {
     "q": "Que faut-il pour qu'un problème relève de l'éthique appliquée ?",
     "o": [
-     "Qu'il fasse la une du journal.",
-     "Un désaccord raisonnable entre des personnes informées et de bonne foi, qu'il ne suffit pas de regarder la loi pour résoudre.",
+     "Que les experts en discutent et que l'on en parle souvent aux informations.",
+     "Qu'il y ait un désaccord raisonnable et que lire la loi ne suffise pas.",
      "Qu'il soit illégal.",
      "Qu'il ne concerne que des scientifiques."
     ],
@@ -2355,7 +2355,7 @@ const QUIZZES = {
      "Agir de façon que la vie humaine puisse continuer d'exister sur Terre.",
      "Agir toujours selon son propre intérêt.",
      "Obéir à la loi sans exception.",
-     "Maximiser la croissance économique."
+     "Maximiser la croissance pour laisser plus de richesse à ceux qui viendront après."
     ],
     "a": 0,
     "fb": "La technique moderne peut nuire à ceux qui ne sont pas encore nés."
@@ -2374,8 +2374,8 @@ const QUIZZES = {
    {
     "q": "Que conclut Peter Singer (1972) du cas de l'enfant qui se noie dans un étang ?",
     "o": [
-     "Que nous n'avons de devoirs qu'envers ceux qui sont proches.",
-     "Que nous devrions aussi donner une partie de notre argent pour sauver des enfants lointains, car la distance ne change rien moralement.",
+     "Que nous n'avons de devoirs qu'envers ceux que nous pouvons voir et toucher.",
+     "Que nous devrions aider aussi les enfants qui sont loin.",
      "Que les vêtements comptent plus qu'une vie.",
      "Que la pauvreté n'est pas un problème moral."
     ],
@@ -2402,10 +2402,10 @@ const QUIZZES = {
    {
     "q": "Que désigne la patrie ?",
     "o": [
-     "Une institution de l'État.",
+     "L'ensemble des institutions qui gouvernent une population.",
      "Le lien affectif avec une communauté, le sentiment d'être d'un lieu.",
-     "Un territoire sur la carte.",
-     "Une loi fondamentale."
+     "Un territoire sur la carte, avec des frontières reconnues par d'autres États.",
+     "La loi fondamentale qui reconnaît les droits de tous."
     ],
     "a": 1,
     "fb": "C'est le plan émotionnel, distinct du juridique, du territorial et du culturel."
@@ -2425,7 +2425,7 @@ const QUIZZES = {
     "q": "Que montre le cas de la culture basque de part et d'autre de la frontière franco-espagnole ?",
     "o": [
      "Que les limites culturelles et les limites politiques n'ont pas à aller de pair.",
-     "Que toute nation a déjà son propre État.",
+     "Que toute nation finit par avoir son propre État, avec ses propres frontières.",
      "Que les frontières suivent toujours les langues.",
      "Que la culture basque n'existe pas en France."
     ],
@@ -2446,10 +2446,10 @@ const QUIZZES = {
    {
     "q": "Que signifie « majorité avec des droits pour les minorités » ?",
     "o": [
-     "Que la minorité gouverne.",
+     "Que les petits groupes gouvernent à tour de rôle avec les grands.",
      "Que celui qui gagne gouverne, mais sans écraser celui qui perd.",
-     "Que la majorité peut décider n'importe quoi.",
-     "Qu'on ne vote pas."
+     "Que la majorité peut décider n'importe quoi si elle gagne les élections.",
+     "Que rien ne se décide tant que tous ne sont pas d'accord."
     ],
     "a": 1,
     "fb": "C'est l'un des traits qui distinguent une démocratie libérale."
@@ -2480,12 +2480,12 @@ const QUIZZES = {
     "q": "Que proclame l'article 1 de la Déclaration universelle des droits de l'homme ?",
     "o": [
      "Que nous naissons tous libres et égaux en dignité et en droits.",
-     "Le droit au travail.",
-     "L'interdiction de la guerre.",
-     "La souveraineté de chaque État."
+     "Que toute personne a droit au travail et à un salaire juste.",
+     "Que les États renoncent pour toujours à faire la guerre.",
+     "Que chaque État est souverain pour décider quels droits il reconnaît."
     ],
     "a": 0,
-    "fb": "L'article 2 interdit la discrimination."
+    "fb": "Ainsi commence l'article 1 : tous les êtres humains naissent libres et égaux en dignité et en droits. Le travail et le salaire juste sont dans l'article 23."
    },
    {
     "q": "Que recueillent les articles 22 à 27 de la Déclaration ?",
@@ -2502,20 +2502,20 @@ const QUIZZES = {
     "q": "Pourquoi la Déclaration de 1948 n'oblige-t-elle pas juridiquement les États à elle seule ?",
     "o": [
      "Parce que c'est une résolution de l'Assemblée générale, non un traité.",
-     "Parce que personne ne l'a votée.",
-     "Parce qu'elle a expiré en 1966.",
-     "Parce qu'elle n'est valable qu'en Europe."
+     "Parce que plusieurs pays ont voté contre et qu'elle n'a pas été adoptée.",
+     "Parce qu'elle a perdu sa valeur à l'adoption des pactes de 1966.",
+     "Parce qu'elle n'est valable que dans les pays européens qui l'ont rédigée."
     ],
     "a": 0,
-    "fb": "La Déclaration inspire et les pactes obligent."
+    "fb": "Les résolutions de l'Assemblée recommandent ; les traités obligent les États qui les ratifient. C'est pourquoi les pactes de 1966 ont été adoptés."
    },
    {
     "q": "Qu'a-t-on adopté en 1966 pour que les droits obligent les États qui les ratifient ?",
     "o": [
-     "Une nouvelle Déclaration universelle.",
-     "Deux pactes : l'un sur les droits civils et politiques, l'autre sur les droits économiques, sociaux et culturels.",
-     "Une constitution mondiale.",
-     "Un tribunal européen."
+     "Une nouvelle Déclaration universelle qui annulait et remplaçait celle de 1948.",
+     "Deux pactes : l'un civil et politique ; l'autre économique, social et culturel.",
+     "Une constitution mondiale placée au-dessus de celles de chaque pays.",
+     "Un tribunal qui juge les États qui ne respectent pas la Déclaration."
     ],
     "a": 1,
     "fb": "Les pactes, eux, sont des traités."
@@ -2535,7 +2535,7 @@ const QUIZZES = {
     "q": "Qu'a réaffirmé la Conférence de Vienne en 1993 ?",
     "o": [
      "Que les droits sont universels, même s'il faut les appliquer en tenant compte de chaque contexte.",
-     "Que chaque État choisit ses droits.",
+     "Que chaque État peut choisir quels droits il respecte, selon sa culture et sa religion.",
      "Que la Déclaration de 1948 était annulée.",
      "Que seuls les droits civils sont valables."
     ],
@@ -2545,8 +2545,8 @@ const QUIZZES = {
    {
     "q": "Quelle question philosophique bat en dessous du débat sur l'universalité des droits ?",
     "o": [
-     "Sur quoi les droits se fondent-ils, et quelque chose peut-il obliger tout le monde sans un fondement partagé.",
-     "Combien d'articles doit avoir une déclaration.",
+     "Sur quoi se fondent les droits pour pouvoir obliger tout le monde.",
+     "Combien d'articles doit avoir une déclaration pour être complète.",
      "Quelle est la langue officielle de l'ONU.",
      "Qui a gagné la Seconde Guerre mondiale."
     ],
@@ -2558,7 +2558,7 @@ const QUIZZES = {
     "o": [
      "Les dites valeurs asiatiques et la souveraineté de chaque État face à une liste commune.",
      "La lecture des droits selon la loi islamique.",
-     "L'universalité des droits sans nuances.",
+     "L'universalité des droits, sans nuances et au-dessus de toute culture.",
      "L'abolition de la peine de mort."
     ],
     "a": 0,
@@ -2567,10 +2567,10 @@ const QUIZZES = {
    {
     "q": "Que sont les mouvements sociaux ?",
     "o": [
-     "Des partis politiques représentés au parlement.",
-     "Des organisations de personnes, en dehors des institutions, pour changer les lois et les mœurs.",
-     "Des services du gouvernement.",
-     "Des entreprises à but non lucratif."
+     "Des partis politiques représentés au parlement, qui proposent de nouvelles lois.",
+     "Des gens qui s'unissent hors des institutions pour changer les lois et les coutumes.",
+     "Des services du gouvernement qui écoutent les plaintes des citoyens.",
+     "Des entreprises sans but lucratif qui rendent des services aux gens dans le besoin."
     ],
     "a": 1,
     "fb": "Le suffragisme, les droits civiques, l'écologisme, le féminisme, le mouvement ouvrier."
@@ -2578,10 +2578,10 @@ const QUIZZES = {
    {
     "q": "Quels traits a la désobéissance civile ?",
     "o": [
-     "Elle est secrète, violente et cherche le profit personnel.",
+     "Elle est secrète, violente et cherche le profit de celui qui désobéit.",
      "Elle est publique, non violente et délibérée, et celui qui la pratique accepte la sanction.",
-     "Seuls les gouvernements la pratiquent.",
-     "Elle consiste à ne pas voter."
+     "C'est le refus d'un gouvernement de respecter les traités qu'il a signés.",
+     "Elle consiste à ne pas voter et à ne pas participer à la vie politique."
     ],
     "a": 1,
     "fb": "Elle cherche à interpeller la conscience de la majorité pour changer une loi jugée injuste."
@@ -2600,8 +2600,8 @@ const QUIZZES = {
    {
     "q": "Qu'est-ce qui distingue la désobéissance civile du délit ordinaire ?",
     "o": [
-     "Qu'elle ne cherche ni le profit personnel ni à se cacher, mais à changer une norme en faisant appel à des principes partagés.",
-     "Qu'elle n'a pas de conséquences.",
+     "Qu'elle ne cherche pas le profit personnel, mais à changer une norme.",
+     "Qu'elle n'a pas de conséquences : la loi ne punit pas ceux qui protestent.",
      "Qu'elle triomphe toujours.",
      "Que seuls les jeunes la pratiquent."
     ],
@@ -2629,7 +2629,7 @@ const QUIZZES = {
     "q": "De quoi s'occupe l'esthétique ?",
     "o": [
      "De fabriquer des œuvres d'art.",
-     "D'enseigner des techniques de peinture.",
+     "D'enseigner les techniques de la peinture, de la sculpture et de la musique.",
      "De réfléchir sur la beauté, l'art et l'expérience esthétique.",
      "D'estimer le prix des œuvres."
     ],
@@ -2651,9 +2651,9 @@ const QUIZZES = {
     "q": "Qu'est-ce qui distingue le beau du simplement agréable ?",
     "o": [
      "Le beau satisfait un appétit ; l'agréable, non.",
-     "Le beau se contemple pour lui-même et n'assouvit aucun désir ; l'agréable satisfait un appétit.",
+     "Le beau plaît sans assouvir un désir ; l'agréable satisfait un appétit.",
      "Il n'y a aucune différence.",
-     "L'agréable a toujours plus de valeur."
+     "L'agréable vaut plus, parce qu'il plaît à tous ; le beau, seulement à quelques-uns."
     ],
     "a": 1,
     "fb": "Une glace est agréable (elle assouvit un désir) ; le beau plaît sans en assouvir aucun."
@@ -2672,7 +2672,7 @@ const QUIZZES = {
    {
     "q": "Pour Kant, le jugement esthétique est « désintéressé ». Que veut-il dire ?",
     "o": [
-     "Que l'œuvre ne nous importe pas du tout.",
+     "Que l'œuvre ne nous importe pas du tout : nous la regardons par obligation.",
      "Que nous contemplons la chose sans vouloir la posséder ni l'utiliser.",
      "Qu'il est ennuyeux.",
      "Qu'il n'éveille aucune émotion."
@@ -2686,7 +2686,7 @@ const QUIZZES = {
      "La beauté se démontre avec des règles, comme un théorème.",
      "Je prétends que les autres le trouvent beau, mais je ne peux pas le prouver avec des règles.",
      "Seul vaut mon goût personnel.",
-     "La beauté dépend uniquement de la mode."
+     "La beauté dépend de la mode : chaque époque impose ses goûts à tous."
     ],
     "a": 1,
     "fb": "Nous prétendons à l'accord, mais la beauté ne se démontre ni par des concepts ni par des règles."
@@ -2705,10 +2705,10 @@ const QUIZZES = {
    {
     "q": "Selon la théorie institutionnelle (Danto, Dickie), quelque chose est de l'art parce que…",
     "o": [
-     "Il imite bien la réalité.",
-     "Il est beau et bien fait.",
+     "Il imite si bien la réalité qu'il paraît vrai.",
+     "Il est beau, bien fait et a exigé des années de métier à son auteur.",
      "Le « monde de l'art » (musées, critique, histoire) le reconnaît comme de l'art.",
-     "Il exprime l'émotion de l'auteur."
+     "Il exprime avec sincérité l'émotion ressentie par son auteur."
     ],
     "a": 2,
     "fb": "Elle explique des œuvres comme le ready-made ; son risque : « art = ce que disent les experts »."
@@ -2716,8 +2716,8 @@ const QUIZZES = {
    {
     "q": "Pourquoi Platon se méfie-t-il de l'art ?",
     "o": [
-     "Parce qu'il est trop cher.",
-     "Parce que, en imitant le monde sensible (déjà copie des Idées), il est copie d'une copie et éloigne de la vérité.",
+     "Parce que c'est un luxe coûteux dont seuls les riches profitent.",
+     "Parce qu'il est la copie d'une copie et nous éloigne de la vérité.",
      "Parce qu'il ne plaît à personne.",
      "Parce qu'il est réservé aux seuls dieux."
     ],
@@ -2727,10 +2727,10 @@ const QUIZZES = {
    {
     "q": "Qu'est-ce que la catharsis chez Aristote ?",
     "o": [
-     "La condamnation des poètes.",
-     "La copie parfaite de la réalité.",
-     "La purification ou décharge des émotions (pitié et crainte) que produit la tragédie.",
-     "Le prix d'une œuvre."
+     "La condamnation des poètes, qui doivent quitter la cité.",
+     "La copie parfaite de la réalité, qui trompe celui qui la regarde.",
+     "La décharge de la pitié et de la crainte que produit la tragédie.",
+     "La contemplation tranquille d'une œuvre, sans rien ressentir."
     ],
     "a": 2,
     "fb": "En voyant la douleur et la peur sur scène, le spectateur s'en décharge et se purifie."
@@ -2738,10 +2738,10 @@ const QUIZZES = {
    {
     "q": "La thèse de Hegel sur la « fin » ou la « mort » de l'art veut dire que…",
     "o": [
-     "L'art va disparaître complètement.",
-     "L'art cesse d'être la voie principale pour exprimer la vérité (ce sont la religion et la philosophie).",
-     "L'art moderne est mauvais.",
-     "Il n'y aura plus d'artistes."
+     "L'art va disparaître complètement et personne ne créera plus d'œuvres.",
+     "L'art cesse d'être la voie principale pour exprimer la vérité.",
+     "L'art moderne est pire que l'ancien, parce qu'il a perdu la beauté.",
+     "L'art n'a de sens que lorsqu'il rappelle les morts."
     ],
     "a": 1,
     "fb": "Non qu'il disparaisse, mais qu'il perd son rôle central."
@@ -2749,8 +2749,8 @@ const QUIZZES = {
    {
     "q": "Selon Walter Benjamin, quand une œuvre peut être reproduite en masse (photo, cinéma, numérique)…",
     "o": [
-     "Elle gagne son « aura ».",
-     "Elle perd son « aura » (son caractère unique) mais devient accessible aux masses.",
+     "Elle gagne une « aura » nouvelle, parce que chaque copie est unique.",
+     "Elle perd son « aura » mais touche beaucoup plus de gens.",
      "Elle devient toujours plus chère.",
      "Elle cesse d'être une image."
     ],
@@ -2760,9 +2760,9 @@ const QUIZZES = {
    {
     "q": "Le « ready-made » de Duchamp (un urinoir signé et exposé) a montré que…",
     "o": [
-     "L'art demande beaucoup de technique.",
+     "L'art a besoin d'une technique que seuls possèdent les grands maîtres.",
      "L'art se définit par la beauté.",
-     "L'art ne se définit plus par l'habileté, la beauté ou l'imitation : il devient question et geste.",
+     "L'art ne se définit plus par la beauté ni par l'habileté.",
      "L'imitation est l'essence de l'art."
     ],
     "a": 2,
@@ -2771,10 +2771,10 @@ const QUIZZES = {
    {
     "q": "Dans le débat éthique/esthétique, l'« autonomisme » (« l'art pour l'art ») soutient que…",
     "o": [
-     "La morale d'une œuvre détermine sa valeur artistique.",
+     "La morale d'une œuvre décide de sa véritable valeur artistique.",
      "L'art a ses propres règles, indépendantes de la morale.",
-     "Tout art doit être de la propagande.",
-     "L'art n'a aucune valeur."
+     "L'art doit transmettre les idées politiques de son auteur.",
+     "L'art vaut dans la mesure où il éduque les citoyens."
     ],
     "a": 1,
     "fb": "Face au moralisme, qui fait bien dépendre la valeur artistique de la morale."
@@ -2790,7 +2790,7 @@ const QUIZZES = {
     "o": [
      "Dans la peur des dieux.",
      "Dans l'admiration ou l'étonnement devant la réalité.",
-     "Dans le besoin de gagner de l'argent.",
+     "Dans le besoin de gagner de l'argent pour vivre.",
      "Dans l'obéissance à la tradition."
     ],
     "a": 1,
@@ -2801,7 +2801,7 @@ const QUIZZES = {
     "o": [
      "Remplacer la raison par les récits des poètes.",
      "Expliquer le monde par la volonté capricieuse des dieux.",
-     "Passer de l'explication du monde par les dieux à son explication par des causes naturelles et des raisons.",
+     "Passer d'une explication du monde par les dieux à une explication par des raisons.",
      "Renoncer à se poser des questions."
     ],
     "a": 2,
@@ -2821,7 +2821,7 @@ const QUIZZES = {
    {
     "q": "Chez les premiers philosophes, qu'est-ce que la physis ?",
     "o": [
-     "La loi de la cité.",
+     "La loi que les citoyens adoptent d'un commun accord pour leur cité.",
      "La nature comme totalité ordonnée (un cosmos).",
      "Un dieu créateur.",
      "L'opinion de la majorité."
@@ -2833,9 +2833,9 @@ const QUIZZES = {
     "q": "Que cherchaient les premiers philosophes avec l'« arkhé » ?",
     "o": [
      "Le principe ou l'origine dont procèdent toutes choses.",
-     "La première loi écrite.",
-     "Le nom du premier dieu.",
-     "La fin du monde."
+     "La première loi écrite qu'ont eue les cités grecques.",
+     "Le nom du dieu qui a créé le monde à partir du néant.",
+     "La date à laquelle finira le monde que nous connaissons."
     ],
     "a": 0,
     "fb": "Arkhé : à la fois origine, substrat permanent et cause des changements des choses."
@@ -2867,7 +2867,7 @@ const QUIZZES = {
     "o": [
      "La philosophie utilise des expériences et pas les sciences.",
      "La philosophie étudie des domaines précis et les sciences l'ensemble.",
-     "La philosophie s'interroge sur l'ensemble et sur les présupposés que les sciences tiennent pour acquis.",
+     "La philosophie pense l'ensemble et ce que les sciences tiennent pour acquis.",
      "Il n'y a aucune différence."
     ],
     "a": 2,
@@ -2877,9 +2877,9 @@ const QUIZZES = {
     "q": "Qu'est-ce que l'étonnement pour la naissance de la philosophie ?",
     "o": [
      "La capacité de s'étonner devant ce qui semble évident et de demander pourquoi.",
-     "La peur des dieux.",
-     "Le manque d'intérêt.",
-     "L'obéissance aveugle."
+     "La peur des dieux, qui poussait les gens à obéir sans poser de questions.",
+     "L'admiration pour les sages, qui ont déjà tout expliqué.",
+     "La surprise que donnent les inventions et les machines nouvelles."
     ],
     "a": 0,
     "fb": "Platon et Aristote désignent l'étonnement comme l'origine du philosopher."
@@ -2888,9 +2888,9 @@ const QUIZZES = {
     "q": "Qu'est-ce qui distingue une question philosophique d'une question scientifique ?",
     "o": [
      "La question philosophique n'est pas close par une seule donnée et admet des raisons pour et contre.",
-     "La question philosophique se résout par une expérience.",
-     "Il n'y a aucune différence.",
-     "La question scientifique n'admet pas de raisons."
+     "La question philosophique se résout par une expérience ; la scientifique, en raisonnant.",
+     "La philosophique est une affaire de goût ; la scientifique, d'opinion.",
+     "La scientifique n'admet pas de raisons ; la philosophique demande seulement de croire."
     ],
     "a": 0,
     "fb": "Les questions philosophiques cherchent des fondements ultimes et admettent le débat rationnel."
@@ -3246,10 +3246,10 @@ const QUIZZES = {
    {
     "q": "Qu'est-ce qu'un argument ?",
     "o": [
-     "Une opinion sans justification.",
+     "Une opinion que l'on défend avec force, mais sans donner de raisons.",
      "Un ensemble de raisons (prémisses) qui appuient une conclusion.",
-     "Une question rhétorique.",
-     "Un exemple quelconque."
+     "Une question que l'on pose sans attendre de réponse.",
+     "Un exemple qui aide à mieux retenir une explication."
     ],
     "a": 1,
     "fb": "Argumenter, c'est donner des raisons (prémisses) en faveur d'une conclusion."
@@ -3290,10 +3290,10 @@ const QUIZZES = {
    {
     "q": "Un sophisme est…",
     "o": [
-     "un argument vrai.",
+     "un argument valide qui arrive à une idée fausse.",
      "un raisonnement qui semble valide mais ne l'est pas.",
-     "une science exacte.",
-     "une question ouverte."
+     "un mensonge que l'on dit pour faire du mal.",
+     "une question ouverte qui n'a pas encore de réponse."
     ],
     "a": 1,
     "fb": "Le sophisme convainc sans vraiment justifier."
@@ -3301,10 +3301,10 @@ const QUIZZES = {
    {
     "q": "La « maïeutique » de Socrate consiste à…",
     "o": [
-     "imposer la vérité à l'élève.",
+     "expliquer la vérité à l'élève pour qu'il l'apprenne par cœur.",
      "poser des questions pour que l'autre découvre la vérité par lui-même.",
-     "mémoriser des réponses.",
-     "écrire de longs discours."
+     "répéter les réponses du maître jusqu'à bien les savoir.",
+     "convaincre le public par un discours long et émouvant."
     ],
     "a": 1,
     "fb": "Maïeutique : « accoucher » les idées par le dialogue et les questions."
@@ -3312,10 +3312,10 @@ const QUIZZES = {
    {
     "q": "Qu'est-ce qui distingue le logos du mythe ?",
     "o": [
-     "Le logos s'accepte sans discussion.",
+     "Le logos vient de la tradition ; le mythe est inventé par chaque personne.",
      "Le logos argumente et se met à l'épreuve ; le mythe s'accepte sans discussion.",
-     "Le mythe utilise la raison.",
-     "Il n'y a aucune différence."
+     "Le mythe donne des raisons et des preuves ; le logos raconte des histoires de dieux et de héros.",
+     "Seulement la forme : le mythe est en vers et le logos, en prose."
     ],
     "a": 1,
     "fb": "Du mythe au logos : expliquer par des raisons et non par la volonté des dieux."
@@ -3345,10 +3345,10 @@ const QUIZZES = {
    {
     "q": "En quoi la philosophie et la science diffèrent-elles ?",
     "o": [
-     "La philosophie fait des expériences et la science non.",
-     "La science étudie des domaines particuliers avec une méthode expérimentale ; la philosophie s'interroge sur l'ensemble et sur le sens.",
-     "C'est la même chose.",
-     "La science n'utilise pas la raison."
+     "La philosophie fait des expériences ; la science raisonne seulement sur des concepts.",
+     "La science étudie des domaines ; la philosophie, l'ensemble et le sens.",
+     "La science cherche la vérité ; la philosophie, seulement l'utilité.",
+     "La science donne des opinions ; la philosophie, des vérités démontrées."
     ],
     "a": 1,
     "fb": "La science étudie des domaines précis ; la philosophie, radicale et universelle, interroge le tout."
@@ -3478,8 +3478,8 @@ const QUIZZES = {
    {
     "q": "Une hypothèse scientifique est…",
     "o": [
-     "une loi déjà démontrée.",
-     "une réponse provisoire à un problème, qui doit pouvoir être vérifiée.",
+     "une loi déjà démontrée que personne ne peut discuter.",
+     "une réponse provisoire qui doit pouvoir être vérifiée.",
      "une croyance religieuse.",
      "une opinion sans importance."
     ],
@@ -3489,10 +3489,10 @@ const QUIZZES = {
    {
     "q": "Selon Popper, une théorie est scientifique si…",
     "o": [
-     "personne ne la discute.",
-     "elle peut être mise à l'épreuve et, en principe, réfutée (falsification).",
-     "elle est très ancienne.",
-     "beaucoup y croient."
+     "elle est si bien démontrée que personne ne peut la discuter.",
+     "elle peut être mise à l'épreuve et pourrait être réfutée.",
+     "elle est très ancienne et personne ne l'a changée.",
+     "elle est soutenue par la majorité des scientifiques."
     ],
     "a": 1,
     "fb": "Critère de falsifiabilité : ce qui est scientifique doit pouvoir être soumis à l'épreuve et, en principe, réfuté."
@@ -3547,7 +3547,7 @@ const QUIZZES = {
      "les faits pèsent plus que les émotions.",
      "les émotions et les croyances pèsent plus que les faits dans la formation de l'opinion.",
      "le mensonge disparaît.",
-     "la science a toujours raison."
+     "la science a toujours raison et personne n'ose jamais discuter ses résultats."
     ],
     "a": 1,
     "fb": "Dans la post-vérité, l'émotion et la croyance pèsent plus que le fait objectif."
@@ -3556,7 +3556,7 @@ const QUIZZES = {
     "q": "Le « biais de confirmation » consiste à…",
     "o": [
      "chercher et croire uniquement ce qui confirme ce que nous pensons déjà.",
-     "accepter n'importe quelle donnée sans filtre.",
+     "accepter n'importe quelle donnée sans filtre, d'où qu'elle vienne.",
      "douter de tout, absolument.",
      "changer d'avis à chaque instant."
     ],
@@ -3564,12 +3564,12 @@ const QUIZZES = {
     "fb": "Nous avons tendance à nous attacher à ce qui nous donne raison et à ignorer ce qui la contredit."
    },
    {
-    "q": "Une « chambre d'écho » (ou bulle) est…",
+    "q": "Une « chambre d'écho » est…",
     "o": [
-     "une salle insonorisée.",
-     "un environnement où nous n'entendons que des opinions semblables à la nôtre.",
-     "un type de haut-parleur.",
-     "un réseau scientifique."
+     "une salle où les journalistes vérifient les informations.",
+     "une communauté où nous n'entendons que des opinions comme la nôtre.",
+     "un réseau où toutes les opinions se discutent vraiment sur un pied d'égalité.",
+     "un réseau de scientifiques qui répètent les mêmes essais."
     ],
     "a": 1,
     "fb": "Dans la chambre d'écho, les mêmes idées se renforcent et les idées contraires n'entrent pas."
@@ -3579,7 +3579,7 @@ const QUIZZES = {
     "o": [
      "la partager vite si elle est frappante.",
      "la vérifier avec des sources fiables avant de la croire ou de la diffuser.",
-     "la croire si elle a beaucoup de « j'aime ».",
+     "la croire si beaucoup de gens la partagent et si elle a beaucoup de « j'aime ».",
      "toujours ignorer l'information."
     ],
     "a": 1,
@@ -3605,10 +3605,10 @@ const QUIZZES = {
    {
     "q": "La branche qui étudie ce qu'est la connaissance, d'où elle provient et ce qu'est la vérité s'appelle…",
     "o": [
-     "l'anthropologie.",
-     "l'épistémologie ou théorie de la connaissance (gnoséologie).",
-     "la philosophie politique.",
-     "l'esthétique."
+     "l'anthropologie philosophique ou culturelle.",
+     "l'épistémologie ou gnoséologie.",
+     "la philosophie politique ou théorie de l'État.",
+     "l'esthétique ou philosophie de l'art."
     ],
     "a": 1,
     "fb": "Épistémologie ou gnoséologie : la théorie de la connaissance."
@@ -3618,7 +3618,7 @@ const QUIZZES = {
     "o": [
      "De la beauté et de l'art.",
      "Du bien et du mal, et de la façon dont nous devons agir.",
-     "De la validité des raisonnements.",
+     "De la validité des raisonnements et des sophismes.",
      "De ce qui existe."
     ],
     "a": 1,
@@ -3638,7 +3638,7 @@ const QUIZZES = {
    {
     "q": "Qu'étudie l'esthétique ?",
     "o": [
-     "La connaissance scientifique.",
+     "La connaissance scientifique : ses méthodes et ses limites.",
      "La beauté et l'art, et nos jugements sur le beau.",
      "La conduite morale.",
      "La structure des arguments."
@@ -3693,8 +3693,8 @@ const QUIZZES = {
    {
     "q": "En quoi l'éthique et la philosophie politique diffèrent-elles ?",
     "o": [
-     "En rien, c'est la même chose.",
-     "L'éthique se centre sur l'action et le bien ; la politique, sur la vie en communauté (justice, pouvoir).",
+     "En rien : les deux disent quelles lois un gouvernement doit adopter.",
+     "L'éthique pense comment agir ; la politique, comment vivre ensemble.",
      "L'éthique étudie la beauté.",
      "La politique étudie les raisonnements."
     ],
@@ -3704,10 +3704,10 @@ const QUIZZES = {
    {
     "q": "L'ontologie est la partie de la métaphysique qui étudie…",
     "o": [
-     "l'art.",
+     "l'art : ce qu'est la beauté et ce qui fait la valeur d'une œuvre.",
      "l'être en tant qu'être : ce que signifie « être » et ce qui existe.",
-     "les normes morales.",
-     "les sophismes."
+     "les normes morales : ce que nous devons faire et pourquoi elles obligent.",
+     "les sophismes : pourquoi certains arguments semblent valides."
     ],
     "a": 1,
     "fb": "Ontologie : l'étude de l'être et de ce qui existe."
@@ -3715,10 +3715,10 @@ const QUIZZES = {
    {
     "q": "Pourquoi la philosophie se divise-t-elle en branches ?",
     "o": [
-     "Parce que chaque philosophe invente la sienne.",
+     "Parce que chaque philosophe invente sa propre branche pour ne pas répéter les précédents.",
      "Parce que son objet est très vaste et que chaque branche se centre sur un type de questions.",
-     "Parce que la science l'exige.",
-     "Parce que c'est plus facile d'être reçu ainsi."
+     "Parce que la science lui a pris des thèmes et qu'il n'est resté que des morceaux.",
+     "Parce que chaque branche répond aux questions d'une époque différente de l'histoire."
     ],
     "a": 1,
     "fb": "Son objet étant si vaste, la philosophie s'organise en disciplines selon le type de questions."
@@ -3733,9 +3733,9 @@ const QUIZZES = {
     "q": "Quelle différence y a-t-il entre éthique et morale ?",
     "o": [
      "Ce sont des synonymes exacts.",
-     "La morale, ce sont les normes vécues d'une communauté ; l'éthique réfléchit philosophiquement sur elles.",
-     "L'éthique est religieuse et la morale scientifique.",
-     "La morale est collective et l'éthique individuelle."
+     "La morale, ce sont les normes vécues ; l'éthique réfléchit sur elles.",
+     "L'éthique, ce sont les normes religieuses ; la morale, celles qui viennent de la science.",
+     "La morale étudie les coutumes ; l'éthique oblige à les respecter."
     ],
     "a": 1,
     "fb": "La morale est l'ensemble des normes et des valeurs en vigueur ; l'éthique est la réflexion rationnelle sur ce que nous devons faire et pourquoi."
@@ -3743,8 +3743,8 @@ const QUIZZES = {
    {
     "q": "Une éthique FORMELLE, comme celle de Kant, se caractérise par…",
     "o": [
-     "Dire quel est le bien concret à rechercher.",
-     "Donner la forme du devoir (que la norme soit universalisable) sans fixer de contenu.",
+     "Dire quel est le bien concret qu'il faut chercher, comme le bonheur.",
+     "Donner la forme du devoir (qu'il soit universalisable) sans fixer de contenu.",
      "Fonder la morale sur le plaisir.",
      "Mesurer les conséquences de chaque acte."
     ],
@@ -3754,10 +3754,10 @@ const QUIZZES = {
    {
     "q": "Pour Aristote, le bonheur (eudaimonía) s'atteint…",
     "o": [
-     "En accumulant les plaisirs immédiats.",
-     "En accomplissant le devoir pour le devoir.",
+     "En cherchant le plaisir de chaque moment, sans penser au lendemain.",
+     "En accomplissant le devoir pour le devoir, même si cela nous rend malheureux.",
      "En développant la vertu, comme juste milieu, tout au long de la vie.",
-     "En évitant toute émotion."
+     "En éteignant toutes les émotions, pour que rien ne nous affecte."
     ],
     "a": 2,
     "fb": "L'eudaimonía est la vie bonne obtenue par la vertu, entendue comme juste milieu guidé par la raison."
@@ -3776,7 +3776,7 @@ const QUIZZES = {
    {
     "q": "L'impératif catégorique kantien commande de…",
     "o": [
-     "Rechercher toujours le plus grand plaisir.",
+     "Chercher toujours l'action qui donne le plus de bonheur au plus grand nombre.",
      "Traiter l'humanité toujours comme une fin, jamais seulement comme un moyen.",
      "Obéir à l'autorité.",
      "Agir selon ce que tu ressens à chaque instant."
@@ -3787,7 +3787,7 @@ const QUIZZES = {
    {
     "q": "L'émotivisme moral de Hume soutient que…",
     "o": [
-     "La morale se déduit de la raison pure.",
+     "La morale se déduit de la raison pure, sans tenir compte des sentiments.",
      "Les jugements moraux expriment des sentiments d'approbation ou de rejet.",
      "Le bien est objectif et mesurable.",
      "La morale ne peut être fondée que par la religion."
@@ -3978,7 +3978,7 @@ const QUIZZES = {
      "Qu'il s'intéresse aux partis politiques.",
      "Qu'il ne vit en société que par obligation.",
      "Qu'il s'accomplit comme personne en vivant en communauté (la polis).",
-     "Que la politique est une invention moderne."
+     "Que la politique est une invention qui ne sert qu'à ceux qui commandent."
     ],
     "a": 2,
     "fb": "Zôon politikón : la vie en commun (la polis) est naturelle et fait de nous des personnes."
@@ -3986,7 +3986,7 @@ const QUIZZES = {
    {
     "q": "Selon les contractualistes, d'où l'État tire-t-il son pouvoir ?",
     "o": [
-     "De la nature, comme chez Aristote.",
+     "De la nature humaine, qui est sociale, comme chez Aristote.",
      "D'un pacte ou contrat social entre les individus.",
      "Uniquement de la force militaire.",
      "De la tradition religieuse."
@@ -3997,10 +3997,10 @@ const QUIZZES = {
    {
     "q": "Que défend Hobbes ?",
     "o": [
-     "Un souverain absolu qui garantisse la paix et évite la « guerre de tous contre tous ».",
-     "La séparation des pouvoirs et le droit de rébellion.",
-     "La souveraineté populaire directe.",
-     "L'abolition de l'État."
+     "Un souverain absolu qui évite la « guerre de tous contre tous ».",
+     "La séparation des pouvoirs et le droit de se révolter contre le roi.",
+     "Le gouvernement direct de tous les citoyens en assemblée.",
+     "La vie sans État, parce que l'être humain est bon."
     ],
     "a": 0,
     "fb": "Par peur de l'insécurité, tous cèdent le pouvoir au Léviathan."
@@ -4008,10 +4008,10 @@ const QUIZZES = {
    {
     "q": "Qu'apporte Locke face à Hobbes ?",
     "o": [
-     "Un pouvoir encore plus absolu.",
+     "Un pouvoir encore plus absolu, sans séparation ni droits qui le limitent.",
      "Des droits naturels, la séparation des pouvoirs et des limites au pouvoir (État libéral).",
-     "La volonté générale.",
-     "Le gouvernement des philosophes."
+     "La volonté générale, qui oblige tous à chercher le bien commun.",
+     "Le gouvernement des philosophes, qui sont ceux qui connaissent le bien."
     ],
     "a": 1,
     "fb": "Locke : pacte limité et fondé sur le consentement ; racine du libéralisme."
@@ -4021,7 +4021,7 @@ const QUIZZES = {
     "o": [
      "Cacher les lois aux citoyens.",
      "Choisir des règles justes sans savoir quelle place tu occuperas dans la société.",
-     "Défendre l'inégalité comme naturelle.",
+     "Défendre que l'inégalité est naturelle et que personne ne peut la corriger.",
      "Éliminer la démocratie."
     ],
     "a": 1,
@@ -4041,8 +4041,8 @@ const QUIZZES = {
    {
     "q": "Qu'est-ce qu'un « État de droit » ?",
     "o": [
-     "Celui où le gouvernement aussi est soumis à la loi et garantit les droits.",
-     "Celui où commande celui qui a le plus d'argent.",
+     "Celui où le gouvernement aussi est soumis à la loi.",
+     "Celui où le gouvernement fait et change la loi quand cela l'arrange.",
      "Un État sans lois.",
      "Un État gouverné par des militaires."
     ],
@@ -4058,10 +4058,10 @@ const QUIZZES = {
    {
     "q": "Qu'exprime le passage « du mythe au logos » ?",
     "o": [
-     "Qu'on cesse de raconter des histoires.",
-     "Que la religion disparaît complètement.",
+     "Qu'on cesse de raconter des histoires et qu'on commence à écrire des livres.",
+     "Que la religion disparaît complètement et que la science prend sa place.",
      "Qu'on passe d'une explication du monde par les dieux à la recherche de ses causes par la raison.",
-     "Que la philosophie naît à Rome."
+     "Que les poètes prennent la place des prêtres dans la cité."
     ],
     "a": 2,
     "fb": "Le logos (la raison) remplace le mythe comme manière d'expliquer la nature : la philosophie naît."
@@ -4070,9 +4070,9 @@ const QUIZZES = {
     "q": "Que cherchaient les présocratiques avec l'« arkhé » ?",
     "o": [
      "Le principe ou la réalité première dont tout procède.",
-     "Le nom des dieux.",
-     "Les règles de la politique.",
-     "La manière d'être heureux."
+     "Le nom du dieu qui a ordonné le monde pour la première fois.",
+     "Les règles que doivent suivre les cités bien gouvernées.",
+     "La manière de vivre qui rend les gens heureux."
     ],
     "a": 0,
     "fb": "L'arkhé est le principe originel de la physis (la nature)."
@@ -4102,10 +4102,10 @@ const QUIZZES = {
    {
     "q": "Que critique Xénophane de Colophon ?",
     "o": [
-     "L'usage de la raison.",
-     "L'existence de l'eau.",
+     "L'usage de la raison pour expliquer les phénomènes naturels.",
+     "L'idée que tout vient de l'eau, comme le disait Thalès.",
      "Les dieux anthropomorphes, faits à l'image des humains.",
-     "La géométrie."
+     "L'étude des nombres que faisaient les pythagoriciens."
     ],
     "a": 2,
     "fb": "« Si les chevaux avaient des dieux, ils seraient des chevaux » : critique des dieux à notre image."
@@ -4114,9 +4114,9 @@ const QUIZZES = {
     "q": "Selon Parménide d'Élée, le changement…",
     "o": [
      "Est une illusion des sens : l'être est un et immobile.",
-     "Est la seule réalité.",
-     "S'explique par le nombre.",
-     "Dépend de l'air."
+     "Est la seule réalité : personne ne se baigne deux fois dans le même fleuve.",
+     "S'explique par les nombres et leurs proportions.",
+     "Se produit quand les atomes se réunissent et se séparent."
     ],
     "a": 0,
     "fb": "Pour Parménide, « l'être est et le non-être n'est pas » : la réalité est une, éternelle et immobile."
@@ -4124,9 +4124,9 @@ const QUIZZES = {
    {
     "q": "Pourquoi appelle-t-on les présocratiques les « physiciens » ?",
     "o": [
-     "Parce qu'ils faisaient des expériences de laboratoire.",
-     "Parce qu'ils étaient athlètes.",
-     "Parce qu'ils écrivaient en vers.",
+     "Parce qu'ils faisaient des expériences de laboratoire pour prouver leurs théories.",
+     "Parce qu'ils soignaient le corps autant que l'âme, en bons Grecs.",
+     "Parce qu'ils croyaient que seul existe ce qu'on peut toucher avec les mains.",
      "Parce qu'ils étudient la physis (la nature) en cherchant son principe."
     ],
     "a": 3,
@@ -4141,10 +4141,10 @@ const QUIZZES = {
    {
     "q": "Qu'est-ce qui préoccupe avant tout les écoles hellénistiques ?",
     "o": [
-     "La structure de l'atome.",
-     "L'organisation de l'État idéal.",
+     "De quelle matière est fait le monde et comment il s'est ordonné.",
+     "Comment organiser un État idéal gouverné par les plus sages.",
      "Comment atteindre le bonheur et la sérénité dans un monde instable.",
-     "L'origine de l'univers."
+     "Comment démontrer par la raison que Dieu a créé le monde."
     ],
     "a": 2,
     "fb": "Après Alexandre, la philosophie se centre sur la manière de bien vivre et sans trouble."
@@ -4153,9 +4153,9 @@ const QUIZZES = {
     "q": "Pour Épicure, le bonheur consiste en…",
     "o": [
      "Le plaisir serein et l'absence de douleur et de trouble (ataraxie).",
-     "Le pouvoir et la richesse.",
-     "Suspendre tout jugement.",
-     "Accomplir son destin."
+     "Le pouvoir et la richesse qui permettent de réaliser tous les désirs.",
+     "Suspendre tout jugement, parce que rien ne peut être su avec certitude.",
+     "Jouer le rôle que le destin a donné à chacun."
     ],
     "a": 0,
     "fb": "Épicurisme : plaisir modéré, ne satisfaire que les désirs naturels et nécessaires."
@@ -4163,9 +4163,9 @@ const QUIZZES = {
    {
     "q": "Que défendent les stoïciens (Zénon, Sénèque) ?",
     "o": [
-     "Rechercher le plus grand plaisir possible.",
-     "Douter de tout.",
-     "Renoncer à la vie en société.",
+     "Chercher le plaisir serein et se retirer dans un jardin avec ses amis.",
+     "Douter de tout et ne jamais rien affirmer, pour vivre tranquille.",
+     "Renoncer aux normes sociales et vivre dans la rue, comme Diogène.",
      "Vivre selon la raison et accepter avec sérénité ce qui ne dépend pas de nous."
     ],
     "a": 3,
@@ -4175,8 +4175,8 @@ const QUIZZES = {
     "q": "L'« autarcie » des cyniques (Diogène) est…",
     "o": [
      "Le gouvernement d'un seul.",
-     "Se suffire à soi-même, en vivant selon la nature, sans luxe ni conventions.",
-     "La suspension du jugement.",
+     "Se suffire à soi-même, sans luxe ni conventions.",
+     "La suspension du jugement devant tout ce qui est douteux.",
      "La peur des dieux."
     ],
     "a": 1,
@@ -4185,9 +4185,9 @@ const QUIZZES = {
    {
     "q": "Que proposent les sceptiques (Pyrrhon) ?",
     "o": [
-     "Que nous connaissons déjà toute la vérité.",
+     "Accepter avec sérénité le destin que fixe la raison du monde.",
      "Vivre selon la volonté générale.",
-     "Suspendre le jugement (épochè), puisque nous ne pouvons être sûrs de rien, afin d'atteindre la tranquillité.",
+     "Suspendre le jugement (épochè) pour atteindre la tranquillité.",
      "Adorer le nombre."
     ],
     "a": 2,
@@ -7683,7 +7683,7 @@ const QUIZZES = {
      "Le troisième jeudi de novembre"
     ],
     "a": 3,
-    "fb": "L'UNESCO a déclaré en 2008 la Journée mondiale de la philosophie, qui se célèbre le troisième jeudi de novembre, en considérant la philosophie comme une « école de liberté et de solidarité »."
+    "fb": "L'UNESCO a déclaré en 2005 la Journée mondiale de la philosophie, qui se célèbre le troisième jeudi de novembre, en considérant la philosophie comme une « école de liberté et de solidarité »."
    },
    {
     "q": "Dire que la pensée mythique est « indéterministe ou arbitraire » signifie que…",
@@ -8020,7 +8020,7 @@ const QUIZZES = {
     "q": "Quelle critique Kant a-t-il adressée à la métaphysique dans la Critique de la raison pure (1781) ?",
     "o": [
      "Que seule la raison, sans aucune expérience, peut connaître Dieu avec certitude",
-     "Que nous ne connaissons que ce qui peut être donné dans l'expérience, de sorte que de l'âme, du monde comme totalité ou de Dieu il n'y a pas de connaissance scientifique possible",
+     "Qu'il n'y a de connaissance scientifique que de ce qui peut être donné dans l'expérience",
      "Que les affirmations métaphysiques n'ont pas de sens parce qu'elles ne se vérifient pas par l'expérience et ne sont pas des vérités logiques",
      "Que la métaphysique est inutile parce que la physique a déjà répondu à toutes ses questions"
     ],
@@ -8033,7 +8033,7 @@ const QUIZZES = {
      "Parce que les sens montrent que tout change sans cesse",
      "Parce que les choses sensibles sont des copies imparfaites des Idées",
      "Parce que l'ordre du monde est une tension constante entre contraires",
-     "Parce que changer suppose passer du non-être à l'être, et que le non-être ne peut même pas être pensé"
+     "Parce que changer suppose un non-être, et que le non-être ne peut être pensé"
     ],
     "a": 3,
     "fb": "Pour Parménide, ce qui est, est, et ce qui n'est pas, n'est pas. Comme changer et se mouvoir supposent un « non-être », l'être est un, éternel, immobile et immuable. Si la raison et les sens s'opposent, c'est la raison qui l'emporte."
@@ -8154,7 +8154,7 @@ const QUIZZES = {
      "Expliquer comment le cerveau fait des calculs",
      "Construire une machine qui réussisse le test de Turing",
      "Démontrer que l'esprit est une substance non physique",
-     "Expliquer pourquoi l'expérience subjective existe, ce que l'on ressent en voyant le rouge"
+     "Expliquer pourquoi l'expérience subjective existe"
     ],
     "a": 3,
     "fb": "Même si une machine réussissait toutes les épreuves, il resterait à expliquer pourquoi l'expérience subjective existe : ce que l'on ressent en voyant le rouge. Chalmers l'a nommé ainsi en 1995."
@@ -8173,7 +8173,7 @@ const QUIZZES = {
    {
     "q": "Qu'est-ce qui distingue Newton de Leibniz dans leur idée du temps ?",
     "o": [
-     "Pour Newton, le temps est absolu et s'écoule de la même façon pour tout ; pour Leibniz, il est relatif : l'ordre dans lequel les choses se succèdent",
+     "Pour Newton, le temps est absolu ; pour Leibniz, c'est l'ordre des événements",
      "Pour Newton, seul le présent existe ; pour Leibniz, le passé et le futur aussi",
      "Pour Newton, le temps dépend de l'observateur ; pour Leibniz, c'est une horloge universelle",
      "Rien ne les distingue : tous deux pensaient que le temps est une illusion"
@@ -8186,7 +8186,7 @@ const QUIZZES = {
     "o": [
      "Que nous sommes libres dès lors que nous agissons sans contrainte",
      "Que l'avenir ne dépend que de nos décisions",
-     "Que tout ce qui arrive est le résultat nécessaire de ce qui précède et des lois de la nature",
+     "Que tout ce qui arrive est le résultat nécessaire de ce qui précède",
      "Qu'il y a des événements qui ne découlent pas nécessairement des précédents"
     ],
     "a": 2,
@@ -8196,7 +8196,7 @@ const QUIZZES = {
     "q": "Si la physique quantique décrit des processus qui ne peuvent être prédits qu'en termes de probabilité, est-il prouvé que nous sommes libres ?",
     "o": [
      "Non, parce que la physique quantique démontre le déterminisme dur",
-     "Non : que quelque chose arrive au hasard ne le rend pas libre ; une décision qui dépendrait d'un tirage au sort entre particules ne serait pas davantage la tienne",
+     "Non : qu'une chose arrive par hasard n'en fait pas une décision libre",
      "Oui : s'il y a du hasard, nos décisions sont libres",
      "Oui, parce qu'indéterminisme et libertarisme signifient la même chose"
     ],
@@ -8220,7 +8220,7 @@ const QUIZZES = {
      "De l'ordre de la nature, comme celui d'une horloge",
      "De la chaîne de causes que nous observons dans le monde",
      "De ce qu'il convient de croire pour gagner un bonheur infini",
-     "Uniquement du concept de Dieu : ce dont on ne peut rien penser de plus grand"
+     "Seulement du concept de Dieu : ce qu'on peut penser de plus grand"
     ],
     "a": 3,
     "fb": "L'argument ontologique part uniquement du concept : si cet être n'existait que dans la pensée, nous pourrions penser quelque chose de plus grand. Gaunilon a répliqué avec l'île la plus parfaite, et Kant a objecté que l'existence n'est pas une propriété qui s'ajoute à un concept."
@@ -8250,9 +8250,9 @@ const QUIZZES = {
    {
     "q": "Que pose le problème du mal ?",
     "o": [
-     "Qu'il convient de croire en Dieu même si cela ne peut être prouvé",
+     "Qu'il convient de croire en Dieu, même si son existence ne peut être prouvée",
      "Que d'un monde ordonné se déduit un concepteur",
-     "Que, si Dieu est tout-puissant, sait tout et est entièrement bon, on ne comprend pas pourquoi existe la souffrance des innocents",
+     "Qu'on ne comprend pas comment un Dieu bon et tout-puissant permet le mal",
      "Que le mal est le prix de la liberté humaine"
     ],
     "a": 2,
@@ -8262,9 +8262,9 @@ const QUIZZES = {
     "q": "Que prétend le pari de Pascal ?",
     "o": [
      "Prouver que Dieu existe à partir de son concept",
-     "Démontrer que nous ne pouvons pas savoir si Dieu existe",
+     "Démontrer que nous ne pouvons pas savoir avec certitude si Dieu existe",
      "Expliquer l'ordre de la nature",
-     "Montrer qu'il convient de croire : si Dieu existe on gagne un bonheur infini, et s'il n'existe pas on perd peu"
+     "Montrer qu'il convient de croire : on gagne beaucoup et on perd peu"
     ],
     "a": 3,
     "fb": "Pascal ne prétend pas prouver que Dieu existe, mais qu'il convient de croire. Ses critiques font remarquer que le calcul vaudrait pour n'importe quel dieu qui promet des récompenses infinies, et se demandent si l'on peut croire par convenance."
@@ -8274,7 +8274,7 @@ const QUIZZES = {
     "o": [
      "L'agnosticisme affirme que Dieu existe ; le fidéisme, qu'il n'existe pas",
      "Le fidéisme soutient que nous ne pouvons pas le savoir ; l'agnosticisme, que l'on parvient à Dieu par la foi",
-     "L'agnosticisme soutient que nous ne pouvons pas savoir si Dieu existe ; le fidéisme, que l'on parvient à Dieu par la foi et non par la raison",
+     "L'agnosticisme dit que nous ne pouvons pas savoir si Dieu existe ; le fidéisme, qu'on y arrive par la foi",
      "C'est la même chose : tous deux nient que Dieu existe"
     ],
     "a": 2,
@@ -8529,7 +8529,7 @@ const QUIZZES = {
      "Rien de ce qui brille n'est or (E).",
      "Quelque chose qui brille n'est pas or (O).",
      "Tout ce qui brille est or (A).",
-     "Quelque chose qui brille est or (I)."
+     "Il y a quelque chose qui brille et qui est or (I)."
     ],
     "a": 1,
     "fb": "Nier une universelle affirmative (A), c'est affirmer sa contradictoire, la O : il suffit d'un cas qui brille et qui ne soit pas de l'or."
@@ -8559,10 +8559,10 @@ const QUIZZES = {
    {
     "q": "Quelle différence y a-t-il entre « Socrate ∈ humains » et « humains ⊆ mortels » ?",
     "o": [
-     "Aucune : les deux disent « est ».",
-     "La première est l'appartenance d'un individu à une classe ; la seconde, l'inclusion d'une classe dans une autre.",
-     "La première est une inclusion et la seconde une appartenance.",
-     "Les deux sont des appartenances."
+     "Aucune : les deux phrases disent qu'une chose est égale à l'autre.",
+     "La première est l'appartenance à une classe ; la seconde, l'inclusion dans une autre.",
+     "La première est l'inclusion d'une classe ; la seconde, l'appartenance d'un individu.",
+     "La première parle d'un nom propre ; la seconde, de deux individus."
     ],
     "a": 1,
     "fb": "L'inclusion s'enchaîne (humains ⊆ mortels ⊆ êtres vivants) ; l'appartenance, non : Socrate est membre des humains, mais il n'est pas une espèce."
@@ -8603,8 +8603,8 @@ const QUIZZES = {
    {
     "q": "Quel inconvénient des diagrammes d'Euler Venn a-t-il résolu ?",
     "o": [
-     "Euler ne pouvait pas dessiner plus de deux classes.",
-     "Avec Euler, il faut savoir comment les classes sont placées ; si on ne le sait pas, il faut plusieurs dessins.",
+     "Euler ne pouvait pas dessiner plus de deux classes dans un même diagramme.",
+     "Avec Euler, il faut savoir d'avance comment les classes sont placées.",
      "Euler utilisait des carrés au lieu de cercles.",
      "Ceux d'Euler ne servaient pas pour le syllogisme."
     ],
@@ -8625,10 +8625,10 @@ const QUIZZES = {
    {
     "q": "Le syllogisme Darapti (tout M est P ; tout M est S ; donc quelque S est P)…",
     "o": [
-     "Est valide dans n'importe quelle logique.",
-     "N'est valide dans aucune.",
-     "Est valide pour Aristote, mais pas pour la logique actuelle s'il n'y a aucun M.",
-     "N'est valide que s'il n'y a aucun M."
+     "Est valide dans n'importe quelle logique, parce que les prémisses sont universelles.",
+     "N'est jamais valide, parce que la conclusion est particulière.",
+     "Est valide pour Aristote ; dans la logique actuelle, seulement s'il y a quelque M.",
+     "Est valide dans la logique actuelle, mais ne l'était pas du tout pour Aristote."
     ],
     "a": 2,
     "fb": "Les deux prémisses universelles ne mettent aucune ✕ dans le diagramme de Venn. Il faut ajouter qu'il existe au moins un M pour que la conclusion apparaisse."
@@ -9863,7 +9863,7 @@ const QUIZZES = {
     "o": [
      "Le type de raisons par lesquelles la personne justifie sa réponse",
      "Si la personne répond finalement oui ou non",
-     "Si la conduite a de bonnes conséquences pour la majorité",
+     "Si la conduite a de bonnes conséquences pour la majorité des gens",
      "Quel sentiment d'approbation ou de rejet elle exprime"
     ],
     "a": 0,
@@ -9883,9 +9883,9 @@ const QUIZZES = {
    {
     "q": "En quoi consista l'objection de Carol Gilligan à Kohlberg ?",
     "o": [
-     "En ce que Kohlberg mesurait la maturité seulement à l'aune de la justice et laissait de côté la voix du care",
+     "En ce qu'il mesurait la maturité seulement par la justice et oubliait le care",
      "En ce que les stades ne se parcourent pas dans l'ordre",
-     "En ce que le dilemme de Heinz était trop facile",
+     "En ce que le dilemme de Heinz était trop facile pour mesurer la maturité",
      "En ce que la morale ne peut pas s'étudier scientifiquement"
     ],
     "a": 0,
@@ -9928,7 +9928,7 @@ const QUIZZES = {
     "q": "Une camarade dit : « l'éthique de minima de Cortina est une morale molle, de peu d'effort, pour se contenter de peu ». Qu'a-t-elle mal compris ?",
     "o": [
      "Que les minima sont en réalité facultatifs",
-     "Que « minima » renvoie à l'étendue (ce qui est partagé par tous), non à un faible niveau d'exigence",
+     "Que « minima » désigne ce qui est commun à tous, non une faible exigence",
      "Que les minima sont proposés par chaque personne pour son compte",
      "Que les minima et les maxima sont la même chose"
     ],
@@ -9939,8 +9939,8 @@ const QUIZZES = {
     "q": "Qu'est-ce que, pour Cortina, une éthique civique ?",
     "o": [
      "La morale d'une religion imposée à toute la société",
-     "Un code qui oblige tous à partager la même idée du bonheur",
-     "La morale commune d'une société plurielle : des valeurs partagées et des droits, sans imposer de croyances",
+     "Un code qui oblige tout le monde à partager la même idée du bonheur",
+     "La morale commune d'une société plurielle, sans imposer de croyances",
      "Le renoncement à toute valeur pour ne déranger personne"
     ],
     "a": 2,
@@ -9950,7 +9950,7 @@ const QUIZZES = {
     "q": "Selon l'éthique dialogique (Apel et Habermas), quand une norme est-elle juste ?",
     "o": [
      "Quand la majorité la dicte, même si certains de ceux qu'elle affecte ne l'acceptent pas",
-     "Quand tous ceux qu'elle affecte pourraient l'accepter au terme d'un dialogue à égalité, sans tromperie ni contrainte",
+     "Quand tous les concernés pourraient l'accepter après un dialogue d'égal à égal",
      "Quand elle produit le plus grand plaisir pour le plus grand nombre",
      "Quand chaque personne décide pour son compte ce qui lui semble bien"
     ],
